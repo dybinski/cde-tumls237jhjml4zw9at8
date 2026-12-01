@@ -1,6 +1,159 @@
 {
  "videos": [
   {
+   "id": "kUVtzoCI9EA",
+   "title_pl": "Rzeczy, których nagrywanie może wkrótce stać się nielegalne",
+   "title": "Things That Will Be Illegal to Record Soon",
+   "channel": "Chill Dude Explains",
+   "url": "https://www.youtube.com/watch?v=kUVtzoCI9EA",
+   "date": "2026-12-01",
+   "duration": 672,
+   "views": 1460,
+   "section": "Chill Dude Explains",
+   "transcript": "youtube",
+   "added": "2026-12-01",
+   "tags": [
+    "Technika",
+    "Nauka"
+   ],
+   "about": "Ranking dziesięciu rzeczy, od zapachu i bicia serca po drony bojowe, których rejestrowanie według autora wkrótce zostanie zakazane.",
+   "intro": "Chill Dude Explains, anonimowy kanał z animowanymi objaśnieniami, zastanawia się, co już niedługo może być zakazane do nagrywania. Pod tym hasłem łączy dwie różne sprawy: dane biometryczne, które dziś można zbierać bez żadnych ograniczeń prawnych (zapach, bicie serca, fale mózgowe), oraz infrastrukturę i algorytmy, które państwa i firmy chcą ukryć przed obiektywem.\n\nFilm jest rankingiem od 10. do 1. miejsca. Przy każdej pozycji autor opisuje technologię, podaje przykład i tłumaczy, dlaczego powstaje presja na zakaz. Coraz wyraźniej zmierza do tezy, że zakazy nagrywania często chronią nie ludzi, lecz instytucje i ich błędy.",
+   "points": [
+    {
+     "t": "10. Cyfrowy profil zapachowy",
+     "d": "**Każdy człowiek ma unikalny zapach zapisany w DNA, a technika pozwala go już zebrać i zdigitalizować.** Autor nazywa go „sygnaturą zapachową”, niewidzialnym odciskiem palca. Odczytują ją elektroniczne nosy, które wojsko pierwotnie rozwijało do wykrywania materiałów wybuchowych.\n\nZ zapachu da się według badaczy odczytać wiek, stan zdrowia i emocje, a zmienia się on pod wpływem stresu, kłamstwa czy zauroczenia. Twarz można zasłonić, ale zapach zostawiamy w każdym pomieszczeniu, a czujnik ukryty w wentylacji byłby niewidoczny. Twarz i odciski palców mają ochronę prawną, a dane zapachowe, jak twierdzi autor, prawie żadnej."
+    },
+    {
+     "t": "9. Bicie serca",
+     "d": "**Rytm i wzorzec elektryczny serca są unikalne, więc działają jak hasło.** Smartwatch codziennie zapisuje tę „sygnaturę kardiologiczną”, a Pentagon zbudował laser Jetson, który odczytuje bicie serca z 200 m, przez ubranie i bez wiedzy badanego.\n\nAutor podkreśla, że odcisk palca można zdjąć, a twarz zamaskować, ale serca nie da się wyłączyć. Badacze bezpieczeństwa nazywają to kolejnym frontem kradzieży tożsamości: przechwycone bicie serca mogłoby otworzyć konto bankowe, budynek albo dokumentację medyczną. Na razie nagrywanie cudzego bicia serca jest legalne."
+    },
+    {
+     "t": "8. Stacje lądowania kabli podmorskich",
+     "d": "**Niepozorne budynki na plażach, w których wychodzą na ląd kable internetowe, mogą wkrótce zostać objęte zakazem filmowania.** Przykład: betonowy budynek na plaży w Kornwalii, spod którego kable grubości węża ogrodowego biegną aż do Nowego Jorku. Według autora tymi kablami płynie ok. 95% międzykontynentalnego ruchu internetowego.\n\nTurysta może sfotografować taki budynek jak opuszczoną szopę i nieświadomie zdradzić, gdzie ciąć. Przecięcie kilku kabli potrafi sparaliżować kraj, jak na Tonga w 2022 r., gdzie internet przestał działać na 5 tygodni. Problem w tym, że wiele stacji stoi na publicznych plażach (Myrtle Beach, Huntington Beach), a nie ma ich publicznej mapy."
+    },
+    {
+     "t": "7. Nagrywanie w autonomicznych taksówkach",
+     "d": "**Firmy od robotaksówek zakazują pasażerom nagrywania, a autor uważa, że boją się dokumentowania swoich błędów.** Oficjalnie telefon miałby zakłócać lidar (skaner laserowy samochodu), ale lidar działa w podczerwieni, a aparat w świetle widzialnym.\n\nPrzykład: firma Cruise straciła licencję w Kalifornii, gdy jej auto przeciągnęło pieszą ok. 6 m, a według autora wyszło to na jaw dzięki nagraniu. Bez nagrań firma kontroluje narrację. Samochód rejestruje pasażera kamerami, mikrofonami i GPS, pasażer nie może nagrywać niczego. Zakaz jest dziś w regulaminach, ale według autora stany USA szykują ustawy."
+    },
+    {
+     "t": "6. Trasy patroli wyznaczane przez AI",
+     "d": "**Policja używa AI do przewidywania przestępstw i według autora chce zakazać dokumentowania tras patroli.** System analizuje stare dane o przestępstwach i wskazuje, gdzie i kiedy mają być radiowozy. Uzasadnienie zakazu: przestępcy znający trasy przeniosą się gdzie indziej.\n\nZakaz objąłby jednak też dziennikarzy i badaczy. Autor przywołuje badania, według których takie systemy wciąż wysyłają policję do tych samych biednych dzielnic zamieszkanych przez mniejszości, bo uczyły się na dawnych, stronniczych danych o aresztowaniach. AI automatyzuje uprzedzenia i nadaje im pozór naukowości, a zakaz chroniłby narzędzie przed udowodnieniem dyskryminacji."
+    },
+    {
+     "t": "5. Fale mózgowe",
+     "d": "**Opaski wyglądające jak zwykłe słuchawki już dziś odczytują fale mózgowe w czasie rzeczywistym.** Według autora wykrywają, jaki obraz sobie wyobrażamy albo czy rozpoznajemy twarz lub logo, więc reklamodawca mógłby zmierzyć reakcję mózgu na produkt.\n\nWedług autora naukowcy z UC Berkeley odtworzyli z danych mózgowych słowa, o których ktoś myślał, a nie które wypowiedział. Większość krajów nie chroni takich danych, więc myśli są chronione słabiej niż SMS-y. Chile w 2021 r. uchwaliło prawo o „neuroprawach”. Autor przewiduje, że nagrywanie fal mózgowych bez nakazu będzie traktowane jak podsłuch."
+    },
+    {
+     "t": "4. AI w sądach przy wymiarze kary",
+     "d": "**Niektóre sądy korzystają z algorytmu COMPAS, którego wzoru nikt nie może zobaczyć.** Narzędzie wylicza wskaźnik ryzyka powrotu do przestępstwa, który wpływa na długość wyroku, a producent zasłania się tajemnicą handlową. Ani oskarżony, ani obrońca, ani opinia publiczna nie mogą zajrzeć do środka.\n\nŚledztwo ProPublica (amerykańskiej redakcji śledczej) wykazało, że COMPAS dwukrotnie częściej fałszywie oznaczał czarnych oskarżonych jako przyszłych przestępców niż białych. Teraz według autora pojawiają się propozycje zakazu nagrywania rozpraw z użyciem takich narzędzi, by nie ujawnić ich logiki. Sąd bez jawności to dla niego „pokój, w którym coś się z tobą dzieje”."
+    },
+    {
+     "t": "3. Laboratoria biologii syntetycznej",
+     "d": "**Naukowcy piszą DNA jak kod, a nagranie tego procesu mogłoby być instrukcją tworzenia sztucznego życia.** W 2010 r. powstała według autora pierwsza w pełni syntetyczna komórka: jej genom zaprojektowano na komputerze, wydrukowano w DNA i „uruchomiono” jak system operacyjny.\n\nPojedyncza nagrana sekwencja mogłaby być warta miliardy dla firmy farmaceutycznej albo dla kogoś o gorszych zamiarach, bo ta sama technika służy lekom i broni biologicznej. Według autora w USA i UE powstają przepisy, które klasyfikują część procesów jako informacje zastrzeżone."
+    },
+    {
+     "t": "2. Kod źródłowy krytycznych systemów AI",
+     "d": "**Rządy szykują kary więzienia za nagrywanie i udostępnianie kodu źródłowego systemów AI, od których zależy infrastruktura.** Autor twierdzi, że AI zarządza tysiącami samolotów naraz, a system kontroli lotów w USA obsługuje 45 tys. lotów dziennie. Systemy finansowe przetwarzają biliony dolarów na godzinę.\n\nPorównuje to z wyciekiem planów broni jądrowej: bomba wymaga materiałów, a do wykorzystania kodu wystarczy laptop i znaleziona luka. Osoba z telefonem może nawet nie wiedzieć, że nagrała mapę ataku. Według autora Chiny już karzą za to, a USA i UE są blisko."
+    },
+    {
+     "t": "1. Widok z autonomicznej broni",
+     "d": "**Nagrania z dronów, które same wybierają cel, mają zostać utajnione, bo pokazują błędy maszyny.** Autonomiczna broń rozpoznaje cel i działa bez człowieka naciskającego spust. Nagranie ujawnia, co algorytm uznał za zagrożenie, a czasem może to być rolnik z łopatą.\n\nPrawnicy wojskowi mówią o „istotnej kontroli człowieka” nad decyzją o zabiciu, więc materiał z maszyną działającą samodzielnie otwiera rozmowę o zbrodniach wojennych. Autor przywołuje raport ONZ o dronie, który mógł zaatakować ludzi bez rozkazu, i zaznacza, że nagrania nigdzie nie ma. Przewiduje ustawy i utajnienie."
+    }
+   ],
+   "conclusion": "Autor chce pokazać, że prawo nie nadąża za techniką w dwie strony: nasze ciało (zapach, serce, mózg) można dziś rejestrować bez ograniczeń, a algorytmy, które o nas decydują, coraz częściej chowa się przed obiektywem. Puenta: zakazy nagrywania często chronią nie ludzi, lecz instytucje przed udokumentowaniem ich błędów.",
+   "factchecks": [
+    {
+     "claim": "Pentagon ma laser Jetson, który rozpoznaje bicie serca z 200 m przez ubranie",
+     "verdict": "prawda",
+     "note": "MIT Technology Review opisał w 2019 r. prototyp Jetson działający z 200 m przez ubranie.",
+     "p": 1,
+     "src": [
+      [
+       "MIT Technology Review: Pentagon ma laser rozpoznający ludzi po biciu serca (2019)",
+       "https://www.technologyreview.com/2019/06/27/238884/the-pentagon-has-a-laser-that-can-identify-people-from-a-distanceby-their-heartbeat/"
+      ]
+     ]
+    },
+    {
+     "claim": "Kablami płynie ok. 95% ruchu międzykontynentalnego; Tonga w 2022 r. straciło internet na 5 tygodni",
+     "verdict": "prawda",
+     "note": "Szacunki mówią nawet o 99% ruchu; Tonga odzyskało łączność 22.02.2022, 5 tygodni po erupcji.",
+     "p": 2,
+     "src": [
+      [
+       "Wikipedia (ang.): kabel podmorski - hasło \"Submarine communications cable\"",
+       "https://en.wikipedia.org/wiki/Submarine_communications_cable"
+      ],
+      [
+       "BBC: Tonga odzyskało internet pięć tygodni po erupcji",
+       "https://www.bbc.com/news/world-asia-60458303"
+      ]
+     ]
+    },
+    {
+     "claim": "Cruise stracił licencję po przeciągnięciu pieszej o 6 m; wyszło to na jaw dzięki nagraniu",
+     "verdict": "półprawda",
+     "note": "Zawieszenie i 6 m to fakty, ale nagranie było z kamer Cruise, który pokazał je urzędowi niepełne.",
+     "p": 3,
+     "src": [
+      [
+       "Wikipedia (ang.): firma Cruise - hasło \"Cruise (autonomous vehicle)\"",
+       "https://en.wikipedia.org/wiki/Cruise_(autonomous_vehicle)"
+      ],
+      [
+       "California DMV: komunikat o zawieszeniu zezwoleń Cruise (24.10.2023)",
+       "https://www.dmv.ca.gov/portal/news-and-media/dmv-statement-on-cruise-llc-suspension/"
+      ]
+     ]
+    },
+    {
+     "claim": "COMPAS dwukrotnie częściej fałszywie oznaczał czarnych oskarżonych jako przyszłych przestępców",
+     "verdict": "prawda",
+     "note": "Tak wynika z analizy ProPublica z 2016 r.; producent i część badaczy kwestionowali jej metodę.",
+     "p": 6,
+     "src": [
+      [
+       "ProPublica: „Machine Bias” - analiza algorytmu COMPAS (2016)",
+       "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"
+      ],
+      [
+       "Wikipedia (ang.): algorytm COMPAS - hasło \"COMPAS (software)\"",
+       "https://en.wikipedia.org/wiki/COMPAS_(software)"
+      ]
+     ]
+    },
+    {
+     "claim": "W 2010 r. stworzono pierwszą w pełni syntetyczną komórkę",
+     "verdict": "przesada",
+     "note": "Syntetyczny był tylko genom, przeszczepiony do istniejącej komórki bakterii (JCVI-syn1.0).",
+     "p": 7,
+     "src": [
+      [
+       "Wikipedia (ang.): bakteria z syntetycznym genomem - hasło \"Mycoplasma laboratorium\"",
+       "https://en.wikipedia.org/wiki/Mycoplasma_laboratorium"
+      ]
+     ]
+    },
+    {
+     "claim": "Ruchem lotniczym w USA (45 tys. lotów dziennie) zarządza AI",
+     "verdict": "fałsz",
+     "note": "FAA obsługuje ponad 44 tys. lotów dziennie, ale ruchem kierują kontrolerzy ludzie, nie AI.",
+     "p": 8,
+     "src": [
+      [
+       "FAA: ruch lotniczy w liczbach",
+       "https://www.faa.gov/air_traffic/by_the_numbers"
+      ],
+      [
+       "Wikipedia (ang.): kontroler ruchu lotniczego - hasło \"Air traffic controller\"",
+       "https://en.wikipedia.org/wiki/Air_traffic_controller"
+      ]
+     ]
+    }
+   ],
+   "bias": "Ton alarmistyczny; zapowiadane zakazy (kable, robotaksówki, patrole, sądy) nie mają podanych źródeł, a możliwości odczytu myśli i zapachu są wyolbrzymione."
+  },
+  {
    "id": "S08t7GVxHEE",
    "title_pl": "Umiejętności, które robią wrażenie, a da się ich nauczyć w kilka minut",
    "title": "Skills That Look Impressive But Are Embarrassingly Easy To Learn",
@@ -1002,6 +1155,305 @@
    "bias": "Merytoryczny wywiad popularnonaukowy z ekspertem; prowadzący czasem przesadnie się zachwyca, a kilka liczb gość podaje z pamięci."
   },
   {
+   "id": "kHQ70U6uSWU",
+   "title_pl": "Darmowe zasoby, przy których dorosłe życie wydaje się grą na kodach",
+   "title": "Free Resources That Feel Like Cheating at Adult Life",
+   "channel": "Chill Dude Explains",
+   "url": "https://www.youtube.com/watch?v=kHQ70U6uSWU",
+   "date": "2026-11-29",
+   "duration": 609,
+   "views": 57208,
+   "section": "Chill Dude Explains",
+   "transcript": "youtube",
+   "added": "2026-12-01",
+   "tags": [
+    "Technika",
+    "Psychologia"
+   ],
+   "about": "Dziesięć darmowych zasobów: pomoc Coursery, mentorzy SCORE, płace z BLS, Wirecutter w archiwum, Anki, Numbeo, ToS;DR, Freecycle, HIBP, Radio Garden.",
+   "intro": "Chill Dude Explains, anonimowy kanał z animowanymi poradnikami, zbiera darmowe narzędzia i programy, o których większość ludzi nie wie, a które oszczędzają pieniądze, czas albo nerwy w dorosłym życiu. Większość z nich jest amerykańska (kursy online, mentoring dla firm, rządowe dane o płacach), część działa na całym świecie.\n\nFilm jest rankingiem: zaczyna od pozycji nr 16, a potem przeskakuje od razu do 9. i schodzi do 1., więc pokazuje 10 zasobów. Przy każdym autor wyjaśnia, jak go użyć krok po kroku, i daje przykład sytuacji, w której się przydaje.",
+   "points": [
+    {
+     "t": "16. Pomoc finansowa na Courserze",
+     "d": "**Prawie każdy płatny kurs na Courserze (platformie kursów online) ma mały link „Financial aid available”, przez który można dostać kurs za darmo.** Zamiast klikać „Enroll”, przewija się stronę w dół i wypełnia krótki formularz: dlaczego chcesz ten kurs i jak pomoże w karierze.\n\nWedług autora nie trzeba dokumentować dochodów, wystarczy kilka zdań w rodzaju „chcę nauczyć się data science, żeby rozwinąć karierę”, a zgoda przychodzi w ciągu 15 dni. Potem dostaje się ten sam certyfikat (np. Harvardu, Google'a, Yale) co osoba, która zapłaciła 79 dolarów."
+    },
+    {
+     "t": "9. Mentoring SCORE",
+     "d": "**W programie SCORE, związanym z amerykańską agencją ds. małych firm (SBA), emerytowani menedżerowie i specjaliści za darmo doradzają przedsiębiorcom jeden na jeden.** To często ludzie, którzy budowali firmy od zera, prowadzili je po 20 lat i sprzedawali za miliony.\n\nAutor podaje przykład: ktoś od trzech dni nie wie, jak wycenić produkt, a emerytowany dyrektor finansowy „Gerald”, który przez 30 lat wyceniał produkty dla firm z listy Fortune 500, ma wolny wtorek. Taka porada u konsultanta kosztowała według autora 300 dolarów za godzinę. Zgłoszenie: krótki formularz na score.org, potem dobór mentora."
+    },
+    {
+     "t": "8. Bureau of Labor Statistics",
+     "d": "**Amerykański Urząd Statystyki Pracy (bls.gov) pokazuje medianę zarobków niemal każdego zawodu, z podziałem na miasta.** Można więc sprawdzić np. programistę w Austin i porównać medianę z własną pensją; autor żartuje, że część widzów „będzie potrzebować chwili”.\n\nW serwisie jest też „Occupational Outlook Handbook”, czyli przewodnik po perspektywach zawodów: które rosną, które się kurczą i gdzie wprost pisze się o automatyzacji. Autor radzi iść na negocjacje płacowe z wydrukiem rządowych danych, bo z nimi trudno dyskutować."
+    },
+    {
+     "t": "7. Wirecutter przez Wayback Machine",
+     "d": "**Recenzje Wirecuttera (serwisu testującego produkty) są dziś głównie za paywallem, ale ich stare wersje można przeczytać w archiwum internetu.** Wirecutter kupił „New York Times” i z czasem zamknął większość recenzji za opłatą. Wayback Machine na archive.org od dekad robi zrzuty stron, więc wystarczy wpisać adres recenzji i wybrać wersję sprzed paywalla.\n\nWedług autora kupon oszczędza 2 dolary, a dobra recenzja chroni przed wydaniem 80 dolarów na router, który zrywa połączenie przy każdym włączeniu mikrofalówki. Zastrzeżenie: poradniki budżetowe i prezentowe Wirecutter nadal udostępnia za darmo, więc najpierw warto sprawdzić samą stronę."
+    },
+    {
+     "t": "6. Anki",
+     "d": "**Anki to aplikacja z fiszkami, z której studenci medycyny uczą się tysięcy nazw leków, objawów i dawek, oparta na powtórkach w odstępach (spaced repetition).** Mózg zapomina według przewidywalnego harmonogramu, a Anki pokazuje fiszkę tuż przed tym, jak informacja wypadnie z pamięci; każde takie przypomnienie wzmacnia ślad pamięciowy.\n\nPo każdej fiszce ocenia się ją jako łatwą, dobrą albo trudną. Dobrze znana wraca za kilka tygodni, zapomniana już następnego dnia, więc czas idzie tylko na to, czego się nie pamięta. Wersja na komputer jest darmowa; są też gotowe talie, np. terminologia medyczna, japoński czy flagi wszystkich państw."
+    },
+    {
+     "t": "5. Numbeo",
+     "d": "**Numbeo to darmowa baza kosztów życia, które zgłaszają mieszkańcy miast z całego świata: czynsz, zakupy, rachunki, kawa, karnet na siłownię.** Przy przeprowadzce, np. z Austin do Lizbony, można zestawić oba miasta obok siebie zamiast zgadywać na podstawie kilku ogłoszeń.\n\nKalkulator porównawczy po wpisaniu obecnego miasta, docelowego i pensji podaje, ile trzeba zarabiać w nowym miejscu, by żyć na tym samym poziomie. Według autora wiele osób dowiaduje się dopiero po trzech miesiącach od podpisania umowy najmu, że jedzenie kosztuje dwa razy więcej, niż zakładały."
+    },
+    {
+     "t": "4. Terms of Service; Didn't Read",
+     "d": "**Serwis tosdr.org streszcza regulaminy aplikacji i ocenia je jak w szkole, od A do E.** Autor twierdzi, że przeczytanie wszystkich regulaminów, które akceptujemy w ciągu roku, zajęłoby 76 dni roboczych, a firmy wiedzą, że nikt tego nie robi.\n\nW ok. 30 sekund można się dowiedzieć, co się oddało: np. że platforma może sprzedawać dane osobom trzecim albo ma bezterminową licencję na publikowane zdjęcia i teksty, nawet po usunięciu konta. Wielkie korporacje według autora dostają głównie oceny D i E. Jest też rozszerzenie do przeglądarki, które pokazuje ocenę przed kliknięciem „Zgadzam się”."
+    },
+    {
+     "t": "3. Freecycle",
+     "d": "**Na freecycle.org ludzie oddają za darmo sąsiadom rzeczy, których już nie potrzebują: kanapy, regały, AGD, rowery, rzeczy dla dzieci, narzędzia.** Sieć ma według autora ponad 9 mln członków. Przy urządzaniu pierwszego mieszkania tydzień obserwowania ogłoszeń może zastąpić wydatek rzędu setek lub tysięcy dolarów.\n\nProjekt powstał w 2003 r., żeby zatrzymać użyteczne przedmioty przed wysypiskiem; Freecycle szacuje, że to ok. 1000 ton dziennie. Rada praktyczna: dobre rzeczy szybko znikają, zwykle dostaje je osoba, która napisze pierwsza."
+    },
+    {
+     "t": "2. Have I Been Pwned",
+     "d": "**Serwis haveibeenpwned.com sprawdza, czy twój adres e-mail wyciekł w którymś włamaniu do bazy danych.** Autor tłumaczy mechanizm: firma, w której założyło się konto pięć lat temu, zostaje zhakowana, a listy loginów, haseł i adresów trafiają na sprzedaż w dark webie, bez wiedzy właścicieli. Porównuje to do kogoś, kto dorobił klucz do twojego domu.\n\nJeśli wynik nie jest czysty, a według autora jest na to spora szansa, serwis pokazuje, które firmy wyciekły i jakie dane. Wtedy trzeba zmienić hasło wszędzie, gdzie było używane."
+    },
+    {
+     "t": "1. Radio Garden",
+     "d": "**Na radio.garden kręci się trójwymiarowym globusem, na którym każda zielona kropka to stacja radiowa nadająca na żywo.** Autor przeskakuje z kawiarnianej playlisty w Lizbonie do porannej audycji w Lagos, prognozy pogody w małym japońskim miasteczku, stacji na Syberii i jazzu w Islandii o 3 w nocy.\n\nSerwis jest darmowy, bez konta, subskrypcji i algorytmu, który decyduje za słuchacza; stacji jest ponad 30 tys. Ludzie używają go do nauki języków, jako tła do pracy albo gdy o 2 w nocy czują się samotni."
+    }
+   ],
+   "conclusion": "Autor chce pokazać, że wiele rzeczy, za które ludzie płacą albo których się boją (kursy, doradztwo, negocjacje płacowe, przeprowadzka, regulaminy, wycieki danych), da się ogarnąć darmowym narzędziem, o którym po prostu nikt nie mówi. Na koniec zapowiada kolejne podobne filmy.",
+   "factchecks": [
+    {
+     "claim": "Pomoc finansowa Coursery: bez podawania dochodów, zgoda w ciągu 15 dni",
+     "verdict": "półprawda",
+     "note": "Nie trzeba dokumentów, ale formularz pyta o dochód i sytuację; rozpatrzenie trwa do 16 dni, a zgoda nie jest gwarantowana.",
+     "p": 0,
+     "src": [
+      [
+       "Coursera: pomoc - jak ubiegać się o pomoc finansową (ang.)",
+       "https://www.coursera.support/s/article/learner-000001455?language=en_US"
+      ],
+      [
+       "SkillsCompared: poradnik o pomocy finansowej Coursery (ang.)",
+       "https://skillscompared.com/coursera-financial-aid/"
+      ]
+     ]
+    },
+    {
+     "claim": "SCORE to darmowy mentoring dla firm prowadzony przez wolontariuszy i powiązany z SBA",
+     "verdict": "prawda",
+     "note": "SBA opisuje SCORE jako swojego partnera i największą w USA sieć wolontariuszy-mentorów biznesowych.",
+     "p": 1,
+     "src": [
+      [
+       "SBA: partner SCORE - mentoring biznesowy (ang.)",
+       "https://www.sba.gov/local-assistance/resource-partners/score-business-mentoring"
+      ],
+      [
+       "Wikipedia (ang.): stowarzyszenie SCORE - hasło \"SCORE Association\"",
+       "https://en.wikipedia.org/wiki/SCORE_Association"
+      ]
+     ]
+    },
+    {
+     "claim": "Przeczytanie regulaminów akceptowanych w ciągu roku zajęłoby 76 dni roboczych",
+     "verdict": "półprawda",
+     "note": "Liczba pochodzi z wyliczeń z 2012 r. opartych na badaniu z 2008 r. i dotyczy polityk prywatności, nie regulaminów.",
+     "p": 6,
+     "src": [
+      [
+       "The Atlantic: artykuł o 76 dniach roboczych (2012, ang.)",
+       "https://www.theatlantic.com/technology/archive/2012/03/reading-the-privacy-policies-you-encounter-in-a-year-would-take-76-work-days/253851/"
+      ],
+      [
+       "McDonald, Cranor: badanie kosztu czytania polityk prywatności (2008, ang.)",
+       "https://lorrie.cranor.org/pubs/readingPolicyCost-authorDraft.pdf"
+      ]
+     ]
+    },
+    {
+     "claim": "Freecycle powstał w 2003 r. i ma ponad 9 mln członków",
+     "verdict": "prawda",
+     "note": "Sieć założono w maju 2003 r.; od ok. 2020 r. podaje ponad 9 mln członków (dane od samej organizacji).",
+     "p": 7,
+     "src": [
+      [
+       "Wikipedia (ang.): sieć Freecycle - hasło \"The Freecycle Network\"",
+       "https://en.wikipedia.org/wiki/The_Freecycle_Network"
+      ],
+      [
+       "Salon: artykuł o ponad 9 mln użytkowników Freecycle (2020, ang.)",
+       "https://www.salon.com/2020/02/28/more-than-9-million-people-are-freecycling-instead-of-buying-new_partner/"
+      ]
+     ]
+    },
+    {
+     "claim": "Radio Garden ma ponad 30 tys. stacji",
+     "verdict": "prawda",
+     "note": "W 2016 r. serwis miał ok. 8 tys. stacji, w 2024 r. podawał ponad 40 tys., więc liczba autora jest wręcz zaniżona.",
+     "p": 9,
+     "src": [
+      [
+       "Wikipedia (ang.): serwis Radio Garden - hasło \"Radio Garden\"",
+       "https://en.wikipedia.org/wiki/Radio_Garden"
+      ]
+     ]
+    }
+   ],
+   "bias": "Lista bardzo amerykańska (SCORE, BLS); szanse na pomoc Coursery i skalę wycieków autor przedstawia zbyt pewnie, a 76 dni dotyczy polityk prywatności."
+  },
+  {
+   "id": "AU61mMvSEJA",
+   "title_pl": "Zwykli ludzie, którzy wygrali w sądzie z wielkimi korporacjami",
+   "title": "Regular People Who Beat Billion Dollar Companies in Court",
+   "channel": "Chill Dude Explains",
+   "url": "https://www.youtube.com/watch?v=AU61mMvSEJA",
+   "date": "2026-11-29",
+   "duration": 741,
+   "views": 14605,
+   "section": "Chill Dude Explains",
+   "transcript": "youtube",
+   "added": "2026-12-01",
+   "tags": [
+    "Historia",
+    "Ciało i zdrowie",
+    "Technika"
+   ],
+   "about": "Dziesięć spraw sądowych, w których rolnik, ofiary wypadków, sygnalistka i klienci wygrali z DuPont, Fordem, Monsanto, McDonald's czy AT&T.",
+   "intro": "Chill Dude Explains, anonimowy kanał z animowanymi filmami objaśniającymi, opowiada historie zwykłych ludzi, którzy pozwali firmy warte miliardy dolarów i wygrali. Wszystkie sprawy dotyczą USA: od zatrutego bydła i płonącego samochodu po aktualizację Windowsa, spam i ograniczanie „nielimitowanego” internetu.\n\nFilm jest rankingiem od 10. do 1. miejsca. Przy każdej sprawie autor opisuje krzywdę, sposób, w jaki poszkodowany obszedł przewagę korporacji (dokumenty, wewnętrzne maile, sąd drobnych roszczeń, luka w umowie), oraz wyrok albo ugodę.",
+   "points": [
+    {
+     "t": "10. Wilbur Tennant kontra DuPont",
+     "d": "**Hodowca bydła z Wirginii Zachodniej odkrył, że DuPont od dziesięcioleci ukrywał szkodliwość PFOA.** Obok farmy leżało wysypisko koncernu (producenta teflonu), z którego odpady spływały do strumienia, gdzie piło bydło. Padło 200 krów z poczerniałymi zębami i guzami w narządach, a weterynarze DuPontu twierdzili, że krowy były źle karmione.\n\nTennant nagrywał chore zwierzęta i bez skutku wysyłał kasety politykom, aż sprawę wziął Rob Bilott, prawnik na co dzień broniący firm chemicznych. DuPont przysłał mu ponad 100 tys. stron dokumentów, licząc, że się podda; Bilott przeczytał wszystkie i znalazł dowody, że firma wiedziała o guzach i o PFOA we krwi pracowników i w wodzie pitnej miasta. Sprawa zakończyła się w 2001 r. tajną ugodą, a później DuPont zapłacił mieszkańcom setki milionów dolarów. Dziś PFOA uchodzi za „wieczną chemikalię”, obecną według autora we krwi niemal każdego człowieka."
+    },
+    {
+     "t": "9. Grimshaw kontra Ford",
+     "d": "**13-letni Richard Grimshaw, poparzony w Fordzie Pinto, wygrał dzięki wewnętrznej kalkulacji Forda.** W 1972 r. Pinto zgasło na kalifornijskiej autostradzie i zostało uderzone w tył przy prędkości ok. 48 km/h. Zbiornik paliwa pękł, kierująca autem kobieta zginęła, a Richard stracił palce, część ucha i większość nosa.\n\nZbiornik był tylko ok. 23 cm za tylnym zderzakiem, wśród ostrych śrub, które mogły go przebić. Ford chciał, by auto ważyło poniżej 2000 funtów (ok. 900 kg) i kosztowało poniżej 2000 dolarów, i nie dodał gumowej osłony za ok. 11 dolarów na auto. Według autora prawnicy znaleźli notatkę, w której odszkodowania za zgony i oparzenia wyceniono na ok. 50 mln dolarów, a poprawki na 137 mln. W 1978 r. ława przysięgłych przyznała 2,5 mln dolarów odszkodowania i 125 mln kary; wkrótce Ford wezwał do serwisu 1,5 mln Pinto."
+    },
+    {
+     "t": "8. Właściciele domu, którzy zajęli bank",
+     "d": "**Para z Naples na Florydzie przyszła z komornikiem do oddziału Bank of America, bo bank nie zapłacił zasądzonych kosztów.** Bank wszczął przejęcie ich domu za rzekomy dług, choć kupili go za gotówkę bez kredytu; pomylił nieruchomości. Sąd przyznał parze rację i kazał bankowi pokryć koszty prawne, kilka tysięcy dolarów, ale bank ich nie zapłacił.\n\nNa Florydzie wygrany może zająć majątek dłużnika, więc para uzyskała nakaz zajęcia mienia oddziału. Przyszła z prawnikiem, ślusarzem i zastępcami szeryfa, gotowa wynosić gotówkę, komputery i meble. Bank w końcu wypisał czek."
+    },
+    {
+     "t": "7. Cheryl Eckard kontra GlaxoSmithKline",
+     "d": "**Kierowniczka kontroli jakości zgłosiła nieprawidłowości w fabryce leków GSK w Portoryko, została zwolniona, a potem dostała 96 mln dolarów.** W 2002 r. znalazła bakterie w wodzie używanej do produkcji, tabletki o różnych dawkach mieszane w jednej beczce (część pacjentów mogła dostać za słabą, część niebezpiecznie silną dawkę) i przełamane tabletki Paxilu (lek przeciwdepresyjny) o kontrolowanym uwalnianiu, które przez to traciły tę funkcję.\n\nPo jej raporcie do zarządu firma ją zwolniła. Pozwała GSK na podstawie False Claims Act, ustawy pozwalającej obywatelom pozywać w imieniu państwa firmy oszukujące podatników; za wadliwe leki płaciły bowiem państwowe programy zdrowotne. W 2010 r. GSK zgodził się zapłacić 750 mln dolarów, a jej przypadło 96 mln."
+    },
+    {
+     "t": "6. Teri Goldstein kontra Microsoft",
+     "d": "**Właścicielka biura podróży z Sausalito wywalczyła od Microsoftu 10 tys. dolarów za niechcianą aktualizację do Windows 10.** W 2016 r. jej komputer sam zainstalował nowy system; Microsoft agresywnie go promował, a w niektórych przypadkach kliknięcie „X” w okienku oznaczało zgodę na instalację. Według niej komputer zaczął się zawieszać i zwolnił tak, że był bezużyteczny, przez co straciła rezerwacje, a pomoc techniczna problemu nie usunęła.\n\nPozwała firmę w kalifornijskim sądzie drobnych roszczeń o maksymalne 10 tys. dolarów. Prawnicy nie mogą tam występować, więc Microsoft musiał wysłać zwykłego przedstawiciela. Sędzia przyznał jej całą kwotę, a Microsoft wycofał apelację i zapłacił."
+    },
+    {
+     "t": "5. Dewayne Johnson kontra Monsanto",
+     "d": "**Szkolny ogrodnik, który latami pryskał Roundupem, wygrał z Monsanto, a proces ujawnił wewnętrzne maile firmy.** Johnson stosował go do 30 razy w roku, czasem ok. 570 litrów naraz, a w 2012 r. pęknięty wąż oblał go od stóp do głów. Po kilku miesiącach pojawiła się wysypka i bolesne zmiany skórne, a potem diagnoza: nieuleczalny chłoniak nieziarniczy.\n\nJako śmiertelnie chory powód miał w Kalifornii przyspieszony proces. Naukowiec Monsanto pisał, że nie można stanowczo twierdzić, że Roundup nie powoduje raka, bo gotowego produktu nie przebadano, a inne maile pokazywały ghostwriting (artykuły naukowe pisane przez firmę, a podpisywane przez opłaconych ekspertów). W sierpniu 2018 r. ława przyznała 289 mln dolarów, uznając, że Monsanto działało ze złą wolą i nie ostrzegało o ryzyku; kwotę później obniżono w apelacji do ok. 20 mln, ale wyrok otworzył drogę tysiącom kolejnych pozwów."
+    },
+    {
+     "t": "4. Stella Liebeck kontra McDonald's",
+     "d": "**Słynny „pozew o rozlaną kawę” dotyczył oparzeń trzeciego stopnia, a nie fanaberii.** W 1992 r. 79-letnia Liebeck w zaparkowanym aucie dodawała śmietankę do kawy, gdy kubek się przewrócił, a dresowe spodnie utrzymywały płyn przy skórze. McDonald's podawał kawę w temperaturze 82-88°C, przy której oparzenie trzeciego stopnia powstaje w 2-7 sekund. Spędziła 8 dni w szpitalu, potrzebowała przeszczepów skóry i schudła do ok. 38 kg.\n\nProsiła tylko o 20 tys. dolarów na leczenie, firma zaproponowała 800. Jej prawnik ustalił, że w ciągu dekady McDonald's dostał ponad 700 skarg na oparzenia, a menedżer zeznał, że firma wiedziała o zbyt gorącej kawie. Ława przyznała 200 tys. dolarów odszkodowania i 2,7 mln kary, czyli równowartość dwóch dni sprzedaży kawy. Według autora to dzięki niej kubki w USA mają ostrzeżenia."
+    },
+    {
+     "t": "3. Pozew za uznanie żywego człowieka za zmarłego",
+     "d": "**Biura informacji kredytowej czasem oznaczają żywą osobę jako zmarłą, a to może je słono kosztować.** Po takim wpisie banki zamykają karty, odmawiają kredytów na auto, a wynajmujący odrzucają wnioski o mieszkanie. Według autora audyty rządowe wykazały, że biura błędnie oznaczają jako zmarłych ok. 1000 żyjących osób miesięcznie.\n\nFair Credit Reporting Act (federalna ustawa o raportach kredytowych) wymaga od biur rozsądnej dbałości o dokładność danych. Gdy biuro ignoruje reklamację albo działa lekkomyślnie, musi zapłacić poszkodowanemu i pokryć koszty prawne. Firmy zwykle wolą wysoką ugodę niż tłumaczenie przed ławą przysięgłych, czemu ich system uważa siedzącego na sali człowieka za zmarłego."
+    },
+    {
+     "t": "2. Daniel Balsam kontra spamerzy",
+     "d": "**Zalewany spamem Daniel Balsam zrobił dyplom z prawa i zaczął pozywać nadawców.** Na początku lat 2000. dostawał setki niechcianych maili dziennie. Federalna ustawa antyspamowa nie pozwalała pozywać zwykłym ludziom, ale kalifornijska tak, i to za 1000 dolarów od każdego nielegalnego maila.\n\nZbierał spam jako dowody i pozywał nadawców oraz zlecające im firmy. W jednej sprawie kalifornijski sąd apelacyjny orzekł, że fałszywe, niemożliwe do namierzenia nazwy nadawców to kłamstwo łamiące prawo, co ułatwiło walkę innym. Pozwał ponad 100 firm i według większości relacji zebrał znacznie ponad 1 mln dolarów."
+    },
+    {
+     "t": "1. Matt Spaccarelli kontra AT&T",
+     "d": "**Klient z „nielimitowanym” internetem pokonał AT&T w sądzie drobnych roszczeń i opublikował instrukcję dla innych.** W połowie każdego okresu rozliczeniowego AT&T po cichu dławił mu prędkość po przekroczeniu określonego transferu. Umowa zakazywała pozwów zbiorowych i kierowała spory do prywatnego arbitrażu, ale Spaccarelli zauważył, że dopuszcza sąd drobnych roszczeń, w którym w Kalifornii nie mogą występować prawnicy.\n\nZ testami prędkości i danymi o zużyciu udowodnił, że nie dostawał tego, za co płacił, i dostał 850 dolarów. Opublikował cały plan pozwu w sieci, a w 2014 r. FTC (amerykańska Federalna Komisja Handlu) pozwała AT&T za dławienie, co skończyło się ugodą na 60 mln dolarów."
+    }
+   ],
+   "conclusion": "Autor pokazuje, że przewaga korporacji nie jest absolutna: wytrwałość, dokładne czytanie dokumentów i umów oraz znajomość mniej znanych przepisów (sąd drobnych roszczeń, False Claims Act, stanowe prawo antyspamowe) pozwalają wygrać nawet z firmą wartą miliardy. Często to jeden uparty człowiek wymusza zmiany, z których korzystają potem miliony.",
+   "factchecks": [
+    {
+     "claim": "Ława przysięgłych zobaczyła notatkę Forda (ok. 50 mln vs 137 mln dolarów) i przyznała 125 mln kary",
+     "verdict": "fałsz",
+     "note": "Notatka Grush-Saunby dotyczyła normy federalnej, nie Pinto, i nie trafiła do ławy; sędzia obniżył karę do 3,5 mln.",
+     "p": 1,
+     "src": [
+      [
+       "Wikipedia (ang.): sprawa Grimshawa - hasło \"Grimshaw v. Ford Motor Co.\"",
+       "https://en.wikipedia.org/wiki/Grimshaw_v._Ford_Motor_Co."
+      ],
+      [
+       "Wikipedia (ang.): spór o bezpieczeństwo Pinto - hasło \"Ford Pinto\"",
+       "https://en.wikipedia.org/wiki/Ford_Pinto"
+      ],
+      [
+       "Justia: wyrok sądu apelacyjnego Kalifornii z 1981 r.",
+       "https://law.justia.com/cases/california/court-of-appeal/3d/119/757.html"
+      ]
+     ]
+    },
+    {
+     "claim": "GSK zapłacił w 2010 r. 750 mln dolarów, a Cheryl Eckard dostała 96 mln",
+     "verdict": "prawda",
+     "note": "Departament Sprawiedliwości USA potwierdza ugodę z października 2010 r. i udział sygnalistki ok. 96 mln dolarów.",
+     "p": 3,
+     "src": [
+      [
+       "Departament Sprawiedliwości USA: komunikat o ugodzie z GSK",
+       "https://www.justice.gov/archive/usao/ma/news/2010/October/GSKPressRelease.html"
+      ]
+     ]
+    },
+    {
+     "claim": "Johnson dostał 289 mln dolarów w 2018 r., a apelacja obniżyła kwotę do ok. 20 mln",
+     "verdict": "prawda",
+     "note": "Sędzia obniżył kwotę do 78 mln, a sąd apelacyjny w 2020 r. do 20,5 mln dolarów, utrzymując winę Monsanto.",
+     "p": 5,
+     "src": [
+      [
+       "DW: Bayer przegrywa apelację w sprawie Roundupu",
+       "https://www.dw.com/en/bayer-loses-california-appeal-of-roundup-cancer-verdict/a-54250334"
+      ]
+     ]
+    },
+    {
+     "claim": "Liebeck dostała 200 tys. dolarów odszkodowania i 2,7 mln kary; McDonald's miał ponad 700 skarg",
+     "verdict": "prawda",
+     "note": "Zgadza się, ale odszkodowanie zmniejszono do 160 tys. (20% jej winy), karę do 480 tys., a potem zawarto ugodę.",
+     "p": 6,
+     "src": [
+      [
+       "Cornell LII: opis sprawy Liebeck v. McDonald's",
+       "https://www.law.cornell.edu/wex/Liebeck_v_McDonalds_Restaurants_1994"
+      ],
+      [
+       "Los Angeles Times: sędzia obniża odszkodowanie do 640 tys. dolarów",
+       "https://www.latimes.com/archives/la-xpm-1994-09-15-fi-38913-story.html"
+      ]
+     ]
+    },
+    {
+     "claim": "Biura kredytowe błędnie oznaczają jako zmarłych ok. 1000 żyjących osób miesięcznie",
+     "verdict": "półprawda",
+     "note": "Liczba ok. 1000 z audytu z 2011 r. dotyczy błędów w rejestrze zgonów Social Security, z którego biura potem korzystają.",
+     "p": 7,
+     "src": [
+      [
+       "NPR: żywi uznani za zmarłych przez błędy Social Security",
+       "https://www.npr.org/sections/health-shots/2016/08/10/489318279/social-security-data-errors-can-turn-people-into-the-living-dead"
+      ],
+      [
+       "Experian: co zrobić, gdy błędnie oznaczono cię jako zmarłego",
+       "https://www.experian.com/blogs/ask-experian/what-to-do-if-mistakenly-reported-as-deceased/"
+      ]
+     ]
+    },
+    {
+     "claim": "FTC pozwała AT&T w 2014 r. za dławienie internetu, co skończyło się ugodą na 60 mln dolarów",
+     "verdict": "prawda",
+     "note": "Ugoda zapadła w listopadzie 2019 r.; FTC wskazywała ponad 3,5 mln klientów z dławionym transferem.",
+     "p": 9,
+     "src": [
+      [
+       "Ars Technica: 60 mln dolarów zwrotu dla klientów AT&T",
+       "https://arstechnica.com/tech-policy/2019/11/att-users-whose-unlimited-data-was-throttled-get-60-million-in-refunds/"
+      ],
+      [
+       "Consumer Reports: AT&T płaci 60 mln dolarów po skardze FTC",
+       "https://www.consumerreports.org/lawsuits-settlements/att-will-pay-60-million-dollars-to-settle-ftc-throttling-complaint/"
+      ]
+     ]
+    }
+   ],
+   "bias": "Jednostronnie po stronie powodów: pomija obniżenia kar (Ford, McDonald's), przypisuje sprawie Grimshawa notatkę spoza procesu i pomija spór o rakotwórczość Roundupu."
+  },
+  {
    "id": "sH_tzr6RC2E",
    "title_pl": "Realistyczne teorie o tym, co naprawdę dzieje się wewnątrz czarnej dziury",
    "title": "Realistic Theories On What Actually Happens Inside A Black Hole",
@@ -1342,6 +1794,148 @@
    ],
    "bias": "Świadomie żartobliwe uogólnienia oparte na osobistych obserwacjach sprzedawcy; nie są to dane ani zasady.",
    "requested_at": "2026-12-01T06:57:00+01:00"
+  },
+  {
+   "id": "EQJ1pCwcTDs",
+   "title_pl": "Produkty, za którymi tęsknimy, choć były okropne",
+   "title": "Products Everyone Misses Even Though They Were Terrible",
+   "channel": "Chill Dude Explains",
+   "url": "https://www.youtube.com/watch?v=EQJ1pCwcTDs",
+   "date": "2026-11-28",
+   "duration": 601,
+   "views": 39101,
+   "section": "Chill Dude Explains",
+   "transcript": "youtube",
+   "added": "2026-12-01",
+   "tags": [
+    "Historia",
+    "Technika",
+    "Psychologia"
+   ],
+   "about": "Ranking dziewięciu kiepskich produktów, za którymi ludzie tęsknią: od chipsów z olestrą i dyskietek po Clippy, LimeWire i Blockbuster.",
+   "intro": "Chill Dude Explains, kanał z animowanymi, żartobliwymi objaśnieniami, bierze na warsztat produkty, które w praktyce były uciążliwe, niebezpieczne albo po prostu nie działały, a mimo to ludzie wspominają je z sentymentem. Pytanie w tle brzmi: skąd ta tęsknota, skoro chipsy, zabawki i serwisy z lat 80., 90. i 2000. tak często zawodziły.\n\nFilm jest rankingiem od 9. do 1. miejsca. Przy każdej pozycji autor opisuje, na czym polegała wada, dorzuca liczby i anegdoty, a na końcu tłumaczy, że tęsknimy nie za samym produktem, tylko za tym, jak się wtedy czuliśmy.",
+   "points": [
+    {
+     "t": "9. Chipsy z olestrą",
+     "d": "**Chipsy bez tłuszczu smakowały jak prawdziwe, ale miały efekty uboczne opisane na ostrzeżeniu na torebce.** Olestra to sztuczny tłuszcz zaprojektowany tak, by smakował jak prawdziwy i przechodził przez organizm bez wchłonięcia. Po drodze zabierała jednak witaminy A, D, E i K, a amerykańska FDA (Agencja Żywności i Leków) wymusiła ostrzeżenie o możliwych „wypadkach w łazience”.\n\nFrito-Lay sprzedawało je jako chipsy WOW, a ludzie kupowali je milionami i jedli całymi torebkami, bo „zero tłuszczu”. Mimo pomarańczowych plam na meblach do dziś istnieją grupy na Facebooku, które chcą ich powrotu."
+    },
+    {
+     "t": "8. Dyskietki",
+     "d": "**Dyskietka mieściła 1,44 MB, mniej niż jedno zdjęcie z telefonu, i psuła się w najgorszym momencie.** Szkodziły jej magnes, upał, mróz, lekkie zgięcie, a metalowa zasuwka otwierała się w plecaku i wpuszczała kurz na nośnik. Według autora „dyskietka się uszkodziła” była w szkole wymówką, której nauczyciel nawet nie kwestionował.\n\nTęsknota bierze się z kliknięcia przy wsuwaniu do napędu, szumu i poczucia, że trzyma się swoją pracę w ręce. Po dyskietce została ikona „Zapisz”, której pochodzenia całe pokolenie nie zna."
+    },
+    {
+     "t": "7. Lotki ogrodowe (jarts)",
+     "d": "**Niebezpieczeństwo nie było wadą konstrukcji, tylko samą konstrukcją.** Lotki ważyły ok. 0,45 kg, miały metalowy grot i według instrukcji rzucało się je wysokim łukiem, by wpadły do plastikowego koła na trawniku; spadały z prędkością ok. 97 km/h.\n\nWedług autora w latach 1978-1988 trafiło przez nie na SOR ponad 6700 osób. W 1987 r. lotka zabiła siedmioletnią dziewczynkę, a jej ojciec przez rok walczył o zakaz, który rząd USA wprowadził w 1988 r. Część ludzi protestowała, że to gra zręcznościowa i nadużycie władzy; dziś oryginalne zestawy kosztują na eBayu ponad 300 dolarów."
+    },
+    {
+     "t": "6. Furby",
+     "d": "**Furby miał być najlepszym przyjacielem dziecka, a był głośnym budzikiem bez wyłącznika.** Na początku mówił tylko w języku „furbish” i miał z czasem „uczyć się” angielskiego od rozmów. Czujniki ruchu budziły go np. od przejeżdżającego nocą samochodu, a uciszyć dało się go tylko wyjmując baterie.\n\nAutor przypomina, że w 1999 r. NSA (amerykańska agencja wywiadu elektronicznego) zakazała wnoszenia Furby do swojej siedziby z obawy, że powtórzy tajne rozmowy. Mimo to powrót zabawki w wykonaniu Hasbro wywołał entuzjazm, bo była przynajmniej „ciekawa”."
+    },
+    {
+     "t": "5. Power Glove od Nintendo",
+     "d": "**Rękawica z 1989 r. wyglądała jak przyszłość, ale w grach praktycznie nie działała.** Czujniki musiały być idealnie ustawione: przesunięcie dłoni o ok. 15 cm w lewo potrafiło całkiem zmylić rękawicę, a Mario w „Super Mario Bros.” szedł w ścianę albo w przeciwną stronę.\n\nSławę dał jej film „The Wizard” (pol. „Czarodziej”), w którym czarny charakter mówi „I love the Power Glove. It's so bad” (w slangu: „jest odjazdowa”). Według autora rękawica sprzedała się w 100 tys. egzemplarzy niemal wyłącznie dzięki tej scenie, a ludzie tęsknią za poczuciem, że żyją w filmie science fiction."
+    },
+    {
+     "t": "4. Clippy",
+     "d": "**Animowany spinacz z Microsoft Office miał uczynić komputer przyjaźniejszym, a wyskakiwał bez potrzeby i mylił się z pełną pewnością siebie.** Od 1997 r. zasłaniał ekran pytaniami w rodzaju „Wygląda na to, że piszesz list”; wystarczyło wpisać „dear”, by uznał, że to list oficjalny, nawet gdy chodziło o pamiętnik („dear diary”).\n\nProjektanci oparli się na badaniach ze Stanfordu, według których ludzie lepiej reagują na „towarzyskie” komputery, a według autora wewnętrzne testy Microsoftu pokazały niechęć użytkowników jeszcze przed premierą. Clippy zniknął w Office 2007, a w 2021 r. wrócił jako pakiet naklejek, co ucieszyło fanów. Autor tłumaczy to tym, że był irytujący „po ludzku”, a nostalgia wygładza ostre krawędzie."
+    },
+    {
+     "t": "3. MySpace",
+     "d": "**Profil dało się zmieniać kodem HTML, co nastolatkom kończyło się czarnym tłem i kursorem zostawiającym brokatowe gwiazdki.** Najgorsze było „top 8”: publiczna lista ośmiu najbliższych znajomych, przez którą według autora kończyły się przyjaźnie i związki. Do tego piosenka, która startowała na pełnej głośności zaraz po otwarciu profilu, np. Linkin Park w środku lekcji.\n\nZałożyciel Tom Anderson był automatycznie pierwszym znajomym każdego użytkownika. MySpace sprzedano w 2005 r. za 580 mln dolarów, a sześć lat później za 35 mln."
+    },
+    {
+     "t": "2. LimeWire",
+     "d": "**Darmowy program do pobierania muzyki był w praktyce dostawcą wirusów z odtwarzaczem w zestawie.** Wyszukanie „Eminem Lose Yourself” dawało pliki w rodzaju „Final Real.exe” czy „Free No Virus.mp3.exe”, czyli programy udające piosenki. Na łączu modemowym prawdziwy utwór ściągał się 45 minut, a fałszywy zostawiał w komputerze trojana, o którym nie dało się powiedzieć rodzicom, bo trzeba by przyznać się do piractwa.\n\nLimeWire zamknięto w 2010 r. Według autora przemysł muzyczny pozwał firmę na 75 bln dolarów, a ugoda opiewała na 105 mln. Ludzie tęsknią, bo dawało to poczucie, że udało się coś przemycić tylnymi drzwiami internetu."
+    },
+    {
+     "t": "1. Blockbuster",
+     "d": "**Wypożyczalnia była w praktyce rozczarowaniem: puste pudełka, wymuszony wybór i kary za zwłokę.** Autor opisuje 45 minut chodzenia między półkami, kilka pustych opakowań po wypożyczonych już filmach i w końcu nieznany sequel wydany od razu na wideo. Za każdy dzień spóźnienia płaciło się 4,99 dolara, a z samych kar firma miała według autora prawie 800 mln dolarów rocznie.\n\nW 2000 r. Blockbuster odrzucił, i wyśmiał, ofertę kupna Netflixa za 50 mln dolarów; Netflix jest dziś wart ok. 280 mld dolarów, a z Blockbustera został jeden sklep w Bend w stanie Oregon."
+    }
+   ],
+   "conclusion": "Autor chce pokazać, że nostalgia dotyczy nie samych produktów, tylko czasu i nastroju, w którym ich używaliśmy: pamiętamy kliknięcie dyskietki i oczy Clippy'ego, a nie złość i utracone dane. Puenta: nie tęsknisz za Blockbusterem, tylko za byciem dzieckiem w piątkowy wieczór bez zmartwień; wypożyczalnia była tylko budynkiem, w którym stałeś.",
+   "factchecks": [
+    {
+     "claim": "Olestra zabierała z organizmu witaminy A, D, E i K, a FDA wymagała ostrzeżenia na opakowaniu",
+     "verdict": "prawda",
+     "note": "Od 1996 r. FDA wymagała etykiety o skurczach, luźnych stolcach i hamowaniu wchłaniania witamin; później ją zniosła.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): olestra - hasło \"Olestra\"",
+       "https://en.wikipedia.org/wiki/Olestra"
+      ]
+     ]
+    },
+    {
+     "claim": "Lotki ogrodowe wysłały na SOR ponad 6700 osób, zabiły dziewczynkę w 1987 r. i zakazano ich w USA w 1988 r.",
+     "verdict": "półprawda",
+     "note": "Śmierć Michele Snow i zakaz CPSC z 1988 r. się zgadzają; dane CPSC mówią o ok. 6100 wizytach na SOR w latach 1980-1988.",
+     "p": 2,
+     "src": [
+      [
+       "Wikipedia (ang.): lotki ogrodowe - hasło \"Lawn darts\"",
+       "https://en.wikipedia.org/wiki/Lawn_darts"
+      ]
+     ]
+    },
+    {
+     "claim": "NSA zakazała wnoszenia Furby do swojej siedziby w 1999 r.",
+     "verdict": "prawda",
+     "note": "W styczniu 1999 r. media podały, że NSA zakazała Furby na swoim terenie z obawy przed nagrywaniem tajnych rozmów.",
+     "p": 3,
+     "src": [
+      [
+       "Wikipedia (ang.): zabawka Furby - hasło \"Furby\"",
+       "https://en.wikipedia.org/wiki/Furby"
+      ]
+     ]
+    },
+    {
+     "claim": "Power Glove sprzedała się w 100 tys. egzemplarzy, prawie wyłącznie dzięki filmowi „The Wizard”",
+     "verdict": "fałsz",
+     "note": "Według Next Generation (1996) sprzedano blisko milion sztuk; rola samej sceny z filmu to opinia autora.",
+     "p": 4,
+     "src": [
+      [
+       "Wikipedia (ang.): rękawica Power Glove - hasło \"Power Glove\"",
+       "https://en.wikipedia.org/wiki/Power_Glove"
+      ]
+     ]
+    },
+    {
+     "claim": "LimeWire pozwano na 75 bln dolarów, a ugoda wyniosła 105 mln dolarów",
+     "verdict": "półprawda",
+     "note": "Ugoda z RIAA na 105 mln się zgadza, ale RIAA wyliczała odszkodowanie na 72 bln dolarów, nie 75 bln.",
+     "p": 7,
+     "src": [
+      [
+       "Wikipedia (ang.): program LimeWire - hasło \"LimeWire\"",
+       "https://en.wikipedia.org/wiki/LimeWire"
+      ],
+      [
+       "CNET: ugoda Lime Wire z RIAA na 105 mln dolarów",
+       "https://www.cnet.com/culture/lime-wire-settles-with-riaa-for-105-million/"
+      ]
+     ]
+    },
+    {
+     "claim": "Blockbuster miał ok. 800 mln dolarów rocznie z kar i w 2000 r. odrzucił kupno Netflixa za 50 mln",
+     "verdict": "prawda",
+     "note": "W 2000 r. kary dały prawie 800 mln dolarów (16% przychodów); oferta Netflixa za 50 mln też jest potwierdzona.",
+     "p": 8,
+     "src": [
+      [
+       "NBC News: pycha i kary za zwłokę pogrążyły Blockbustera",
+       "https://www.nbcnews.com/id/wbna39332696"
+      ],
+      [
+       "Wikipedia (ang.): sieć Blockbuster - hasło \"Blockbuster (retailer)\"",
+       "https://en.wikipedia.org/wiki/Blockbuster_(retailer)"
+      ]
+     ]
+    }
+   ],
+   "bias": "Lekka, satyryczna lista; część liczb jest nieścisła (sprzedaż Power Glove, wyliczenie RIAA, dane o lotkach), a „wszyscy tęsknią” to uogólnienie autora."
   },
   {
    "id": "TayH7UnoaTM",
