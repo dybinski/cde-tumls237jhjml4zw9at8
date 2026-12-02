@@ -1,6 +1,183 @@
 {
  "videos": [
   {
+   "id": "dhK8mlgMtgg",
+   "title_pl": "Sztuczki z teorii gier, które brzmią podle, ale naprawdę działają",
+   "title": "Game Theory Tricks That Sound Evil But Actually Work",
+   "channel": "Chill Dude Explains",
+   "url": "https://www.youtube.com/watch?v=dhK8mlgMtgg",
+   "date": "2026-12-02",
+   "duration": 647,
+   "views": 383,
+   "section": "Chill Dude Explains",
+   "transcript": "whisper",
+   "added": "2026-12-02",
+   "tags": [
+    "Psychologia",
+    "Historia"
+   ],
+   "about": "Ranking 10 strategii z teorii gier: od aukcji dolara i efektu wabika po teorię szaleńca, taktykę salami, dziel i wybieraj oraz grę piratów.",
+   "intro": "Chill Dude Explains to kanał z rankingami ciekawostek opowiadanymi lekkim tonem. Tym razem autor bierze na warsztat teorię gier, czyli matematyczną analizę decyzji podejmowanych przez ludzi, którzy wzajemnie przewidują swoje ruchy, i wybiera dziesięć strategii, które na pierwszy rzut oka wyglądają na cyniczne albo okrutne.\n\nFilm ma formę odliczania od miejsca 10 do 1. Każda strategia jest objaśniona na codziennym przykładzie (pizza, menu w restauracji, salon samochodowy) i na historii z polityki lub biznesu. Autor pokazuje, jak te mechanizmy są wykorzystywane przeciwko widzowi i jak samemu się przed nimi bronić.",
+   "points": [
+    {
+     "t": "Aukcja dolara",
+     "d": "**Licytacja banknotu 1 dolara, w której zdobywca drugiego miejsca też płaci swoją ofertę, wciąga ludzi w płacenie znacznie więcej, niż banknot jest wart.** Gdy oferty dochodzą do dolara, osoba na drugim miejscu woli dać 1,10 dolara i stracić 10 centów niż 90, a potem ten sam rachunek robi rywal. Według autora ludzie płacili nawet 20 dolarów za jednego dolara.\n\nMechanizmem jest błąd utopionych kosztów (sunk cost fallacy): dokładamy pieniądze, by ratować to, co już przepadło, jak przy nieużywanym karnecie na siłownię. Jedyna obrona to nie zaczynać licytacji albo z góry ustalić limit i go dotrzymać."
+    },
+    {
+     "t": "Wabik w ofercie",
+     "d": "**Dodanie trzeciej, wyraźnie gorszej opcji sprawia, że jedna z pozostałych wydaje się oczywistym wyborem (efekt wabika).** Stek za 95 dolarów w menu ma według autora sprawić, że łosoś za 45 dolarów wygląda na okazję.\n\nCzasopismo oferowało wersję online za 59 dolarów i drukowaną za 125 dolarów, a większość wybierała tańszą. Po dodaniu pakietu druk plus online także za 125 dolarów prawie wszyscy brali pakiet. Williams-Sonoma (amerykańska sieć sklepów z artykułami kuchennymi) słabo sprzedawała wypiekacz do chleba za 275 dolarów, a po dodaniu modelu za 429 dolarów sprzedaż tańszego podwoiła się."
+    },
+    {
+     "t": "Teoria szaleńca",
+     "d": "**Jeśli inni uważają cię za zdolnego do wysadzenia wszystkiego, nie będą z tobą zadzierać.** Richard Nixon w czasie wojny w Wietnamie miał rozpuszczać wśród Sowietów pogłoskę, że jest niezrównoważony i może użyć broni jądrowej, by naciskali na Wietnam Północny.\n\nW teorii gier przewidywalnych graczy się wykorzystuje, a ktoś zdolny do irracjonalnego ruchu psuje przeciwnikowi rachunek, jak pokerzysta, który czasem stawia za dużo albo blefuje w najgorszym momencie. Według autora optimum to być na tyle „szalonym”, by zadzieranie wydawało się ryzykowne, ale na tyle rozsądnym, by umowa była możliwa."
+    },
+    {
+     "t": "Taktyka salami",
+     "d": "**Duży cel osiąga się małymi kawałkami, z których żaden nie wydaje się wart sprzeciwu.** Po II wojnie światowej węgierski polityk Mátyás Rákosi przejmował władzę stopniowo: najpierw doprowadził do usunięcia jednej małej partii, potem kolejnej, aż kontrolował wszystko.\n\nDziała to dzięki progowi reakcji: każdy ruch zostaje tuż poniżej granicy, przy której się buntujemy. Serwis streamingowy podnosi cenę o 2 dolary, po pół roku o kolejne 2, a po 10 latach płacimy trzy razy więcej. Obrona: nie oceniać każdego kawałka osobno, tylko pytać, dokąd zmierza cały wzorzec."
+    },
+    {
+     "t": "Dobry glina, zły glina",
+     "d": "**Zły glina jest po to, by dobry wyglądał na sprzymierzeńca, bo mózg ocenia przez porównanie, a nie w oderwaniu.** Jeden detektyw krzyczy i wali w stół, drugi przynosi kawę i mówi, że chce pomóc.\n\nTak samo działa sprzedawca samochodów, który idzie „porozmawiać z kierownikiem” i wraca zmęczony, mówiąc, że wywalczył dla klienta tę cenę: kierownik gra złego gliniarza. Autor radzi, by przy negocjacjach, w których ktoś bardzo się dla nas stara, zapytać, kto tu jest złym gliną."
+    },
+    {
+     "t": "Problem pryncypała i agenta",
+     "d": "**Osoba wykonująca zadanie (agent) ma własne cele, które zwykle różnią się od celów zlecającego (pryncypała), więc trzeba projektować system zachęt.** Pośrednik nieruchomości chce szybkiej sprzedaży, a właściciel najwyższej ceny.\n\nWedług autora w XVIII w. kapitanom płacono od każdego więźnia zaokrętowanego do transportu do Australii, więc nie dbali o to, że wielu umierało po drodze. Gdy zaczęto płacić od więźnia, który dotarł żywy, śmiertelność spadła gwałtownie niemal z dnia na dzień. Wniosek: przy stałej stawce wykonawca robi minimum, a premia za wzrost zrównuje jego cele z naszymi."
+    },
+    {
+     "t": "Strategia bezwzględnego spustu",
+     "d": "**Współpracujesz w pełni, ale po pierwszej zdradzie wycofujesz współpracę na zawsze, co działa jak silny środek odstraszający.** Jeśli sąsiad wie, że kradzież drabiny oznacza koniec wszelkich przysług, drabina przestaje się opłacać. Według autora dlatego państwa trzymają się umów handlowych: oszustwo grozi zerwaniem całej umowy.\n\nStrategia działa tylko wtedy, gdy groźba jest egzekwowana, bo wybaczenie uczy, że groźby są puste. Jej słabość to nieporozumienia, dlatego najmądrzejsza wersja zakłada jedno wyraźne ostrzeżenie i jasne zasady przed rozpoczęciem gry."
+    },
+    {
+     "t": "Palenie mostów",
+     "d": "**Celowe zniszczenie własnej drogi odwrotu jest wiarygodnym sygnałem, że się nie wycofasz.** W 1519 r. Hernán Cortés wylądował w Meksyku z 600 ludźmi, a widząc, że żołnierze zerkają nerwowo na statki, zatopił je.\n\nPrzeciwnik w negocjacjach czyta nasze opcje, a łatwe wyjście to słabość, bo może naciskać i czekać, aż ustąpimy. Ruch działa tylko wtedy, gdy druga strona go widzi. Autor zastrzega, że to strategia wysokiego ryzyka: Cortés wygrał, ale wielu, którzy spalili mosty, przegrało."
+    },
+    {
+     "t": "Ja dzielę, ty wybierasz",
+     "d": "**Gdy jedna osoba kroi pizzę, a druga wybiera kawałek, krojący ma interes w tym, by podzielić idealnie po równo.** Każdy większy kawałek trafiłby do wybierającego, więc jedyną ochroną krojącego jest precyzja.\n\nWedług autora państwa stosowały tę zasadę przy dzieleniu ziemi po wojnach: jedno rysuje linię na mapie, drugie wybiera stronę. Sztuczka usuwa spór, bo nie trzeba ufać drugiej stronie, wystarczy zmienić zasady gry."
+    },
+    {
+     "t": "Gra piratów",
+     "d": "**Pięciu piratów dzieli 100 złotych monet, a najstarszy, który proponuje podział, zatrzymuje 98, bo rozumuje wstecz od końca gry.** Jeśli propozycję odrzuci ponad połowa załogi, jej autor ląduje za burtą. Przy dwóch piratach remis oznacza przyjęcie, więc starszy bierze wszystko. Przy trzech wystarczy dać najmłodszemu 1 monetę, a przy czterech jedną drugiemu od końca.\n\nPrzy pięciu najstarszy kupuje głosy piratów nr 3 i 5, którzy po jego śmierci dostaliby zero: daje każdemu po monecie. Podział 98, 0, 1, 0, 1 przechodzi. Morał autora: wystarczy dać ludziom o jedną monetę więcej niż ich następna najlepsza opcja."
+    }
+   ],
+   "conclusion": "Autor pokazuje, że te strategie nie wymagają złej woli, tylko zrozumienia bodźców i tego, jak ludzie przewidują swoje ruchy. Zachęca, by rozpoznawać je, gdy ktoś stosuje je wobec nas (wabik w cenniku, salami w podwyżkach, zły glina w negocjacjach), i świadomie projektować zasady gry zamiast liczyć na dobre chęci innych.",
+   "factchecks": [
+    {
+     "claim": "W aukcji dolara ludzie płacą znacznie więcej niż 1 dolar",
+     "verdict": "prawda",
+     "note": "Grę opisał Martin Shubik w 1971 r.; licytujący, minimalizując stratę, regularnie przebijają wartość banknotu.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): opis gry - hasło \"Dollar auction\"",
+       "https://en.wikipedia.org/wiki/Dollar_auction"
+      ]
+     ]
+    },
+    {
+     "claim": "Po dodaniu pakietu druk plus online za 125 dolarów prawie wszyscy wybrali pakiet",
+     "verdict": "prawda",
+     "note": "To eksperyment Dana Ariely'ego na studentach z ofertą The Economist: 84% wybrało pakiet, bez wabika 68% brało wersję online.",
+     "p": 1,
+     "src": [
+      [
+       "Wikipedia (ang.): efekt wabika - hasło \"Decoy effect\"",
+       "https://en.wikipedia.org/wiki/Decoy_effect"
+      ]
+     ]
+    },
+    {
+     "claim": "Model za 429 dolarów podwoił sprzedaż wypiekacza Williams-Sonoma za 275 dolarów",
+     "verdict": "prawda",
+     "note": "Simonson i Tversky (1992) opisują, że droższy model sprzedawał się słabo, a sprzedaż tańszego niemal się podwoiła.",
+     "p": 1,
+     "src": [
+      [
+       "Journal of Marketing Research: artykuł Simonsona i Tversky'ego \"Choice in Context\"",
+       "https://doi.org/10.1177/002224379202900301"
+      ]
+     ]
+    },
+    {
+     "claim": "Nixon chciał, by przeciwnicy uważali go za nieobliczalnego",
+     "verdict": "prawda",
+     "note": "Teorię szaleńca łączy się z polityką Nixona wobec bloku komunistycznego; badacze wątpią jednak w jej skuteczność.",
+     "p": 2,
+     "src": [
+      [
+       "Wikipedia (ang.): opis strategii - hasło \"Madman theory\"",
+       "https://en.wikipedia.org/wiki/Madman_theory"
+      ]
+     ]
+    },
+    {
+     "claim": "Rákosi przejmował władzę na Węgrzech taktyką salami",
+     "verdict": "prawda",
+     "note": "Termin przypisuje się Rákosiemu, który tak opisywał rozbijanie Partii Drobnych Rolników kawałek po kawałku.",
+     "p": 3,
+     "src": [
+      [
+       "Wikipedia (ang.): opis taktyki - hasło \"Salami tactics\"",
+       "https://en.wikipedia.org/wiki/Salami_tactics"
+      ]
+     ]
+    },
+    {
+     "claim": "Zmiana płacy kapitanów na stawkę od żywego więźnia z dnia na dzień obniżyła śmiertelność",
+     "verdict": "półprawda",
+     "note": "W 1790 r. armatorom płacono od głowy bez względu na przeżycie; reformy (od 1801 r.) poprawiały sytuację stopniowo.",
+     "p": 5,
+     "src": [
+      [
+       "Wikipedia (ang.): Druga Flota - hasło \"Second Fleet (Australia)\"",
+       "https://en.wikipedia.org/wiki/Second_Fleet_(Australia)"
+      ],
+      [
+       "Wikipedia (ang.): statki z więźniami - hasło \"Convict ship\"",
+       "https://en.wikipedia.org/wiki/Convict_ship"
+      ]
+     ]
+    },
+    {
+     "claim": "Cortés w 1519 r. zatopił własne statki, by odciąć odwrót",
+     "verdict": "prawda",
+     "note": "Cortés zatopił statki w 1519 r.; na Tenochtitlán ruszył z ok. 600 żołnierzami.",
+     "p": 7,
+     "src": [
+      [
+       "Wikipedia (ang.): biografia - hasło \"Hernán Cortés\"",
+       "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s"
+      ]
+     ]
+    },
+    {
+     "claim": "Państwa dzieliły ziemię po wojnach metodą ja dzielę, ty wybierasz",
+     "verdict": "przesada",
+     "note": "Udokumentowany przykład to Konwencja ONZ o prawie morza (obszary wydobycia na dnie oceanu), nie podziały ziemi po wojnach.",
+     "p": 8,
+     "src": [
+      [
+       "Wikipedia (ang.): opis procedury - hasło \"Divide and choose\"",
+       "https://en.wikipedia.org/wiki/Divide_and_choose"
+      ]
+     ]
+    },
+    {
+     "claim": "W grze pięciu piratów najstarszy zatrzymuje 98 monet",
+     "verdict": "prawda",
+     "note": "Klasyczne rozwiązanie łamigłówki to podział 98, 0, 1, 0, 1 (przy założeniu, że remis oznacza przyjęcie).",
+     "p": 9,
+     "src": [
+      [
+       "Wikipedia (ang.): łamigłówka - hasło \"Pirate game\"",
+       "https://en.wikipedia.org/wiki/Pirate_game"
+      ]
+     ]
+    }
+   ],
+   "bias": "Strategie podane jako uniwersalnie skuteczne, bez kosztów etycznych i ryzyka (np. teoria szaleńca rzadko działa); część anegdot uproszczona, bez źródeł."
+  },
+  {
    "id": "kUVtzoCI9EA",
    "title_pl": "Rzeczy, których nagrywanie może wkrótce stać się nielegalne",
    "title": "Things That Will Be Illegal to Record Soon",
