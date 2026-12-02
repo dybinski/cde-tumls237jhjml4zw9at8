@@ -154,6 +154,95 @@
    "bias": "Ton alarmistyczny; zapowiadane zakazy (kable, robotaksówki, patrole, sądy) nie mają podanych źródeł, a możliwości odczytu myśli i zapachu są wyolbrzymione."
   },
   {
+   "id": "AbNJtcEoqL8",
+   "title_pl": "Dziwne pasy awaryjne dla ciężarówek bez hamulców - jak działają",
+   "title": "Runaway Truck Ramps Are Weird",
+   "channel": "Practical Engineering",
+   "url": "https://www.youtube.com/watch?v=AbNJtcEoqL8",
+   "date": "2026-12-01",
+   "duration": 1058,
+   "views": 506802,
+   "section": "Technologie",
+   "transcript": "youtube",
+   "added": "2026-12-02",
+   "tags": [
+    "Technika",
+    "Nauka"
+   ],
+   "about": "Practical Engineering wyjaśnia, dlaczego ciężarówkom puszczają hamulce na zjazdach i jak projektuje się żwirowe pasy awaryjne, które je zatrzymują.",
+   "intro": "Grady z kanału Practical Engineering, inżynier budownictwa objaśniający infrastrukturę, zajmuje się pasami awaryjnymi dla ciężarówek z niesprawnymi hamulcami. Jeden z pierwszych w USA zbudowano w 1956 r. na obecnej autostradzie I-5 na północ od Castaic w Kalifornii i używano go średnio raz na 10 dni. Mimo lepszych hamulców problem nie zniknął: ruch rośnie, na górskie trasy trafiają mniej doświadczeni kierowcy, a niskie marże przewoźników odbijają się na serwisie.\n\nFilm wyjaśnia najpierw, dlaczego hamulce zawodzą na długich zjazdach, potem omawia historyczne i współczesne rodzaje pasów, z demonstracją na modelu ciężarówki Peterbilt w żwirze, i kończy się kwestiami utrzymania. Na końcu jest reklama sponsora.",
+   "points": [
+    {
+     "t": "Dlaczego hamulce zawodzą na zjazdach",
+     "d": "**Na długim zjeździe hamulce cierne nagrzewają się, a powyżej pewnej temperatury ich tarcie gwałtownie spada; to tzw. zanik siły hamowania (brake fade).** Gdy jeden hamulec się przegrzeje, pozostałe przejmują obciążenie i grzeją się szybciej, co działa kaskadowo. Najlepiej hamować silnikiem, w dużych ciężarówkach hamulcem dekompresyjnym (tzw. Jake brake), ale na za wysokim biegu to za mało, a przy rozpędzonym silniku nie da się już zredukować.\n\nLiczy się nie tylko nachylenie, ale i długość zjazdu, a najbardziej to, co jest na dole: ostry zakręt, korek czy skrzyżowanie. Dlatego pasy często dobudowuje się w miejscach, gdzie potwierdzają to dane o wypadkach. W 2019 r. w Kolorado w karambolu zginęły 4 osoby, a koło Dayton w Wyomingu w niecały rok było 7 takich wypadków."
+    },
+    {
+     "t": "Ogromna energia i trudny teren",
+     "d": "**Zatrzymanie w 10 sekund w pełni załadowanej ciężarówki jadącej ok. 145 km/h wymaga mocy porównywalnej z 2 tys. grzejników elektrycznych działających w tym czasie.** Pasy buduje się tam, gdzie budować najtrudniej: na stromych zboczach, w skale, daleko od materiałów i bez miejsca na sprzęt, więc nawet mały projekt kosztuje miliony dolarów."
+    },
+    {
+     "t": "Pierwsze rozwiązania: pod górę i w piasek",
+     "d": "**Najpierw kierowcy improwizowali, zjeżdżając na drogi leśne i zbocza, żeby zamienić energię ruchu na energię potencjalną; tak powstały pasy grawitacyjne.** Wymagają one jednak odpowiedniego terenu, a na szczycie hamulce często są wciąż zbyt gorące i ciężarówka stacza się z powrotem, składając naczepę albo wracając na autostradę.\n\nKopce piasku hamują zbyt gwałtownie i trudno kontrolować opóźnienie, co może uszkodzić pojazd lub ranić kierowcę. Piasek zanieczyszczony brudem z drogi lub zamarznięty twardnieje i przestaje hamować. Do tego kierowca w panice musi zaufać pasowi: wystarczy historia o groźnym pasie, by wolał zaryzykować jazdę do końca zjazdu."
+    },
+    {
+     "t": "Złoże hamujące ze żwiru",
+     "d": "**Najczęstszy dziś typ to złoże hamujące z luźnego, niestabilnego żwiru o jednolitej wielkości ziaren, w który koła się zapadają.** Drobniejsze cząstki zaklinowałyby się w szczelinach i zwiększyły nośność albo zatrzymywały wodę, dlatego żwir jest przesiewany, najlepiej okrągły, rzeczny, a pod nim leży nawierzchnia, by grunt go nie zanieczyszczał.\n\nZłoże często wznosi się w górę dla pomocy grawitacji, choć bywają pasy opadające razem z drogą. Warstwa żwiru grubieje wraz z długością, co daje łagodniejsze hamowanie i więcej kontroli przy wjeździe. Autor pokazuje to na modelu ciężarówki, która zatrzymuje się tuż przed końcem."
+    },
+    {
+     "t": "Testy, niepewność i zabezpieczenia",
+     "d": "**Wzory projektowe opierają się na testach, które nie zawsze idą zgodnie z planem.** W Oregonie próbowano usypywać w poprzek pasa wały żwiru; wcześniejsze testy uznano za „bardziej gwałtowne, niż oczekiwano”, z uszkodzeniami drążków kierowniczych i osi, a powtórkę przerwano z powodu szkód i niebezpiecznych reakcji pojazdów. Raport odradził wały i większość stanów utrzymuje złoża gładkie i luźne.\n\nNie znamy dokładnie oporu toczenia żwiru, prędkości, masy ani rozkładu osi ciężarówki, a pas nie może być za krótki. Dlatego na końcu bywają tłumiki zderzeń, a nowsze systemy mechaniczne łapią ciężarówkę siatkami jak liny hamujące na lotniskowcach, zamiast wysadzać zbocze pod ok. 300-metrowy pas."
+    },
+    {
+     "t": "Utrzymanie i darmowe użycie",
+     "d": "**Z pasa żwirowego ciężarówka nie wyjedzie sama, więc obok potrzebna jest droga dojazdowa dla holowników z kotwami w ziemi.** Po każdym użyciu trzeba wyrównać żwir i co jakiś czas go spulchniać, a pasy muszą być dobrze oznakowane.\n\nPasy naprawdę są używane: samo Kolorado notuje 20-40 użyć rocznie. Korzystanie jest darmowe, by kierowca nie wahał się z obawy o koszty czy pracę; mandaty dostają tylko ci, którzy parkują przed wjazdem albo testują tam quady."
+    }
+   ],
+   "conclusion": "Autor pokazuje, że prosty z wyglądu pas żwirowy kryje mnóstwo obliczeń, testów i kompromisów kosztowych, a jego celem jest uczynienie najstraszniejszego dnia w życiu kierowcy ciężarówki mniej niebezpiecznym. Holowanie kosztuje dużo mniej niż wypadek, więc służby drogowe chcą, by kierowcy z pasów korzystali.",
+   "factchecks": [
+    {
+     "claim": "W 2019 r. w Kolorado karambol z udziałem 28 pojazdów zabił 4 osoby",
+     "verdict": "prawda",
+     "note": "Karambol na I-70 w Lakewood 25 kwietnia 2019 r.: ciężarówka bez hamulców minęła pas awaryjny, zginęły 4 osoby.",
+     "p": 0,
+     "src": [
+      [
+       "CNN: relacja o karambolu na I-70 (2019)",
+       "https://www.cnn.com/2019/04/26/us/colorado-lakewood-i-70-fiery-crash/index.html"
+      ],
+      [
+       "Wikipedia (ang.): opis wypadku - hasło \"2019 Lakewood semi-truck crash\"",
+       "https://en.wikipedia.org/wiki/2019_Lakewood_semi-truck_crash"
+      ]
+     ]
+    },
+    {
+     "claim": "Złoża hamujące zatrzymują pojazd oporem toczenia w luźnym żwirze",
+     "verdict": "prawda",
+     "note": "Hasło opisuje złoże żwirowe działające przez opór toczenia; długość zależy od masy, prędkości, nachylenia i rodzaju żwiru.",
+     "p": 3,
+     "src": [
+      [
+       "Wikipedia (ang.): pas awaryjny - hasło \"Runaway truck ramp\"",
+       "https://en.wikipedia.org/wiki/Runaway_truck_ramp"
+      ]
+     ]
+    },
+    {
+     "claim": "Hamulce cierne tracą skuteczność po przegrzaniu (brake fade)",
+     "verdict": "prawda",
+     "note": "Zanik siły hamowania przy wysokiej temperaturze to dobrze opisane zjawisko, groźne zwłaszcza na długich zjazdach.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): zanik siły hamowania - hasło \"Brake fade\"",
+       "https://en.wikipedia.org/wiki/Brake_fade"
+      ]
+     ]
+    }
+   ],
+   "bias": "Rzetelny materiał oparty na podręcznikach stanowych departamentów transportu; perspektywa wyłącznie amerykańska, na końcu reklama sponsora."
+  },
+  {
    "id": "S08t7GVxHEE",
    "title_pl": "Umiejętności, które robią wrażenie, a da się ich nauczyć w kilka minut",
    "title": "Skills That Look Impressive But Are Embarrassingly Easy To Learn",
@@ -30971,6 +31060,78 @@
    "bias": "Sponsoring Incogni na końcu; uproszczenie metalurgii ziaren dla narracji wideo."
   },
   {
+   "id": "7oHqZbOjl48",
+   "title_pl": "Pizza z XIX-wiecznego Neapolu i prawda o narodzinach margherity",
+   "title": "Pizza from 19th Century Naples",
+   "channel": "Tasting History with Max Miller",
+   "url": "https://www.youtube.com/watch?v=7oHqZbOjl48",
+   "date": "2026-05-26",
+   "duration": 1577,
+   "views": 953038,
+   "section": "Historia",
+   "transcript": "youtube",
+   "added": "2026-12-02",
+   "tags": [
+    "Historia"
+   ],
+   "about": "Max Miller odtwarza margheritę z opisów z XIX w. i rozbiera legendę o Esposito i królowej Małgorzacie z 1889 r., opartą na podejrzanym liście.",
+   "intro": "Tasting History to kanał Maxa Millera, który gotuje dania z dawnych przepisów i opowiada ich historię. Znana legenda głosi, że margheritę wymyślił Raffaele Esposito w 1889 r. na wizytę królowej Małgorzaty w Neapolu, układając pomidor, mozzarellę i bazylię w barwach flagi zjednoczonych Włoch. Autor twierdzi, że dowodów jest bardzo mało, a taka pizza istniała w Neapolu, może pod inną nazwą, już dekady wcześniej.\n\nFilm przeplata przepis odtworzony z opisów z połowy XIX w. z historią neapolitańskiej pizzy: jak ją jedli najbiedniejsi, co pisali o niej podróżnicy i pisarze, i jak rodziła się legenda margherity. W środku jest reklama sponsora, aplikacji Babbel.",
+   "points": [
+    {
+     "t": "Pizza bez jednego przepisu",
+     "d": "**Dziś stowarzyszenie we Włoszech kodyfikuje, czym jest pizza neapolitańska, ale 150 lat temu każdy pizzaiolo robił ją po swojemu.** Poza Neapolem większość ludzi uważała pizzę raczej za deser, coś jak słodki sernik, a pizza wytrawna była jedzeniem najbiedniejszych neapolitańczyków, lazzaroni.\n\nPopularne były wersje z samą oliwą, czosnkiem i anchois. Opis z 1853 r. wymienia tarty ser ze smalcem, kilka liści bazylii, plastry mozzarelli i czasem pomidory; bez szynki i małży byłaby to według autora pierwsza margherita."
+    },
+    {
+     "t": "Ciasto: na drożdżach czy bez?",
+     "d": "**Autor robi ciasto z 300 g mąki typu 00, 175 ml wody, 1,5 g suchych drożdży i 1,5 łyżeczki soli, wyrabia 7-10 minut i zostawia na 2-3 godziny, a najlepiej na dobę w lodówce.** Przyznaje, że to tylko jedna możliwa wersja: dawniej używano raczej zakwasu, choć znano też drożdże prasowane.\n\nAleksander Dumas pisał, że pizzę robi się z ciasta chlebowego, czyli dobrze wyrośniętego, a Gaetano Valeriani w 1847 r. nazwał ją płaskim chlebem bez drożdży i dlatego niestrawnym, choć zarazem wspominał o wyrośniętych brzegach. Według autora różniło się to zależnie od piekarza."
+    },
+    {
+     "t": "Plastry pomidora zamiast sosu",
+     "d": "**W żadnym starym opisie autor nie znalazł sosu pomidorowego na takiej pizzy; sos był tylko na marinarze z anchois, a pozostałe pizze miały pomidory w plastrach.** Samuel Morse, wynalazca alfabetu Morse'a, opisał w latach 30. XIX w. pizzę z plastrami pomidora i rybkami jako najbardziej mdlące ciasto, wyglądające jak chleb wyjęty z kanału.\n\nNajdokładniejszy opis z lat 60. XIX w. zostawił Anglik: ciasto rozpłaszczone dłonią na grubość pół muffinki, „polane” mozzarellą przypominającą ubitą śmietankę, z tartym serem, ziołami i pomidorem, pieczone 5 minut i podawane od razu, z „ortodoksyjną” chrupkością. Autor używa więc stracciatelli z burraty, plastrów mozzarelli z bawolego mleka i małych pomidorów typu San Marzano."
+    },
+    {
+     "t": "Pieczenie w domowym piekarniku",
+     "d": "**W piecu opalanym drewnem, nagrzanym do ok. 480°C, pizza piecze się 90 sekund do 2 minut, a w zwykłym piekarniku przy 230-260°C 8-9 minut.** W tym drugim przypadku bazylię trzeba dodać w połowie, bo inaczej się spali, i warto mieć kamień do pizzy. Autorowi wiatrak piekarnika zdmuchnął bazylię, więc i tak dodał ją później."
+    },
+    {
+     "t": "Pizza biednych i bogatych",
+     "d": "**Pizza jako słodkie pieczywo dominowała w wyobrażeniach do początku XX w.: Pellegrino Artusi w słynnej książce kucharskiej z 1891 r. podał dwie „pizze”, obie deserowe, m.in. kruche ciasto z ricottą, migdałami i cukrem.** Dla zwykłych neapolitańczyków pizza była jednak tym, co dziś. Dumas pisał, że lazzaroni jedzą latem arbuzy, a zimą pizzę, której cena zależała od wielkości, dodatków i świeżości; tygodniowa pizza mogła zastąpić suchary okrętowe.\n\nUliczni sprzedawcy trzymali kawałki pizzy cały dzień na zimnie, słońcu i wśród much, a Carlo Collodi, autor „Pinokia”, pisał o jej „wyszukanym brudzie”. Mimo to inny przybysz zauważył, że w pizzeriach arystokraci jedzą obok własnych woźniców, a opis z 1853 r. pokazuje bezrobotnych młodzieńców, z których jeden przy rachunku znika „z pilnej potrzeby”."
+    },
+    {
+     "t": "Legenda z 1889 r. i podejrzany list",
+     "d": "**Według legendy w czerwcu 1889 r. Esposito z żoną Marią Giovanną Brandi podał parze królewskiej trzy pizze, a królowa najbardziej pochwaliła tę z pomidorem, mozzarellą i bazylią.** Na dowód pokazuje się list z dworu z 11 czerwca 1889 r. Para nie przebywała jednak razem w pałacu Capodimonte, a list odnalazł się dopiero w latach 30., gdy krewni żony przejęli lokal i przemianowali go na Pizzeria Brandi.\n\nList nazywa Esposito „Esposito Brandi”, czyli nazwiskiem żony, podpis Camilla Galliego według historyka Zachary'ego Nowaka nie przypomina innych jego podpisów, a pieczęć używano dekady później. Autor uważa list za fałszerstwo. Esposito nazwał lokal na cześć królowej już w 1883 r., a w 1880 r. rzymska gazeta opisała wizytę na dworze teścia Esposito, Giovanniego Brandiego, od którego królowa zamówiła pizze z rybą i krewetkami."
+    }
+   ],
+   "conclusion": "Autor przekonuje, że „oryginalna margherita” to raczej zbiór wariantów niż jeden przepis, a słynna historia z 1889 r. to w dużej mierze zmyślona rodzinna legenda reklamowa. Jego odtworzona pizza z plastrami pomidora smakuje inaczej niż współczesna, ale bardzo dobrze, bo według niego nie ma złej pizzy.",
+   "factchecks": [
+    {
+     "claim": "List z dworu z 1889 r. do Esposito jest prawdopodobnie fałszerstwem",
+     "verdict": "prawda",
+     "note": "Historyk Zachary Nowak (2014) uznał opowieść za „wymyśloną tradycję”, a list za podejrzany; hasło streszcza jego argumenty.",
+     "p": 4,
+     "src": [
+      [
+       "Wikipedia (ang.): historia pizzy - hasło \"Pizza Margherita\"",
+       "https://en.wikipedia.org/wiki/Pizza_Margherita"
+      ]
+     ]
+    },
+    {
+     "claim": "Pellegrino Artusi wydał w 1891 r. słynną włoską książkę kucharską",
+     "verdict": "prawda",
+     "note": "„La scienza in cucina e l'arte di mangiar bene” ukazała się w 1891 r. i stała się klasyką kuchni włoskiej.",
+     "p": 3,
+     "src": [
+      [
+       "Wikipedia (ang.): biografia autora - hasło \"Pellegrino Artusi\"",
+       "https://en.wikipedia.org/wiki/Pellegrino_Artusi"
+      ]
+     ]
+    }
+   ],
+   "bias": "Rzetelne źródłowo i z dystansem; dzisiejszą rekonstrukcję autor sam nazywa przybliżeniem. Zawiera reklamę sponsora i własnej książki."
+  },
+  {
    "id": "Woz8RYQnbhU",
    "title_pl": "McGill Big 3 robione poprawnie - szczegóły, które zmieniają efekt",
    "title": "Your McGill Big 3 Is Wrong (Here's Why Your Back Still Hurts)!",
@@ -42919,6 +43080,83 @@
    "bias": "Rzetelny i wyważony; autor jasno oddziela antyczne źródła liter od późniejszych przeróbek."
   },
   {
+   "id": "jPJCYrxqyT8",
+   "title_pl": "Najbardziej nieprawdopodobna metoda budowy tuneli: tunele zatapiane",
+   "title": "The Most Implausible Tunneling Method",
+   "channel": "Practical Engineering",
+   "url": "https://www.youtube.com/watch?v=jPJCYrxqyT8",
+   "date": "2025-05-20",
+   "duration": 931,
+   "views": 2280697,
+   "section": "Technologie",
+   "transcript": "youtube",
+   "added": "2026-12-02",
+   "tags": [
+    "Technika",
+    "Nauka"
+   ],
+   "about": "Practical Engineering pokazuje budowę tuneli zatapianych: segmenty z suchego doku holowane jak barki, osadzane w rowie i uszczelniane wodą.",
+   "intro": "Grady z kanału Practical Engineering, inżynier budownictwa objaśniający infrastrukturę, zaczyna od Baltimore. Autostradę I-95 planowano przeprowadzić przez port wysokim mostem, który przytłoczyłby Fort McHenry, symbol obrony przed Brytyjczykami w wojnie 1812 r. i inspirację hymnu USA. Zamiast tego wybrano tunel pod wodą, ale nie drążony, tylko złożony z prefabrykowanych segmentów opuszczanych z powierzchni.\n\nFilm wyjaśnia, dlaczego taka metoda bywa lepsza od mostu i tunelu drążonego, a potem krok po kroku: budowa segmentów, holowanie, przygotowanie dna, opuszczanie, łączenie i zasypywanie. Kończy się wadami metody, przykładami tuneli i reklamą sponsora.",
+   "points": [
+    {
+     "t": "Dlaczego nie most i nie tunel drążony",
+     "d": "**Mosty nad żeglownymi wodami muszą być bardzo wysokie, a ponieważ nachylenie dróg, a tym bardziej torów, jest ograniczone, potrzebują długich i drogich dojazdów.** Tunele zajmują mniej miejsca na powierzchni, ale drążone muszą leżeć głęboko, z grubą warstwą gruntu nad stropem.\n\nTunel zatapiany kładzie się z góry, więc może być najkrótszy możliwy w danym miejscu, a zwykle też najtańszy, co ma znaczenie, bo tunele to niemal najdroższy sposób przemieszczania się. Maszyny drążące robią tylko okrągły przekrój, z marnowaną przestrzenią u góry i u dołu, a segmenty zatapiane mogą mieć dowolny kształt, np. szeroki dla drogi i kolei razem."
+    },
+    {
+     "t": "Segmenty, które pływają",
+     "d": "**Segmenty buduje się w suchych dokach lub stoczniach, gdzie dużo łatwiej o materiały i pracę niż pod ziemią czy pod wodą.** Mogą mieć ponad 200 m długości, ale są głównie wypełnione powietrzem, więc po zamknięciu końców grodziami pływają. Wystarczy zalać dok i odholować je holownikami jak barkę.\n\nDlatego każdy segment najpierw projektuje się jak jednostkę pływającą: masa, wyporność i wyważenie muszą zapobiec przechyleniu, zanim zacznie on pełnić funkcję konstrukcji."
+    },
+    {
+     "t": "Rów i fundament na dnie",
+     "d": "**Segment opuszcza katamaranowa barka montażowa, czyli pływająca suwnica, a balast wodny w zbiornikach pozwala mu zatonąć.** Leży jednak w płytkim rowie wybranym pogłębiarką chwytakową lub ssącą, by chronić go przed prądami, zwierzętami i kotwicami statków.\n\nMiękki osad na dnie nie przeszkadza, bo segment pełen powietrza jest zwykle lżejszy od usuniętego gruntu. Wystarczy warstwa żwiru lub kamienia sypana rurą zsypową i wyrównana stalowym zgarniakiem, ciągniętym jak podwodny spych, z zaskakującą dokładnością nawet na dużej głębokości."
+    },
+    {
+     "t": "Opuszczanie i uszczelnianie połączenia",
+     "d": "**Opuszczanie to najdelikatniejszy etap, bo każde przesunięcie może uniemożliwić uszczelnienie styku z sąsiednim segmentem, a pracę trzeba zmieścić w krótkim oknie pogody, pływów i ruchu statków.** Segment ma na czole gumową uszczelkę, czasem wieżę pomiarową wystającą nad wodę. Siłowniki hydrauliczne, podłączane przez nurków albo zdalnie, dociągają go do poprzedniego.\n\nPotem zawory w grodziach spuszczają wodę spomiędzy nich. Powstaje ogromna różnica ciśnień: woda napiera na drugi koniec segmentu i dociska go do sąsiada jeszcze mocniej, wzmacniając uszczelnienie."
+    },
+    {
+     "t": "Połączenie ruchome i zasypka blokująca",
+     "d": "**Styk segmentów nie jest skręcony jak kołnierz rury, tylko ma pewną swobodę ruchu, by znosić zmiany temperatury, osiadanie i wahania poziomu wody.** Przenosi ściskanie osiowe, a klucze lub kołki przenoszą siły ścinające, ale nie momenty zginające i prawie nie rozciąganie.\n\nDlatego tak ważna jest zasypka: pierwsza warstwa z kanciastego, samozagęszczającego się kamienia nazywa się blokującą, bo trzyma segment na miejscu. Na wierzch idzie warstwa ochronna przed prądami, czasem z pasami dużych głazów, które wyrywają kotwicę z dna. Potem usuwa się grodzie (przy zasadzie co najmniej dwóch grodzi między ludźmi a wodą) i montuje drugą uszczelkę typu omega."
+    },
+    {
+     "t": "Wady i przykłady na świecie",
+     "d": "**Największa wada to szkody na dnie: pogłębianie niszczy siedliska, mąci wodę i może uwolnić zakopane zanieczyszczenia z czasów słabszych przepisów.** Łagodzą to szczelne chwytaki i planowanie prac poza okresami np. migracji ryb, ale pewne zakłócenia są nieuniknione.\n\nNa świecie powstało ok. 150 takich tuneli, m.in. na połączeniu Øresund między Danią a Szwecją, Busan-Geoje w Korei Płd., Marmaray pod Bosforem, Fort McHenry w Baltimore i tunel BART między Oakland a San Francisco. Budowany tunel pod Bełtem Fehmarn między Danią a Niemcami będzie najdłuższym tunelem zatapianym na świecie."
+    }
+   ],
+   "conclusion": "Autor podsumowuje, że tunel zatapiany wygląda na proste składanie klocków, a w rzeczywistości przypomina raczej budowę bazy na Księżycu: ogromne segmenty pływają jak statki i są precyzyjnie osadzane pod wodą, wśród pływów i prądów. Po ukończeniu nic w środku nie zdradza, jak niezwykle powstał.",
+   "factchecks": [
+    {
+     "claim": "Tunel pod Bełtem Fehmarn będzie najdłuższym tunelem zatapianym",
+     "verdict": "prawda",
+     "note": "Obecny rekord ma ok. 6,7-kilometrowy tunel mostu Hongkong-Zhuhai-Makau (2018); Fehmarn ma go przewyższyć.",
+     "p": 5,
+     "src": [
+      [
+       "Wikipedia (ang.): metoda budowy - hasło \"Immersed tube\"",
+       "https://en.wikipedia.org/wiki/Immersed_tube"
+      ],
+      [
+       "Wikipedia (ang.): połączenie Dania-Niemcy - hasło \"Fehmarn Belt fixed link\"",
+       "https://en.wikipedia.org/wiki/Fehmarn_Belt_fixed_link"
+      ]
+     ]
+    },
+    {
+     "claim": "Tunel Fort McHenry w Baltimore zbudowano metodą zatapiania zamiast mostu",
+     "verdict": "prawda",
+     "note": "Tunel I-95 otwarty w 1985 r. złożono z zatapianych segmentów, m.in. by nie górować nad Fortem McHenry.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): tunel w Baltimore - hasło \"Fort McHenry Tunnel\"",
+       "https://en.wikipedia.org/wiki/Fort_McHenry_Tunnel"
+      ]
+     ]
+    }
+   ],
+   "bias": "Rzetelny i wyważony materiał, uczciwie omawia szkody środowiskowe; na końcu reklama sponsora."
+  },
+  {
    "id": "x71Y5ijW4DU",
    "title_pl": "Ból dolnego odcinka pleców: edukacja, mity i ćwiczenia (E3 Rehab)",
    "title": "Lower Back Pain Rehab (Exercises | Education | Myths | Prevention)",
@@ -44686,6 +44924,102 @@
    "bias": "Autor uczciwie mówi, że idzie pod prąd, ale przedstawia głównie badania potwierdzające jego tezę; część prac wiąże jednak niektóre cechy postawy z bólem."
   },
   {
+   "id": "bvtpdYqp7fU",
+   "title_pl": "Jak polskie wojsko broni się codziennie w sieci? Gen. Karol Molenda",
+   "title": "Jak polskie wojsko walczy codziennie w sieci? || gen. dyw. Karol Molenda - didaskalia# 123",
+   "channel": "didaskalia",
+   "url": "https://www.youtube.com/watch?v=bvtpdYqp7fU",
+   "date": "2025-03-23",
+   "duration": 4290,
+   "views": 113432,
+   "section": "Didaskalia",
+   "transcript": "youtube",
+   "added": "2026-12-02",
+   "tags": [
+    "Technologie"
+   ],
+   "about": "Dowódca Wojsk Obrony Cyberprzestrzeni o tysiącach incydentów rocznie, grupach APT, AI i komputerach kwantowych oraz o cyberhigienie na co dzień.",
+   "intro": "Didaskalia to program wywiadów Patrycjusza Wyżgi. Gościem jest gen. dyw. Karol Molenda, dowódca Komponentu Wojsk Obrony Cyberprzestrzeni, który po raz drugi przychodzi do programu. Rozmowa dotyczy tego, kto atakuje polską infrastrukturę, jak wojsko się broni, jak sztuczna inteligencja i komputery kwantowe zmieniają tę dziedzinę i kiedy cyberatak można uznać za akt wojny.\n\nDruga część jest bardzo praktyczna: generał mówi o czynniku ludzkim, socjotechnice i o tym, jak zwykły użytkownik powinien dbać o hasła i konta. Na początku jest reklama sponsora, platformy Odoo, oraz zapowiedź nowego kanału prowadzącego, Horyzonty.",
+   "points": [
+    {
+     "t": "Ponad 4200 incydentów w rok",
+     "d": "**Według generała w cyberprzestrzeni nie ma czasu pokoju, jest czas rywalizacji, konfliktu i ewentualnie wojny, a Polska jest dziś w fazie konfliktu.** W zeszłym roku jego formacja obsłużyła ok. 4230 incydentów, czyli prób ataku, które wymagały reakcji zespołu, średnio co dwie godziny; ataków odbitych automatycznie nikt nie liczy. Żaden z tych ataków się nie powiódł. Najgroźniejsze są według niego ciche włamania, w których przeciwnik buduje przyczółek, by wykorzystać go później, dlatego zespoły aktywnie szukają takich śladów także u partnerów."
+    },
+    {
+     "t": "Kto atakuje: grupy APT i przestępcy",
+     "d": "**Wojsko śledzi ok. 16 grup APT, czyli wyspecjalizowanych zespołów finansowanych przez służby lub armie państw, głównie z kierunku rosyjskiego (np. APT28 i APT29) oraz jedną lub dwie z Białorusi.** Atrybucja nie jest prosta, bo grupy często działają pod obcą flagą, ale dobre analizy wskazują nawet konkretne osoby, co widać m.in. na listach poszukiwanych FBI. Japońscy partnerzy dzielą się wiedzą o grupach chińskich. Grupy związane z Koreą Północną specjalizują się w ransomware i kradzieży pieniędzy, uderzając w zwykłych użytkowników, a nie w lepiej chronione systemy wojskowe."
+    },
+    {
+     "t": "Pomoc przy wyborach w Mołdawii i na Litwie",
+     "d": "**Oficerowie formacji wchodzili w skład unijnego zespołu szybkiego reagowania (projekt PESCO), który na prośbę Mołdawii i Litwy testował zabezpieczenia i monitorował infrastrukturę podczas wyborów.** W Mołdawii zatrzymywali m.in. kampanie phishingowe, na Litwie prób było niewiele. Doświadczenia przekazano polskim instytucjom, takim jak ABW i NASK. Generał uważa, że kolejnym polem rywalizacji może być domena kognitywna, czyli wpływ na poglądy, i z niepokojem obserwuje zamykanie się ludzi w bańkach informacyjnych tworzonych przez algorytmy."
+    },
+    {
+     "t": "Sztuczna inteligencja w wojsku",
+     "d": "**W dowództwie komponentu powstaje centrum implementacji sztucznej inteligencji, a chodzi nie o chatboty, lecz o analizę ogromnych ilości danych z czujników, wyszukiwanie wzorców i rekomendacje dla dowódcy.** Decyzję ma nadal podejmować człowiek. Testowane jest rozpoznawanie obiektów w obrazie z dronów, a przyszłością mogą być roje dronów komunikujących się ze sobą, które dokończą zadanie mimo zakłóceń łączności. Generał przyznaje, że autonomiczne decyzje maszyn rodzą pytania etyczne, które są dyskutowane w NATO."
+    },
+    {
+     "t": "Komputer kwantowy i kwantowy klucz",
+     "d": "**Większość dzisiejszych szyfrów opiera się na trudnych problemach matematycznych, które algorytmy kwantowe, np. Shora, mogą rozwiązać szybko, dlatego trwa przechodzenie na kryptografię odporną na komputery kwantowe.** Projekt zainicjowany przez zespół generała w 2021 r. doprowadził do zbudowania przez konsorcjum pod przewodnictwem Politechniki Warszawskiej demonstratora komputera kwantowego, który według niego przeszedł testy. Pokazano też łączność z kwantową dystrybucją klucza: próba podsłuchu zmienia stan fotonów, więc zostaje wykryta."
+    },
+    {
+     "t": "Kiedy cyberatak staje się wojną",
+     "d": "**Według generała za akt wojny można by uznać atak, który zniszczy znaczną część infrastruktury, zwłaszcza krytycznej, albo spowoduje ofiary, np. wielogodzinną awarię prądu w Warszawie, w której giną ludzie.** Wtedy pełnomocnik rządu ds. cyberbezpieczeństwa zwołuje zespół ds. incydentu krytycznego i przydziela zadania ABW i wojsku. Największym wyzwaniem pozostaje atrybucja. Formacja ma pełne spektrum zdolności, także ofensywnych, a jej zespoły atakują własne systemy, by sprawdzić zabezpieczenia, oraz zastawiają pułapki (honeypoty), by obserwować przeciwników."
+    },
+    {
+     "t": "Bezpieczeństwo to proces, nie stan",
+     "d": "**System całkowicie odporny na włamania można mieć tylko odłączony od prądu, więc systemy trzeba stale sprawdzać, wzmacniać i monitorować.** Rośnie ryzyko w łańcuchach dostaw, gdzie podwykonawcy mają swoich podwykonawców, a dane wymieniane z partnerami są tak bezpieczne jak ich infrastruktura. Według generała cyberbezpieczeństwo to gra zespołowa i element bezpieczeństwa narodowego. Bez pracy jego formacji przeciwnik mógłby według niego wynieść jawne dane wojskowe w kilkadziesiąt minut, a z wielu jawnych danych da się złożyć raport niejawny."
+    },
+    {
+     "t": "Czynnik ludzki i ściana wstydu",
+     "d": "**W 70-80% ataków kluczowy jest człowiek: przeciwnicy rzadziej wykorzystują luki techniczne, a częściej socjotechnikę.** Zdarzały się wiadomości z pozornie zaufanych skrzynek, bez złośliwych załączników, tylko z prośbą o informacje. Dlatego zespół co roku przeprowadza kontrolowane ataki socjotechniczne nawet na liderów, także na samego generała. Kto da się złapać, trafia na „ścianę wstydu” i musi przejść szkolenie z cyberhigieny zakończone certyfikatem; zdarzało się to nawet ekspertom z 15-letnim stażem."
+    },
+    {
+     "t": "Praktyczne rady dla użytkowników",
+     "d": "**Polski sektor bankowy jest według generała bardzo dobrze zabezpieczony, a większość strat to skutek socjotechniki, np. gdy ktoś przez telefon namówi ofiarę do instalacji aplikacji i potwierdzania transakcji.** Na szkoleniach tylko ok. 10% osób uważa, że może paść ofiarą ataku. Generał radzi aktualizować sprzęt, nie odpowiadać na niespodziewane maile i używać długich, złożonych haseł, unikalnych dla każdej usługi i trzymanych w menedżerze haseł, zamiast zmieniać je co 30 dni. Najważniejsze jest uwierzytelnianie wieloskładnikowe, np. klucz sprzętowy albo kod SMS."
+    }
+   ],
+   "conclusion": "Rozmowa pokazuje, że cyberobrona to codzienna, cicha praca, w której technologia jest ważna, ale najsłabszym ogniwem zwykle pozostaje człowiek. Według gościa najlepszą ochroną dla każdego są edukacja, świadomość, że można paść ofiarą, oraz proste nawyki: unikalne hasła i drugi składnik logowania.",
+   "factchecks": [
+    {
+     "claim": "Lepiej mieć długie, unikalne hasła niż wymuszać ich zmianę co 30 dni",
+     "verdict": "prawda",
+     "note": "Wytyczne NIST od 2017 r. odradzają wymuszanie regularnej zmiany haseł bez powodu.",
+     "p": 8,
+     "src": [
+      [
+       "Wikipedia (ang.): zasady haseł - hasło \"Password policy\"",
+       "https://en.wikipedia.org/wiki/Password_policy"
+      ]
+     ]
+    },
+    {
+     "claim": "Algorytm Shora może złamać dzisiejsze szyfry na komputerze kwantowym",
+     "verdict": "prawda",
+     "note": "Szybko rozkłada liczby na czynniki, co zagraża m.in. RSA, ale wymaga dużego komputera kwantowego, którego jeszcze nie ma.",
+     "p": 4,
+     "src": [
+      [
+       "Wikipedia (ang.): opis algorytmu - hasło \"Shor's algorithm\"",
+       "https://en.wikipedia.org/wiki/Shor%27s_algorithm"
+      ]
+     ]
+    },
+    {
+     "claim": "Próba podsłuchu kwantowej dystrybucji klucza zostaje wykryta",
+     "verdict": "prawda",
+     "note": "Pomiar stanu kwantowego zaburza go, co pozwala wykryć podsłuch; w praktyce bezpieczeństwo zależy też od implementacji.",
+     "p": 4,
+     "src": [
+      [
+       "Wikipedia (ang.): opis metody - hasło \"Quantum key distribution\"",
+       "https://en.wikipedia.org/wiki/Quantum_key_distribution"
+      ]
+     ]
+    }
+   ],
+   "bias": "Wywiad z dowódcą wojskowym, przyjazny i bez krytycznych pytań; liczby i sukcesy pochodzą od samej formacji. Rady dotyczące cyberhigieny są rzetelne."
+  },
+  {
    "id": "iLkdWhqbqgY",
    "title_pl": "Księgarnie, biblioteki i bestsellery starożytnego Rzymu",
    "title": "Why the Romans Stopped Reading Books",
@@ -45942,6 +46276,94 @@
    "bias": "Rzetelny przegląd badań; autor sam zaznacza niepewność. Promuje na końcu własne programy rehabilitacyjne."
   },
   {
+   "id": "CG6ZoMpgIqM",
+   "title_pl": "Program socjalny, który żywił milion Rzymian",
+   "title": "The Welfare Program that Fed a Million Romans",
+   "channel": "toldinstone",
+   "url": "https://www.youtube.com/watch?v=CG6ZoMpgIqM",
+   "date": "2025-02-07",
+   "duration": 670,
+   "views": 196259,
+   "section": "Historia",
+   "transcript": "youtube",
+   "added": "2026-12-02",
+   "tags": [
+    "Historia"
+   ],
+   "about": "Toldinstone opisuje, jak Rzym sprowadzał zboże z Egiptu i Afryki i jak działał darmowy przydział zboża dla ok. 200 tys. obywateli.",
+   "intro": "Toldinstone to kanał Garretta Ryana, historyka starożytności, o codziennym życiu w Rzymie. W czasach, gdy większość miast liczyła kilka tysięcy mieszkańców, Rzym miał milion. Imperium u szczytu liczyło ok. 70 mln ludzi, mniej więcej jedną trzecią ludzkości, więc w samym Rzymie mieszkał co 70. Rzymianin i co 200. człowiek. Takiego miasta nie dało się wykarmić z okolicznych ziem ani nawet z Italii.\n\nFilm opisuje najpierw łańcuch dostaw: skąd szło zboże, jak je zbierano i przewożono. Potem omawia słynny darmowy przydział zboża, jego organizację i polityczne znaczenie oraz to, jak długo przetrwał.",
+   "points": [
+    {
+     "t": "Chleb jako podstawa diety",
+     "d": "**Według jednego z szacunków roczny import podstawowej żywności do Rzymu mógł przekraczać 400 tys. ton, z czego ok. połowę stanowiło zboże.** Rzymianin czerpał z chleba ok. 3/4 kalorii i zjadał ok. 200 kg zboża rocznie. Starożytni lekarze zauważali u rzymskich dzieci krzywe nogi, objaw krzywicy wywołanej dietą złożoną niemal z samego chleba.\n\nDo Rzymu płynęły też oliwa, wino, sos rybny i luksusy, od indyjskiego pieprzu po hibernujące ślimaki. Pszenicę eksportowały tylko nieliczne regiony: Sycylia, Sardynia i Afryka Północna (dzisiejsza Tunezja i wschodnia Algieria), ale główny spichlerz stolicy stanowił Egipt."
+    },
+    {
+     "t": "Zboże jako podatek i barki-giganty",
+     "d": "**Większość zboża z prowincji trafiała do Rzymu jako podatek w naturze: za Cycerona państwo zabierało piątą część sycylijskich zbiorów.** Za cesarstwa rolnicy w Egipcie i Afryce płacili czynsze zbożem, które sami musieli wymłócić, oczyścić i dostarczyć do państwowego spichlerza.\n\nGdy przeciętny statek handlowy mieścił ok. 100 ton, wielka barka zbożowa brała 1000 ton lub więcej. Pisarz Lukian widział w II w. w Atenach statek długi na ok. 55 m i szeroki na ponad 14 m, wielkości dużego okrętu liniowego z czasów napoleońskich. Barki były prywatne, a cesarze kusili kapitanów dobrymi warunkami, zwłaszcza za rejsy zimą; na takiej barce rozbił się na Malcie św. Paweł."
+    },
+    {
+     "t": "Flotylla, port i magazyny",
+     "d": "**Egipskie transporty płynęły razem w wielkiej flotylli, a pojawienie się szybkich statków pocztowych na jej czele było co roku świętem w Puteoli, gdzie flota cumowała do I w.** Później zboże wyładowywano w ogromnym sztucznym porcie Portus u ujścia Tybru.\n\nW Rzymie trzymano je w kolosalnych magazynach: należące do cesarzy Horrea Galbana zajmowały prawie 21 tys. m², niewiele mniej niż Koloseum."
+    },
+    {
+     "t": "Darmowy przydział zboża",
+     "d": "**Przydział wprowadził pod koniec republiki trybun Klodiusz, który zboże i tak dotowane przez państwo uczynił darmowym dla wielu plebejuszy; August i jego następcy go usystematyzowali i dodali oliwę, wieprzowinę i wino.** Za cesarzy ok. 200 tys. osób, mniej więcej piąta część mieszkańców, dostawało co miesiąc pięć modiusów, ok. 33 kg, czyli tyle, ile potrzeba jednemu dorosłemu.\n\nNie był to znak biedy, tylko symbol statusu, bo przysługiwał wyłącznie obywatelom od dawna mieszkającym w stolicy; niektórzy chwalili się nim na nagrobkach. Uprawnieni dostawali żeton (tessera frumentaria) i odbierali zboże w Porticus Minucia na Polu Marsowym w jednym z 44 okienek w wyznaczony dzień. Epitafium pewnego chłopca podaje, że odbierał zboże 10. dnia w okienku 39."
+    },
+    {
+     "t": "Od zboża do chleba i kontroli cen",
+     "d": "**Do III w. odbiorcy nieśli zboże do piekarzy; za Septymiusza Sewera państwo przejęło mielenie i pieczenie, stawiając młyny wodne przy akweduktach, a miesięczne przydziały zastąpił codzienny chleb.** Nagrobek piekarza Eurysacesa, który wzbogacił się na pieczeniu z państwowej pszenicy, stoi wciąż przy Porta Maggiore.\n\nPrzydział obejmował mniejszość, ale z polityki taniego zboża korzystali wszyscy: w kryzysach cesarze ustalali ceny maksymalne, limity zakupów i zwiększali przydziały, nadzorowali przewoźników i piekarzy oraz sprzedawali państwowe zboże po zaniżonych cenach."
+    },
+    {
+     "t": "Dlaczego cesarze musieli karmić Rzym",
+     "d": "**Każdy wzrost ceny zboża groził głodem setkom tysięcy ludzi spoza przydziału, a bunty głodowe były stałym problemem.** W 75 r. p.n.e. głodny tłum groził zlinczowaniem konsulów, a ponad sto lat później inny obrzucił cesarza Klaudiusza czerstwym chlebem.\n\nKarmienie jednego miasta nadwyżkami całego basenu Morza Śródziemnego było też pokazem władzy i potwierdzeniem szczególnej pozycji ludu rzymskiego. Na monetach przedstawiano boginię Annonę, uosobienie zaopatrzenia w zboże, często z dziobem statku."
+    },
+    {
+     "t": "Jak długo przetrwał przydział",
+     "d": "**Mimo ogromnych kosztów przydział przetrwał do późnej starożytności.** W Konstantynopolu, gdzie wzorowany na rzymskim system wprowadził Konstantyn, trwał do podboju Egiptu przez Persów. Rzymski zakończyła okupacja Afryki Północnej przez Wandalów, ale po upadku zachodniego cesarstwa wskrzesił go gocki król Teodoryk, który rozumiał, że następca cesarzy musi karmić Rzym."
+    }
+   ],
+   "conclusion": "Autor pokazuje, że darmowe zboże nie było po prostu „chlebem dla motłochu”, tylko gigantycznym systemem logistycznym, podatkowym i politycznym, który utrzymywał przy życiu milionowe miasto i legitymizował władzę cesarzy. Kto chciał rządzić po cesarzach, musiał przejąć i ten obowiązek.",
+   "factchecks": [
+    {
+     "claim": "Za cesarzy ok. 200 tys. osób dostawało co miesiąc pięć modiusów zboża",
+     "verdict": "prawda",
+     "note": "August ustalił liczbę uprawnionych na ok. 200 tys.; przydział wynosił pięć modiusów miesięcznie.",
+     "p": 3,
+     "src": [
+      [
+       "Wikipedia (ang.): zaopatrzenie Rzymu w zboże - hasło \"Cura Annonae\"",
+       "https://en.wikipedia.org/wiki/Cura_Annonae"
+      ]
+     ]
+    },
+    {
+     "claim": "Lukian opisał statek zbożowy długi na ok. 55 m i szeroki na ok. 14 m",
+     "verdict": "prawda",
+     "note": "Statek „Isis” z dialogu Lukiana (ok. 150 r.) miał ok. 180 stóp długości, 45 stóp szerokości i ok. 1200 ton nośności.",
+     "p": 1,
+     "src": [
+      [
+       "Wikipedia (ang.): rzymski statek zbożowy - hasło \"Isis (ship)\"",
+       "https://en.wikipedia.org/wiki/Isis_(ship)"
+      ]
+     ]
+    },
+    {
+     "claim": "Horrea Galbana zajmowały prawie 21 tys. m²",
+     "verdict": "nie da się sprawdzić",
+     "note": "Wymiary magazynów są szacowane na podstawie fragmentów planu Forma Urbis i wykopalisk; podawane wartości się różnią.",
+     "p": 2,
+     "src": [
+      [
+       "Wikipedia (ang.): magazyny w Rzymie - hasło \"Horrea Galbana\"",
+       "https://en.wikipedia.org/wiki/Horrea_Galbana"
+      ]
+     ]
+    }
+   ],
+   "bias": "Rzetelny wykład historyka; skupia się na Rzymie i pomija koszty systemu dla prowincji, z których zboże ściągano jako podatek."
+  },
+  {
    "id": "1ztGpGjO60o",
    "title_pl": "Co jest w studzience kanalizacyjnej (manhole)",
    "title": "What’s Inside a Manhole?",
@@ -46758,6 +47180,87 @@
    "bias": "Autor sam jest twarzą krytykowanego nurtu i reklamuje własną książkę i aplikację; mimo to uczciwie przyznaje błędy i ograniczenia badań."
   },
   {
+   "id": "kC6KbLIyoNk",
+   "title_pl": "Najdłuższe budowy w historii: od greckich świątyń po katedry",
+   "title": "The Longest Construction Projects in History",
+   "channel": "toldinstone",
+   "url": "https://www.youtube.com/watch?v=kC6KbLIyoNk",
+   "date": "2024-12-20",
+   "duration": 563,
+   "views": 242501,
+   "section": "Historia",
+   "transcript": "youtube",
+   "added": "2026-12-02",
+   "tags": [
+    "Historia",
+    "Technika"
+   ],
+   "about": "Toldinstone zestawia budowy trwające wieki: Sagrada Família, katedry w Mediolanie i Kolonii, greckie świątynie i Bazylika św. Piotra.",
+   "intro": "Toldinstone to kanał Garretta Ryana, historyka starożytności. Punktem wyjścia jest barcelońska Sagrada Família, budowana od 1882 r. i najczęściej odwiedzana atrakcja miasta (prawie 5 mln gości rocznie). Dziś, gdy wieżowce i stadiony powstają w kilka lat, jej budowa uchodzi za legendarnie długą, ale przed nowoczesnymi maszynami i finansowaniem wielkie projekty często trwały wieki.\n\nFilm przechodzi od średniowiecznych katedr do greckich świątyń, które według autora są rekordzistami, i kończy się Bazyliką św. Piotra oraz sponsorowaną prezentacją jej cyfrowego modelu przygotowanego przez Microsoft i Watykan.",
+   "points": [
+    {
+     "t": "Sagrada Família i typowe tempo katedr",
+     "d": "**Ostatnia i najwyższa wieża Sagrady Famílii miała zostać zwieńczona w 2026 r., a dekoracja fasad potrwa według autora co najmniej do 2034 r.** Niewiele średniowiecznych katedr ukończono za życia jednego pokolenia. Wyjątkami były katedra w Chartres, której harmonia wynika z budowy w ćwierć wieku, i katedra św. Pawła w Londynie, zbudowana w 35 lat pod okiem jednego architekta, Christophera Wrena.\n\nTypowe były raczej Notre-Dame w Paryżu, budowana prawie 200 lat, czy katedra w Yorku, budowana ok. 250 lat."
+    },
+    {
+     "t": "Mediolan: 579 lat",
+     "d": "**Katedrę w Mediolanie, trzeci co do wielkości kościół świata, zaczęto w 1386 r. z woli księcia Gian Galeazza Viscontiego, a dekorację ukończono w 1965 r.** Prawie połowę zbudowano w 15 lat, ale potem prace utknęły: kopułę wzniesiono na początku XVI w., a nawę ukończono na tyle, by konsekrować kościół, dopiero w 1577 r.\n\nFasadę składano w XVII i XVIII w. i ukończono na polecenie Napoleona, który obiecał za nią zapłacić, ale nie zapłacił. Na zewnątrz stanęło łącznie 2245 posągów."
+    },
+    {
+     "t": "Kolonia: 632 lata i dźwig na wieży",
+     "d": "**Katedrę w Kolonii zaczęto w 1248 r., a ostatni kamień położono w 1880 r.** Najpierw powstały apsyda i chór (XIV w.), potem dolne partie nawy (XV w.), aż prace stanęły, gdy południowa wieża osiągnęła ok. jednej trzeciej wysokości.\n\nPrzez prawie 300 lat panoramę miasta wyznaczał nieruchomy drewniany dźwig na kikucie wieży. Budowę wznowiono na początku XIX w. z pomocą rządu Prus, który pokrył ok. jednej trzeciej kosztów, według oryginalnych planów, ale nowoczesnymi metodami."
+    },
+    {
+     "t": "Greckie świątynie: rekordziści",
+     "d": "**Poza murami obronnymi, wałami i kompleksami rosnącymi przez wieki, jak Stonehenge czy Karnak, najdłuższe budowy to według autora kolosalne świątynie greckie.** Świątynię Apollina w Didymie zaczęto za Aleksandra Wielkiego; mimo najazdów Galatów i piratów naos (główną salę) ukończono w II w. p.n.e., ale po ponad sześciu wiekach stało tylko 72 ze 122 planowanych kolumn.\n\nŚwiątynię Zeusa Olimpijskiego w Atenach, cztery razy większą od Partenonu, zaczęli ok. 520 r. p.n.e. tyrani Hippiasz i Hipparch. Wznowił ją w II w. p.n.e. Antioch IV, część kolumn Sulla wywiózł do Rzymu, a ukończył ją dopiero cesarz Hadrian, ok. 650 lat po terminie. Świątynia Hery na Samos (od ok. 530 r. p.n.e., 155 kolumn) nigdy nie została ukończona; 800 lat prac przerwali Goci w połowie III w."
+    },
+    {
+     "t": "Bazylika św. Piotra i jej cyfrowy model",
+     "d": "**Najgłośniejszą długą budową Europy była Bazylika św. Piotra, zaczęta w 1506 r. przez papieża Juliusza II i ukończona w 1626 r., a kontrowersje budziło bardziej jej koszt niż tempo: ok. 47 mln skudów, dziś równowartość dziesiątek miliardów.** Prace wewnątrz trwały jeszcze dekady.\n\nW części sponsorowanej autor prezentuje cyfrowy model bazyliki stworzony przez Microsoft i Watykan na podstawie ponad 400 tys. zdjęć, z mozaikami kopuły i wykopaliskami pod ołtarzem, w tym rzymskimi graffiti przy tradycyjnym grobie Piotra. Nazywa go najważniejszym narzędziem do poznania bazyliki."
+    }
+   ],
+   "conclusion": "Autor pokazuje, że długość budowy Sagrady Famílii nie jest niczym wyjątkowym w historii: przed nowoczesną techniką i finansami monumentalne budowle powstawały przez pokolenia, często z wielowiekowymi przerwami, a niektóre nie zostały ukończone nigdy.",
+   "factchecks": [
+    {
+     "claim": "Najwyższa wieża Sagrady Famílii miała zostać zwieńczona w 2026 r.",
+     "verdict": "prawda",
+     "note": "Ostatni element centralnej wieży Jezusa zamontowano 20 lutego 2026 r.; prace dekoracyjne trwają nadal.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): bazylika w Barcelonie - hasło \"Sagrada Família\"",
+       "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+      ]
+     ]
+    },
+    {
+     "claim": "Katedrę w Kolonii budowano od 1248 do 1880 r.",
+     "verdict": "prawda",
+     "note": "Budowę zaczęto w 1248 r., a według średniowiecznego planu ukończono w 1880 r.",
+     "p": 2,
+     "src": [
+      [
+       "Wikipedia (ang.): katedra - hasło \"Cologne Cathedral\"",
+       "https://en.wikipedia.org/wiki/Cologne_Cathedral"
+      ]
+     ]
+    },
+    {
+     "claim": "Katedrę w Mediolanie zaczęto w 1386 r., a ostatnie detale ukończono w 1965 r.",
+     "verdict": "prawda",
+     "note": "Hasło podaje start budowy w 1386 r. i ukończenie ostatnich detali w 1965 r.",
+     "p": 1,
+     "src": [
+      [
+       "Wikipedia (ang.): katedra - hasło \"Milan Cathedral\"",
+       "https://en.wikipedia.org/wiki/Milan_Cathedral"
+      ]
+     ]
+    }
+   ],
+   "bias": "Rzetelny przegląd, ale ostatnia część to entuzjastyczna reklama projektu Microsoftu, którą autor ocenia bez dystansu."
+  },
+  {
    "id": "TuqKAWRSQwQ",
    "title_pl": "Prof. Marcin Matczak: trudne czasy, słabi ludzie? Wiatr, odroczona gratyfikacja, rytuały",
    "title": "Trudne czasy, słabi ludzie? prof. Marcin Matczak didaskalia#108",
@@ -46850,6 +47353,78 @@
     }
    ],
    "bias": "Esej światopoglądowy, mocno konserwatywny w ocenie współczesności; tezy o młodych to uogólnienia. W pełnym odcinku są wątki polityczne i religijne."
+  },
+  {
+   "id": "5Y4_2glCPH0",
+   "title_pl": "Dlaczego rzymscy cesarze nie budowali piramid?",
+   "title": "Why didn't Roman Emperors build Pyramids?",
+   "channel": "toldinstone",
+   "url": "https://www.youtube.com/watch?v=5Y4_2glCPH0",
+   "date": "2024-12-06",
+   "duration": 655,
+   "views": 149385,
+   "section": "Historia",
+   "transcript": "youtube",
+   "added": "2026-12-02",
+   "tags": [
+    "Historia"
+   ],
+   "about": "Garrett Ryan rozważa, jak Rzymianie zbudowaliby kopię Wielkiej Piramidy w Egipcie i dlaczego żaden cesarz nawet tego nie planował.",
+   "intro": "Toldinstone to kanał historyka Garretta Ryana o codzienności i ciekawostkach starożytnego Rzymu. Tym razem autor stawia hipotetyczne pytanie: co by było, gdyby rzymski cesarz postanowił zbudować w Egipcie budowlę na miarę Wielkiej Piramidy Cheopsa. Rzymianie podziwiali piramidy, a niektórzy bogacze stawiali sobie mniejsze piramidalne grobowce, ale żaden cesarz nie spoczął w piramidzie.\n\nAutor omawia, skąd wziąłby się pracownicy, jakich technik i materiałów użyliby Rzymianie oraz czym ich budowla różniłaby się od pierwowzoru. Na koniec wyjaśnia, dlaczego taki projekt nie miałby dla cesarza sensu politycznego ani kulturowego. W środku jest reklama krzesła biurowego sponsora.",
+   "points": [
+    {
+     "t": "Wielka Piramida w oczach Rzymian",
+     "d": "**Piramidę Cheopsa z XXVII w. p.n.e. tworzy ok. 2,3 mln bloków o średniej masie ponad 2 t i przez prawie 4000 lat była najwyższą budowlą świata, dopóki nie przewyższyły jej wieże średniowiecznych katedr.** Każdy Rzymianin zwiedzający Egipt ją oglądał, choć Pliniusz Starszy uważał piramidy za przejaw megalomanii. Cesarska piramida byłaby według autora katastrofą wizerunkową: znakiem tyranii, ekstrawagancji i odrzuceniem rzymskich zasad."
+    },
+    {
+     "t": "Skąd wziąć robotników",
+     "d": "**Faraonowie Starego Państwa budowali w porze wylewu Nilu, gdy pola były zalane, a rolnicy bez pracy, i cesarz zapewne zrobiłby tak samo.** Rzemieślników dostarczyłby Memfis, wciąż spore miasto. Rolnicy w rzymskim Egipcie musieli co roku przez kilka dni naprawiać groble i kanały, a ten system pracy przymusowej dało się rozszerzyć na budowę. Pomogłyby też cechowe stowarzyszenia rzemieślników, którym państwo zlecało już produkcję dla wojska."
+    },
+    {
+     "t": "Wzór: piramida Cestiusza",
+     "d": "**Wskazówek dostarcza piramida Cestiusza w Rzymie, grobowiec bogatego urzędnika z czasów Augusta: 100 stóp rzymskich (ok. 30 m) szerokości i 125 stóp (ok. 36 m) wysokości.** Ma okładzinę z białego marmuru, ale rdzeń z rzymskiego betonu, a komorę grobową z prostym sklepieniem kolebkowym. Rzymska kopia Wielkiej Piramidy miałaby więc łuki i sklepienia z betonu oblicowanego cegłą zamiast ogromnych płyt granitowych nad komorami i korytarzami."
+    },
+    {
+     "t": "Kamień zamiast betonu",
+     "d": "**Autor wątpi jednak, by cała kopia powstała z betonu, bo rzymski beton schnął powoli i odkształcał się pod dużym ciężarem; mur kamienny był pewniejszy.** Robotnicy Cheopsa obrabiali wapień drewnianymi pobijakami i miedzianymi dłutami, które trzeba było często ostrzyć. Rzymianie z żelaznymi narzędziami pracowaliby znacznie wydajniej i robili regularniejsze bloki, łatwiejsze do układania niż często nieregularne kamienie wypełnienia dawnych piramid."
+    },
+    {
+     "t": "Transport i podnoszenie bloków",
+     "d": "**Wapień brano by z najbliższej okolicy, a kamienie okładziny spławiano Nilem w sposób niemal niezmieniony od czasów faraonów.** Bloki ciągnięto na saniach po ubitych okruchach skalnych, a barki dobijały jak najbliżej budowy, może do sztucznego basenu wypełnianego wylewem. Herodot sądził, że bloki podnoszono dźwigniami, Diodor, że wciągano je po nasypach, a Pliniusz, że po rampach z soli rozpuszczanej wodą. Rzymscy budowniczowie w Egipcie znali za to dźwigi, których Stare Państwo nie miało."
+    },
+    {
+     "t": "Szybciej, ale bez sensu",
+     "d": "**Wielka Piramida wymagała dziesiątek tysięcy ludzi pracujących sezonowo przez co najmniej 20 lat; Rzymianie dzięki dźwigom, żelazu i organizacji zbudowaliby kopię teoretycznie stosunkowo szybko.** Nawet gdyby centrum cesarstwa przeniosło się do Aleksandrii, czego mogliby chcieć Juliusz Cezar, Marek Antoniusz czy buntownicy jak Awidiusz Kasjusz, pochówek cesarza w piramidzie nie miałby sensu. Cesarze rządzili Egiptem, ale nie byli jego częścią: stali poza świętą więzią faraona z poddanymi, która nadawała piramidom znaczenie."
+    }
+   ],
+   "conclusion": "Według autora Rzymianie mieli środki techniczne i organizacyjne, by powtórzyć dzieło Cheopsa, ale brakowało im powodu. Bez wiary w boskiego króla, która uzasadniała ogromny wysiłek, piramida byłaby tylko stertą kamieni.",
+   "factchecks": [
+    {
+     "claim": "Wielka Piramida była najwyższą budowlą świata przez prawie 4000 lat",
+     "verdict": "prawda",
+     "note": "Hasło podaje ponad 3700 lat; „prawie 4000” to zaokrąglenie, ale sens jest poprawny.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): opis budowli - hasło \"Great Pyramid of Giza\"",
+       "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+      ]
+     ]
+    },
+    {
+     "claim": "Piramida Cestiusza ma 100 stóp rzymskich szerokości i 125 stóp wysokości",
+     "verdict": "prawda",
+     "note": "Hasło podaje 29,6 m podstawy i 37 m wysokości, czyli zgodnie z wymiarami w stopach.",
+     "p": 2,
+     "src": [
+      [
+       "Wikipedia (ang.): opis grobowca - hasło \"Pyramid of Cestius\"",
+       "https://en.wikipedia.org/wiki/Pyramid_of_Cestius"
+      ]
+     ]
+    }
+   ],
+   "bias": "Rozważanie hipotetyczne, oparte na źródłach i rzetelnie oddzielające fakty od spekulacji. Zawiera reklamę sponsora."
   },
   {
    "id": "PZLKB8k2BQQ",
@@ -47372,6 +47947,84 @@
     }
    ],
    "bias": "Rzetelny, z modelem i wykresem; transkrypt miejscami nieczytelny. Na końcu reklama serwisu Nebula."
+  },
+  {
+   "id": "ruYa_x2Yxg4",
+   "title_pl": "Flanger Davida Bowiego: Eventide Instant Flanger i fortepian z „Ashes to Ashes”",
+   "title": "The David Bowie Flanger",
+   "channel": "Alex Ball",
+   "url": "https://www.youtube.com/watch?v=ruYa_x2Yxg4",
+   "date": "2024-10-30",
+   "duration": 762,
+   "views": 175472,
+   "section": "Technologie",
+   "transcript": "whisper",
+   "added": "2026-12-02",
+   "tags": [
+    "Technika",
+    "Historia",
+    "Muzyka"
+   ],
+   "about": "Alex Ball wyjaśnia, czym jest flanging, jak działa vintage'owy Eventide Instant Flanger i jak Tony Visconti użył go na fortepianie w „Ashes to Ashes”.",
+   "intro": "Alex Ball, muzyk i youtuber zajmujący się historią syntezatorów i efektów, bierze na warsztat Instant Flanger firmy Eventide z lat 70. To właśnie tym procesorem producent Tony Visconti uzyskał nietypowe brzmienie fortepianu w utworze Davida Bowiego „Ashes to Ashes”. Żeby to zrozumieć, trzeba najpierw wiedzieć, czym jest flanging.\n\nFilm idzie od mechanicznego flangingu na taśmach przez układy opóźniające i funkcje urządzenia po próbę odtworzenia brzmienia z płyty na pianinie autora, z przykładami dźwiękowymi.",
+   "points": [
+    {
+     "t": "Flanging na taśmach",
+     "d": "**Pierwotnie flanging robiło się mechanicznie: dwa magnetofony odtwarzały to samo nagranie synchronicznie, a wynik nagrywano na trzeci.** Inżynier przyspieszał jedną maszynę o milisekundy, nie tyle, by powstało echo, a potem przyhamowywał ją palcem na brzegu szpuli (ang. flange), aż zostawała w tyle.\n\nGdy dwa sygnały przesuwają się względem siebie w małym zakresie czasu, w widmie powstają wycięcia, które na spektrogramie wyglądają jak zęby grzebienia; stąd nazwa „filtrowanie grzebieniowe”. Efekt był popularny w psychodelicznych latach 60., najsłynniej w „Itchycoo Park” Small Faces, ale drogi, pracochłonny i trudny do wykonania."
+    },
+    {
+     "t": "Układy BBD i pierwsze efekty elektroniczne",
+     "d": "**Elektroniczny flanger umożliwiły analogowe układy opóźniające typu BBD (bucket brigade, „łańcuch wiader”), które opóźniają sygnał i przy okazji przyjemnie go barwią.** Wcześniej, w 1971 r., Eventide wypuścił Instant Phaser, też mający naśladować flanging taśmowy; wtedy nie odróżniano jeszcze phasingu od flangingu.\n\nNa układach BBD powstały kompaktowe delaye, chorusy, ensemble i flangery."
+    },
+    {
+     "t": "Co potrafi Instant Flanger",
+     "d": "**Instant Flanger ma dwa układy BBD połączone szeregowo, co daje dłuższe opóźnienie, mniejszą utratę wysokich tonów i drugie wyjście z sygnałem po jednym BBD.** Dwa opóźnione sygnały i sygnał suchy pozwalają robić efekty pseudostereo.\n\nPokrętło Bounce naśladuje „sprężynowanie” magnetofonu, który po puszczeniu szpuli nie wraca płynnie do prędkości; autor śmieje się, że to vintage'owy efekt udający jeszcze starszy efekt. Depth miesza wyjścia i sygnał suchy, zmieniając fazę i barwę. Modulację daje oscylator LFO i/lub odwracalny detektor obwiedni, a wejście jack służy do zdalnego sterowania."
+    },
+    {
+     "t": "Fortepian z „Ashes to Ashes”",
+     "d": "**Visconti chciał nagrać w „Ashes to Ashes” stereofoniczne organy Wurlitzer, ale instrument był zepsuty, więc próbował uzyskać coś podobnego flangerem i wyszło mu coś ciekawszego.** Autor odtwarza to na pianinie: flanger z szybkim trójkątnym LFO, detektor obwiedni i pogłos (Visconti użył płytowego, autor sprężynowego). Modulacja wysokości przypomina według autora efekt Dopplera, jak przejeżdżający wóz strażacki.\n\nWażne, że efekt nagrano od razu, a nie dodano w miksie, więc pianista, według autora Roy Bittan, słyszał go i grał pod niego. Autorowi podoba się takie podejście: decydujesz się na efekt i idziesz za nim."
+    }
+   ],
+   "conclusion": "Autor pokazuje, że legendarne brzmienia często rodzą się z przypadku i ograniczeń, jak zepsuty Wurlitzer, oraz z odwagi, by nagrać efekt od razu i się do niego zobowiązać. Instant Flanger to według niego wciąż bogate narzędzie, a próbki z pianina udostępnia wspierającym na Patreonie.",
+   "factchecks": [
+    {
+     "claim": "Visconti uzyskał brzmienie fortepianu w „Ashes to Ashes” flangerem, a grał Roy Bittan",
+     "verdict": "prawda",
+     "note": "Hasło o utworze wymienia Roya Bittana (fortepian z flangerem) i podaje, że brzmienie stworzył Visconti.",
+     "p": 3,
+     "src": [
+      [
+       "Wikipedia (ang.): utwór Bowiego - hasło \"Ashes to Ashes (David Bowie song)\"",
+       "https://en.wikipedia.org/wiki/Ashes_to_Ashes_(David_Bowie_song)"
+      ]
+     ]
+    },
+    {
+     "claim": "„Itchycoo Park” Small Faces to najsłynniejszy przykład flangingu z lat 60.",
+     "verdict": "prawda",
+     "note": "Utwór z 1967 r. był jednym z pierwszych singli popowych z flangingiem, słyszalnym w łączniku po refrenie.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): singel Small Faces - hasło \"Itchycoo Park\"",
+       "https://en.wikipedia.org/wiki/Itchycoo_Park"
+      ]
+     ]
+    },
+    {
+     "claim": "Instant Flanger to wczesny elektroniczny flanger firmy Eventide",
+     "verdict": "prawda",
+     "note": "Hasło o flangingu podaje Eventide Instant Flanger (1975) jako wczesny przykład flangera na układach scalonych.",
+     "p": 1,
+     "src": [
+      [
+       "Wikipedia (ang.): efekt dźwiękowy - hasło \"Flanging\"",
+       "https://en.wikipedia.org/wiki/Flanging"
+      ]
+     ]
+    }
+   ],
+   "bias": "Pasjonacki, rzetelny materiał; historia nagrania opiera się na wywiadzie Viscontiego dla kanału producenta urządzenia (Eventide)."
   },
   {
    "id": "seRBLLNIa-s",
@@ -48203,6 +48856,75 @@
     }
    ],
    "bias": "Rzetelna demonstracja z przyznanymi błędami; model jest uproszczony (prawie 2D). Reklama maszynek do golenia na końcu."
+  },
+  {
+   "id": "XRCprhlz4D8",
+   "title_pl": "Czujniki ruchu PIR: dwubitowa kamera zasilana kryształami",
+   "title": "Passive infrared motion sensors: a two-bit camera powered by crystals",
+   "channel": "Technology Connections",
+   "url": "https://www.youtube.com/watch?v=XRCprhlz4D8",
+   "date": "2024-07-25",
+   "duration": 973,
+   "views": 1138559,
+   "section": "Technologie",
+   "transcript": "youtube",
+   "added": "2026-12-02",
+   "tags": [
+    "Technika",
+    "Nauka"
+   ],
+   "about": "Technology Connections rozbiera pasywny czujnik podczerwieni: kryształy piroelektryczne o przeciwnej polaryzacji, tranzystor FET i soczewki Fresnela.",
+   "intro": "Technology Connections to kanał Aleca Watsona o codziennych urządzeniach i ich niedocenianej pomysłowości. Tym razem bierze na warsztat czujniki ruchu, a konkretnie najpopularniejszy typ: pasywny czujnik podczerwieni (PIR) z lamp i oświetlenia. Wiadomo, że wykrywa ciepło ciała, ale jak odróżnia ruch od samej obecności czegoś ciepłego?\n\nFilm idzie od fizyki (promieniowanie cieplne, piroelektryczność) przez rozcięty szlifierką czujnik po soczewki i regulację zasięgu. Autor tłumaczy krok po kroku, dlaczego każdy element jest tam, gdzie jest, i kończy wyjaśnieniem, dlaczego nie robi reklam.",
+   "points": [
+    {
+     "t": "Świecimy w podczerwieni, a kryształy to czują",
+     "d": "**Każde ciało cieplejsze od zera absolutnego emituje promieniowanie cieplne, więc ludzie świecą w podczerwieni i lekko ogrzewają wszystko wokół.** Niektóre kryształy są piroelektryczne: przy ogrzaniu wytwarzają odrobinę napięcia. Autor podaje jako przykład azotek galu.\n\nNapięcie jest maleńkie, ale podpięte do bramki bardzo czułego tranzystora polowego (FET) daje wyraźny sygnał. Kłopot: kryształ reaguje tylko na zmianę temperatury, więc po wyrównaniu się temperatury sygnał znika, a pojedynczy kryształ reagowałby też np. na włączony grzejnik."
+    },
+    {
+     "t": "Dwa kryształy o przeciwnej polaryzacji",
+     "d": "**Kluczowy trik to dwa elementy piroelektryczne o przeciwnej polaryzacji połączone z jednym tranzystorem.** Gdy całość nagrzewa się równomiernie, np. od błysku pioruna, napięcia się znoszą i nic się nie dzieje. Gdy grzeje się tylko jedna połowa, powstaje różnica napięć, która otwiera FET i daje impuls na wyjściu sygnałowym.\n\nAutor rozciął metalową obudowę szlifierką Dremel i znalazł pod filtrem światła widzialnego strukturę w kształcie litery H nad małym tranzystorem. Uczciwie przyznaje, że nie jest pewien, z czego są kryształy i ile ich jest, a układ w kartach katalogowych bywa różny."
+    },
+    {
+     "t": "Soczewka jak kula dyskotekowa na odwrót",
+     "d": "**Matowa plastikowa kopułka to zestaw soczewek Fresnela przepuszczających podczerwień; w rozebranym czujniku autor naliczył 28.** Każda soczewka patrzy na wąski wycinek przestrzeni i rzuca ciepło ciała jako rozmyte plamki do wnętrza obudowy.\n\nGdy się poruszasz, plamki przesuwają się i przechodzą przez kryształ, grzejąc najpierw jedną połowę, potem drugą. Autor porównuje to do kuli dyskotekowej, której plamki światła wędrują po ścianach, tylko w odwrotną stronę. Czujniki z gładkim okienkiem zamiast soczewek mają w środku segmentowe lustro, które działa tak samo."
+    },
+    {
+     "t": "Regulacja zasięgu to liczenie impulsów",
+     "d": "**Pokrętło „distance” w module lampy zewnętrznej nie zmienia optyki, tylko liczbę impulsów, które muszą pojawić się w danym czasie, by zapalić światło.** Mniejsze soczewki u dołu dają słabsze plamki i patrzą w inne strony, więc trzeba być bliżej, żeby wywołać ich więcej i szybciej.\n\nPółkulista soczewka typu „piłka golfowa” z lamp solarnych i czujników sufitowych ma szersze pole widzenia, ale małe elementy, więc krótki zasięg i słabo regulowaną czułość. Rozmiarem soczewek można też dobrać, jak duże stworzenie ma wyzwalać czujnik; tak działają czujniki alarmowe ignorujące zwierzęta domowe."
+    },
+    {
+     "t": "Bez reklam dzięki widzom",
+     "d": "**Autor wyjaśnia, że nigdy nie robił segmentów sponsorowanych, bo utrzymują go wspierający na Patreonie.** Nie potępia twórców, którzy czytają reklamy, ale cieszy się, że nie musi czytać słów napisanych przez agencję PR, i dziękuje wspierającym."
+    }
+   ],
+   "conclusion": "Autor pokazuje, że czujnik PIR robi coś skrajnie prostego, w zasadzie jest „dwubitową kamerą”, ale sprytne połączenie kryształów o przeciwnej polaryzacji, tranzystora i segmentowej optyki sprawia, że reaguje na ruch, a nie na samo ciepło. Cała sztuka tkwi w projekcie soczewek i kalibracji.",
+   "factchecks": [
+    {
+     "claim": "Czujniki PIR łączą elementy w układ różnicowy, który znosi równomierne nagrzanie",
+     "verdict": "prawda",
+     "note": "Hasło opisuje pary elementów połączone przeciwnie, przez co wzrost podczerwieni na całym czujniku sam się znosi.",
+     "p": 1,
+     "src": [
+      [
+       "Wikipedia (ang.): czujnik PIR - hasło \"Passive infrared sensor\"",
+       "https://en.wikipedia.org/wiki/Passive_infrared_sensor"
+      ]
+     ]
+    },
+    {
+     "claim": "Azotek galu to przykład kryształu piroelektrycznego",
+     "verdict": "prawda",
+     "note": "Azotek galu jest piroelektryczny, ale w czujnikach PIR stosuje się zwykle inne materiały, np. tantalan litu; autor sam to zastrzega.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): zjawisko piroelektryczne - hasło \"Pyroelectricity\"",
+       "https://en.wikipedia.org/wiki/Pyroelectricity"
+      ]
+     ]
+    }
+   ],
+   "bias": "Rzetelne i ostrożne objaśnienie; autor otwarcie mówi, czego nie wie o budowie kryształu. Brak istotnych przekłamań."
   },
   {
    "id": "uhghy9pFIPY",
@@ -49055,6 +49777,94 @@
     }
    ],
    "bias": "Rzetelny, eksperymentalny, z zastrzeżeniami co do ograniczeń modeli; reklama Incogni."
+  },
+  {
+   "id": "1o8ktldjcog",
+   "title_pl": "Czarny płomień, okulary szklarzy i test okularów dla daltonistów",
+   "title": "Light sucking flames look like magic",
+   "channel": "Steve Mould",
+   "url": "https://www.youtube.com/watch?v=1o8ktldjcog",
+   "date": "2024-05-27",
+   "duration": 1084,
+   "views": 4545035,
+   "section": "Ciekawostki",
+   "transcript": "youtube",
+   "added": "2026-12-02",
+   "tags": [
+    "Nauka"
+   ],
+   "about": "Steve Mould pokazuje płomień, który w świetle lampy sodowej wygląda na czarny, wyjaśnia widma atomów i sprawdza, jak działają okulary EnChroma.",
+   "intro": "Steve Mould to brytyjski popularyzator nauki, który w domowych eksperymentach wyjaśnia zjawiska fizyczne. Tutaj zaczyna od płomienia, który bez żadnych trików wygląda na czarny, i tłumaczy, skąd się to bierze. Kluczem jest stara sodowa lampa uliczna i to, że atomy pochłaniają ten sam kolor światła, który emitują.\n\nPrzy okazji autor pokazuje okulary szklarzy, które usuwają oślepiający pomarańczowy blask, i spektrometrem z kamery internetowej sprawdza, co z widmem światła robią okulary EnChroma dla osób z daltonizmem. Na koniec opowiada, po co palnik Bunsena ma regulację powietrza. W środku jest reklama sponsora, platformy Odoo.",
+   "points": [
+    {
+     "t": "Lampa sodowa i zerowy wskaźnik CRI",
+     "d": "**Płomień wygląda na czarny w świetle sodowej lampy ulicznej, bardzo wydajnej, ale fatalnej w oddawaniu barw.** Wskaźnik CRI mówi, jak dobrze źródło światła oddaje naturalne kolory: słońce ma 100, a lampa sodowa 0. Wzbudzony elektron, spadając na niższy orbital, wysyła foton o ściśle określonej energii, a energia decyduje o kolorze. Sód ma w zakresie widzialnym praktycznie jedno przejście, dające pomarańczowożółte światło o długości ok. 590 nm, podczas gdy np. ksenon daje wiele linii, które razem wyglądają na białe."
+    },
+    {
+     "t": "Widmo pochłaniania, czyli skąd czerń",
+     "d": "**Atom sodu nie tylko emituje foton przy przejściu elektronu z orbitalu 3p na 3s, ale też pochłania foton o dokładnie tej samej energii, ani mniejszej, ani większej.** Autor pali metanol, który daje prawie niewidoczny płomień, i dodaje słonej wody. Ciepło odparowuje i wzbudza sód, więc płomień świeci na pomarańczowo, ale zawiera też atomy sodu w stanie podstawowym, które chłoną fotony 590 nm z lampy. Lampa jest dużo jaśniejsza niż sam płomień, więc jego własne światło nie ma znaczenia."
+    },
+    {
+     "t": "Dlaczego pochłonięte światło nie wraca",
+     "d": "**Atom sodu prawie od razu wypromieniowuje pochłonięty foton, ale w zupełnie przypadkowym kierunku.** Światło ze ściany za płomieniem, lecąc do kamery, przechodzi przez płomień, a ponownie wysłane fotony rzadko trafiają w obiektyw. Światło jest więc rozpraszane na wszystkie strony i za płomieniem zostaje ciemna plama."
+    },
+    {
+     "t": "Okulary szklarzy",
+     "d": "**Szkło zawiera trochę sodu, więc rozgrzane palnikiem świeci tak jasno na pomarańczowo, że szklarz z University College London ledwo widzi, co robi.** Specjalne okulary całkowicie wycinają ten blask. Spektrometr pokazuje w nich wąską lukę dokładnie przy linii sodu, uzyskaną dzięki neodymowi i prazeodymowi. Sód w szkle by się nie nadawał, bo w ciele stałym jego widmo jest inne niż w gazie, a lantanowce mają elektrony walencyjne ukryte głębiej, więc ich widmo prawie nie zależy od otoczenia."
+    },
+    {
+     "t": "Spektrometr z kamery i dublet sodu",
+     "d": "**Spektrometr za mniej niż 200 funtów to kamera internetowa z usuniętym filtrem podczerwieni, szczelina i siatka dyfrakcyjna w tekturowej tubie; podobny sprzęt kosztuje ok. 1000 funtów.** Rozdzielczość ok. 2 nm nie wystarcza, by rozdzielić dwie linie sodu oddalone o ok. 0,6 nm. Rozszczepienie bierze się ze spinu elektronu i jego oddziaływania z momentem pędu orbitalu: ustawienia zgodne i przeciwne mają nieco inną energię. W widmie słońca widać też spadek w podczerwieni od tlenu w atmosferze."
+    },
+    {
+     "t": "Co robią okulary EnChroma",
+     "d": "**Okulary EnChroma faktycznie wycinają pasmo w miejscu, gdzie czułość czopków czerwonych i zielonych najbardziej się nakłada, czyli działają tak, jak deklaruje producent.** Czy pomagają daltonistom widzieć nowe kolory, to inna sprawa. Według autora badania pokazują brak poprawy w testach na daltonizm, bo w części testów okulary pomagają, a w innych przeszkadzają. Krytykuje też marketing oparty na filmikach z reakcjami, sprzyjający stronniczości publikacji: u jego siostrzeńca okulary nie zadziałały, więc nagrania nigdzie nie wrzucił."
+    },
+    {
+     "t": "Po co Bunsen mieszał gaz z powietrzem",
+     "d": "**Spektroskopia płomieniowa pozwoliła odkryć wiele pierwiastków, a Robert Bunsen potrzebował płomienia, który sam prawie nie świeci.** Dlatego jego palnik miesza tlen z gazem przed zapłonem. Regulacja u dołu palnika Bunsena powstała więc według autora po to, by pomagać w odkrywaniu nowych pierwiastków."
+    }
+   ],
+   "conclusion": "Czarny płomień to po prostu pochłanianie i rozpraszanie światła o jednej długości fali przez atomy sodu. Ta sama fizyka stoi za okularami szklarzy, a okulary EnChroma działają zgodnie z opisem, choć ich realna pomoc dla daltonistów jest według autora nieprzesądzona.",
+   "factchecks": [
+    {
+     "claim": "Lampa sodowa świeci dwiema liniami ok. 0,6 nm od siebie",
+     "verdict": "prawda",
+     "note": "Linie D sodu mają 589,0 i 589,6 nm, a niskoprężne lampy sodowe dają niemal monochromatyczne światło.",
+     "p": 4,
+     "src": [
+      [
+       "Wikipedia (ang.): opis lampy - hasło \"Sodium-vapor lamp\"",
+       "https://en.wikipedia.org/wiki/Sodium-vapor_lamp"
+      ]
+     ]
+    },
+    {
+     "claim": "Okulary szklarzy zawierają neodym i prazeodym",
+     "verdict": "prawda",
+     "note": "Szkło dydymowe (mieszanina neodymu i prazeodymu) stosuje się w okularach dla szklarzy i kowali.",
+     "p": 3,
+     "src": [
+      [
+       "Wikipedia (ang.): opis materiału - hasło \"Didymium\"",
+       "https://en.wikipedia.org/wiki/Didymium"
+      ]
+     ]
+    },
+    {
+     "claim": "Badania nie potwierdzają poprawy wyników testów na daltonizm w okularach EnChroma",
+     "verdict": "prawda",
+     "note": "Np. badanie z 2018 r. w Optics Express nie wykazało poprawy w testach widzenia barw.",
+     "p": 5,
+     "src": [
+      [
+       "Wikipedia (ang.): opis firmy i badań - hasło \"EnChroma\"",
+       "https://en.wikipedia.org/wiki/EnChroma"
+      ]
+     ]
+    }
+   ],
+   "bias": "Rzetelne i ostrożne w ocenach, z własnymi pomiarami. Zawiera reklamę sponsora i żartobliwą parodię reklamy okularów."
   },
   {
    "id": "OpRMRhr0Ycc",
@@ -53082,6 +53892,66 @@
     }
    ],
    "bias": "Osobista, emocjonalna opowieść z mocnymi ocenami PRL i komunistów; części wspomnień nie da się zweryfikować. Wątki bojowe z Iraku i bójki uliczne ograniczyłem do minimum."
+  },
+  {
+   "id": "5sbM2Isx17A",
+   "title_pl": "Paradoks piłki golfowej: dlaczego piłka wyskakuje z dołka",
+   "title": "The Golf Ball Paradox",
+   "channel": "Steve Mould",
+   "url": "https://www.youtube.com/watch?v=5sbM2Isx17A",
+   "date": "2023-08-31",
+   "duration": 719,
+   "views": 4413962,
+   "section": "Ciekawostki",
+   "transcript": "youtube",
+   "added": "2026-12-02",
+   "tags": [
+    "Nauka"
+   ],
+   "about": "Steve Mould bada, czemu piłka wrzucona do cylindra wraca na górę, liczy jej oscylacje i szuka intuicyjnego wyjaśnienia przez efekt żyroskopowy.",
+   "intro": "Steve Mould to brytyjski popularyzator nauki, znany z domowych eksperymentów fizycznych. Punktem wyjścia jest scena z golfa: piłka wpada do dołka, okrąża go i wyskakuje z powrotem. Autor odtwarza to w przezroczystym cylindrze i próbuje znaleźć wyjaśnienie, które da się zrozumieć bez równań.\n\nPo drodze sprawdza, czy efekt wynika z grawitacji i siły odśrodkowej, mierzy, ile razy piłka okrąża cylinder na jedno wahnięcie w górę i w dół, i porównuje kulki pełne z pustymi w środku. Na koniec proponuje własne, choć niepełne wyjaśnienie oparte na efekcie żyroskopowym. Pod koniec jest reklama sponsora, usługi Incogni.",
+   "points": [
+    {
+     "t": "Siła odśrodkowa to za mało",
+     "d": "**Pierwszy pomysł autora: z punktu widzenia piłki działa na nią siła odśrodkowa dociskająca do ściany i grawitacja ciągnąca w dół.** Gdyby tak było, ten sam efekt powinien dać płaski, pochylony stół, na którym grawitacja też ma składową w stronę ściany i równoległą do niej. Piłka rzucona na taki stół nie wraca jednak w górę, więc zjawisko musi wynikać z ruchu po okręgu wokół osi."
+    },
+    {
+     "t": "Stała liczba okrążeń na jedno wahnięcie",
+     "d": "**Dwie prace naukowe, liczone w układzie obracającym się i inercjalnym, potwierdzają, że piłka powinna wracać, a jeśli nie wyskoczy, oscyluje w górę i w dół.** Bez oporu powietrza i poślizgu trwałoby to bez końca. Najciekawsze jest to, że liczba okrążeń na jedną oscylację nie zależy od masy ani promieni piłki i cylindra: dla pełnej kuli wynosi pierwiastek z 7/2, czyli ok. 1,9, a dla pustej pierwiastek z 5/2, czyli ok. 1,6. Pomiar z boku daje w przybliżeniu dwa okrążenia na wahnięcie."
+    },
+    {
+     "t": "Moment bezwładności i kulki od myszy",
+     "d": "**Te same liczby pojawiły się w paradoksie obrotowego talerza i wynikają z momentu bezwładności kuli, czyli tego, jak trudno ją rozkręcić; dla pustej kuli jest on inny.** Eksperyment wymaga toczenia bez poślizgu, więc autor używa gumowanych kulek ze starych myszy komputerowych, które mają w środku ciężką stalową kulkę. Masa skupiona w środku zmniejsza moment bezwładności, dlatego stosunek dla tych kulek wychodzi nieco wyższy od pierwiastka z 7/2."
+    },
+    {
+     "t": "Piłka do squasha jako pusta kula",
+     "d": "**Pustą, przyczepną kulą okazała się piłka do squasha, która daje ok. 1,75 okrążenia na wahnięcie zamiast oczekiwanych ok. 1,6.** Według autora to zrozumiałe, bo ścianki piłki są grube, a im grubsza ścianka, tym bliżej do pełnej kuli, więc wynik powinien leżeć między pierwiastkiem z 5/2 a pierwiastkiem z 7/2."
+    },
+    {
+     "t": "Efekt żyroskopowy bez grawitacji",
+     "d": "**Żyroskop popychany przez siłę zmienia oś obrotu pod kątem 90° do niej, więc autor podejrzewał, że kluczowa jest grawitacja.** Po położeniu cylindra na boku piłka i tak zawraca i wylatuje, co widać w nagraniu z kamery 1000 klatek na sekundę. Grawitacja nie jest więc potrzebna."
+    },
+    {
+     "t": "Intuicyjne, choć niepełne wyjaśnienie",
+     "d": "**Wrzucona pod kątem piłka obraca się wokół pewnej osi, a efekt żyroskopowy stara się zachować jej kierunek.** Po ćwierci okrążenia oś wskazuje w ścianę i piłka toczy się poziomo, po połowie toczy się lekko w górę, po trzech ćwierciach znów poziomo, a po pełnym obrocie w dół. To dawałoby stosunek 1:1, więc wyjaśnienie jest niepełne: kontakt ze ścianą stopniowo obraca oś, a opór przed tą zmianą daje powolną oscylację. Pasuje to do tego, że pusta kula, trudniejsza do obrócenia, ma stosunek bliższy 1:1."
+    }
+   ],
+   "conclusion": "Piłka wraca z cylindra dzięki zachowaniu kierunku osi obrotu, a stosunek okrążeń do oscylacji zależy tylko od rozkładu masy kuli. Autor przyznaje, że jego intuicyjne wyjaśnienie jest niepełne, i zaprasza widzów do znalezienia lepszego.",
+   "factchecks": [
+    {
+     "claim": "Pusta kula ma większy moment bezwładności niż pełna o tej samej masie i promieniu",
+     "verdict": "prawda",
+     "note": "Dla pełnej kuli I = 2/5 mr², dla cienkościennej pustej I = 2/3 mr².",
+     "p": 2,
+     "src": [
+      [
+       "Wikipedia (ang.): wzory dla brył - hasło \"List of moments of inertia\"",
+       "https://en.wikipedia.org/wiki/List_of_moments_of_inertia"
+      ]
+     ]
+    }
+   ],
+   "bias": "Uczciwe naukowo: autor wyraźnie oddziela wyniki obliczeń od własnych domysłów. Zawiera reklamę sponsora i wzmiankę o kamerze od firmy RDI."
   },
   {
    "id": "WuT6q4w4DMU",
