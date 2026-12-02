@@ -38757,6 +38757,116 @@
    "bias": "Cały film to materiał sponsorowany przez Quince; porównanie do swetra za 1695 USD jest skrajne, by podkreślić okazyjność."
   },
   {
+   "id": "QalHlv3LbuY",
+   "title_pl": "Dokąd zmierza sztuczna inteligencja? Prof. Andrzej Dragan o analogiach i AI",
+   "title": "Dokąd zmierza sztuczna inteligencja? prof. Andrzej Dragan - didaskalia#159",
+   "channel": "didaskalia",
+   "url": "https://www.youtube.com/watch?v=QalHlv3LbuY",
+   "date": "2025-11-09",
+   "duration": 9817,
+   "views": 1539577,
+   "section": "Didaskalia",
+   "transcript": "youtube",
+   "added": "2026-12-02",
+   "tags": [
+    "Sztuczna inteligencja",
+    "Nauka",
+    "Fizyka"
+   ],
+   "about": "Fizyk Andrzej Dragan o tym, czym jest inteligencja, jak uczą się sieci neuronowe i modele rozumujące oraz dlaczego nie rozumiemy wytrenowanej AI.",
+   "intro": "Prof. Andrzej Dragan, fizyk z Uniwersytetu Warszawskiego, rozmawia z Patrycjuszem Wyżgą w programie Didaskalia o swojej książce o sztucznej inteligencji. Zastrzega, że nie chce w niej mówić, jak jest, tylko sprawdzać różne wyobrażenia testami i eksperymentami myślowymi, a czytelnikom zaleca nieufność także wobec siebie.\n\nRozmowa zaczyna się od fizyki: co znaczy coś rozumieć i jak Einstein dochodził do odkryć. Potem gość definiuje inteligencję jako dostrzeganie analogii, opisuje AlphaGo, AlphaZero, trening modeli językowych i modele rozumujące, a na koniec mówi o granicach naszej wiedzy o AI i o jej zagrożeniach.",
+   "points": [
+    {
+     "t": "Nauka to rozumienie, nie nazywanie",
+     "d": "**Według gościa mądre nazwy często maskują brak zrozumienia, a fizycy wyleczyli się z XIX-wiecznego przekonania, że wiedzą już wszystko.** Przykładem jest elektron: w teorii klasycznej, gdyby był punktowy, miałby nieskończoną masę elektromagnetyczną, a gdyby miał rozmiar, sam by się rozpędzał. Paul Dirac próbował to naprawić, dopuszczając, że ładunek wpływa także na przeszłość, ale problem nie zniknął. Dla fizyka rozumieć znaczy patrzeć na problem z wielu stron bez sprzeczności; nauka empiryczna ma ok. 400 lat, więc gość podejrzewa, że znamy co najwyżej przybliżenia."
+    },
+    {
+     "t": "Einstein łączył bliskie kropki",
+     "d": "**Gość tłumaczy, że nawet genialne odkrycia rzadko spadają z nieba: to zwykle połączenie dwóch niedalekich od siebie „kropek”.** W pracy o względności z 1905 r. Einstein zauważył, że energia światła zmienia się między układami odniesienia tak samo jak jego częstotliwość, co zgadzało się z hipotezą Plancka. Kilka miesięcy później jako pierwszy potraktował kwanty poważnie w pracy o efekcie fotoelektrycznym, za którą dostał Nobla, a potem wyjaśnił ruchy Browna istnieniem atomów. Według gościa względność bez Einsteina odkryłby wkrótce ktoś inny, czego nie da się powiedzieć o V symfonii Beethovena."
+    },
+    {
+     "t": "Opinia nawet geniusza to za mało",
+     "d": "**Einstein w 1935 r. pisał, że czarne dziury nie mogą istnieć, i wątpił w trwałość fal grawitacyjnych, a ich teorię rozwinął m.in. polski fizyk Andrzej Trautman.** Jego promotor Leopold Infeld zgadzał się z Einsteinem, a mimo to przyjął ten doktorat, co gość uważa za klasę. Fale wykryto dopiero w 2015 r. w dwóch odległych detektorach, by wykluczyć przypadkowy szum. Gość ostrzega jednak, że samo podważanie autorytetów nie czyni nikogo krytycznie myślącym."
+    },
+    {
+     "t": "Inteligencja jako dostrzeganie analogii",
+     "d": "**Gość proponuje definicję Marcusa Huttera z DeepMind: inteligencja to umiejętność dostrzegania analogii, czyli kompresowania doświadczeń w najprostszą teorię, która najlepiej przewiduje przyszłość.** Newton połączył spadające jabłko z ruchem planet, metafora w języku jest analogią, a testy inteligencji, np. matryce Ravena, mierzą właśnie to. Hutter ufundował nagrodę 500 tys. euro za lepszą kompresję tekstu z Wikipedii. Gość dowodzi też, że nie istnieje idealny algorytm kompresji, więc nie ma też idealnej, uniwersalnej inteligencji."
+    },
+    {
+     "t": "Sieć neuronowa też szuka podobieństw",
+     "d": "**Sieć rozpoznająca koty i psy klasyfikuje nowe zdjęcie tylko dlatego, że przypomina ono te z treningu; im bardziej się różni, tym większa szansa na błąd.** Gość porównuje to do studentów fizyki: zadanie podobne do ćwiczonych rozwiążą, a zupełnie nowe z innego działu raczej nie. W tym sensie modele językowe są inteligentne, ale ich zdolność wychodzenia poza dane treningowe jest wciąż niewielka. Spory o to, czy to „prawdziwa” inteligencja, uważa za kłótnię o słowa."
+    },
+    {
+     "t": "AlphaGo, ruch 37 i AlphaZero",
+     "d": "**AlphaGo najpierw imitował ludzkie partie, a mistrza pokonał dopiero po nauce przez wzmocnienie, czyli grze z samym sobą; słynny ruch 37 nie przyszedłby do głowy żadnemu człowiekowi.** Następca AlphaZero znał tylko reguły i warunek zwycięstwa, a po kilku godzinach treningu rozgromił najlepszy silnik szachowy Stockfish, analizując o trzy rzędy wielkości mniej pozycji na sekundę. Według gościa to koniec ręcznie programowanych silników, bo ludzkie pomysły na ocenę pozycji okazały się słabe."
+    },
+    {
+     "t": "Trzy etapy treningu i modele rozumujące",
+     "d": "**Modele językowe najpierw uczą się przewidywać tekst z internetu, potem rozmowy na przykładach pisanych przez redaktorów, a w trzecim etapie rozumowania przez wzmocnienie: same próbują rozwiązań i są nagradzane za dobre odpowiedzi.** AlphaGeometry nauczył się geometrii olimpijskiej na ok. 100 mln wygenerowanych figur, bez ludzkich danych. W 2025 r. dwa modele rozumujące zdobyły złoto na olimpiadzie matematycznej, a jeden z nich przy najtrudniejszym zadaniu przyznał, że go nie umie, zamiast zmyślać. Zaczynają też rozwiązywać zadania z FrontierMath, pisane przez zawodowych matematyków."
+    },
+    {
+     "t": "Jak model przewiduje słowa",
+     "d": "**Model dzieli tekst na tokeny i zamienia każdy na punkt w przestrzeni o tysiącach wymiarów (w GPT-3 ok. 12 tys.), gdzie podobne pojęcia mają podobne kierunki.** Działa na nich arytmetyka: Niemcy minus Japonia plus sushi daje mniej więcej kiełbasę. Mechanizm uwagi dopasowuje znaczenie do kontekstu, a ok. dwie trzecie parametrów to perceptrony przechowujące wiedzę z treningu. Hipoteza gościa: modele są maskowane tak, by nie widziały dalszych słów, a człowiek dobiera słowa pod myśl, do której zmierza."
+    },
+    {
+     "t": "Skalowanie i brak uczenia na bieżąco",
+     "d": "**Według gościa samo powiększanie modeli daje coraz mniejsze zyski, bo jakość rośnie mniej więcej logarytmicznie z rozmiarem sieci, danymi i czasem myślenia.** Rozwój idzie więc także przez nowe architektury, np. modele hierarchiczne czy prace polskiej firmy Pathway nad sieciami uczącymi się w trakcie pracy. Największym ograniczeniem jest to, że modele nie uczą się po treningu: GPT-5 Pro w jednej rozmowie wykrył schemat gościa w grze w papier, kamień, nożyce i wygrywał, ale po rozmowie wszystko zapomina."
+    },
+    {
+     "t": "Inteligencja bez projektanta",
+     "d": "**W szkole lub na studiach gość pisał symulacje ewolucji, w których stworki z losowym „DNA” najpierw jadły truciznę i uciekały od jedzenia, a po selekcji zaczęły zachowywać się rozsądnie.** Raz przez tydzień szukał błędu, bo słabe osobniki atakowały silniejsze, aż zrozumiał, że to strategia: przy jego parametrach zjedzony tracił mniej energii, niż zyskiwał zjadający, więc „altruizm” opłacał się populacji. Przykład pokazuje, że w prostym programie może wyłonić się coś, czego autor nie zaplanował."
+    },
+    {
+     "t": "Rozumiemy trening, nie gotową sieć",
+     "d": "**Gość zgadza się z Aleksandrem Mądrym i Dario Amodeiem, że nie wiemy, jak działa wytrenowana AI: rozumiemy algorytm treningu i architekturę, ale nie to, dlaczego sieć ma takie połączenia.** Porównuje to do żaby: znamy mechanizm ewolucji, który ją stworzył, a mimo to nie rozumiemy jej mózgu ani komórek. Znajomość równania Schrödingera też nie wyjaśnia działania mózgu. Dlatego uważa badania nad interpretowalnością AI za ważne i niedofinansowane."
+    },
+    {
+     "t": "„To tylko matematyka” i obawy",
+     "d": "**Argument, że AI to tylko matematyka, gość uważa za chybiony, bo nie mamy dowodów, że mózg jest czymś więcej; hipotezy Rogera Penrose'a o mikrotubulach na razie niczego nie potwierdziły.** Zgadza się z Hintonem, Bengio czy Hassabisem, że programy lepsze od ludzi w wielu rzeczach są realną perspektywą, i nie zna dobrych kontrargumentów; Yann LeCun według niego nie mówi, jak zapanować nad technologią, której jeszcze nie ma. Przewidywanie przyszłości uważa jednak za skazane na porażkę, a sam zajmuje się teraz m.in. rozszerzeniem teorii względności o ruch szybszy od światła."
+    }
+   ],
+   "conclusion": "Gość zachęca, by o AI nie wierzyć opiniom, także jego, tylko samemu sprawdzać, co modele potrafią, a czego nie. Według niego postęp w rozwiązywaniu problemów logicznych jest oszałamiający i jeśli tempo się utrzyma, możemy być jednym z ostatnich pokoleń, które rozwiązują problemy niedostępne dla AI.",
+   "factchecks": [
+    {
+     "claim": "AlphaGo pokonał mistrza świata w go 4:1",
+     "verdict": "prawda",
+     "note": "W 2016 r. AlphaGo wygrał z Lee Sedolem 4:1; ruch 37 w drugiej partii stał się słynny.",
+     "p": 5,
+     "src": [
+      [
+       "Wikipedia (ang.): opis meczu - hasło \"AlphaGo versus Lee Sedol\"",
+       "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol"
+      ]
+     ]
+    },
+    {
+     "claim": "AlphaZero pokonał Stockfisha ok. 27:0, licząc 60 tys. pozycji na sekundę wobec 70 mln",
+     "verdict": "półprawda",
+     "note": "Wynik to 28 wygranych, 72 remisy i 0 porażek w 100 partiach; AlphaZero liczył 80 tys. pozycji na sekundę.",
+     "p": 5,
+     "src": [
+      [
+       "Wikipedia (ang.): opis programu - hasło \"AlphaZero\"",
+       "https://en.wikipedia.org/wiki/AlphaZero"
+      ]
+     ]
+    },
+    {
+     "claim": "Nagroda Huttera za kompresję danych to 500 tys. euro",
+     "verdict": "prawda",
+     "note": "Pula wynosi 500 tys. euro, po 5 tys. euro za każdy procent poprawy kompresji.",
+     "p": 3,
+     "src": [
+      [
+       "Wikipedia (ang.): opis konkursu - hasło \"Hutter Prize\"",
+       "https://en.wikipedia.org/wiki/Hutter_Prize"
+      ]
+     ]
+    }
+   ],
+   "bias": "Gość wyraźnie oddziela fakty od swoich hipotez i zastrzega granice kompetencji; prowadzący promuje jego książkę, a część liczb podaje z pamięci, z drobnymi nieścisłościami."
+  },
+  {
    "id": "JMPC_KiBfEA",
    "title_pl": "Przestań prać wełnę po każdym założeniu: wietrz, gol, pierz z głową",
    "title": "Przestań prać ubrania po KAŻDYM założeniu (Zamiast tego zrób to ✔️)",
@@ -41367,6 +41477,107 @@
    "bias": "Barwny i oparty na źródłach antycznych; anegdoty (Kaligula, Neron) pochodzą od nieprzychylnych cesarzom autorów; reklama sponsora."
   },
   {
+   "id": "zJSBW-0Ds8E",
+   "title_pl": "Profesor MIT z OpenAI o przyszłości sztucznej inteligencji. Aleksander Mądry",
+   "title": "Pracuje w OpenAI. Tak wygląda przyszłość, której się boimy  - Aleksander Mądry.  Didaskalia#144",
+   "channel": "didaskalia",
+   "url": "https://www.youtube.com/watch?v=zJSBW-0Ds8E",
+   "date": "2025-08-03",
+   "duration": 5896,
+   "views": 728866,
+   "section": "Didaskalia",
+   "transcript": "youtube",
+   "added": "2026-12-02",
+   "tags": [
+    "Sztuczna inteligencja",
+    "Technika"
+   ],
+   "about": "Aleksander Mądry z MIT i OpenAI o agentach AI, AGI, zagrożeniach i wartościach modeli, sukcesach Polaków w AI i o tym, czego potrzebuje Polska.",
+   "intro": "Didaskalia to program wywiadów Patrycjusza Wyżgi. Gościem jest prof. Aleksander Mądry, profesor MIT, który od dwóch lat pracuje w OpenAI i kieruje tam zespołem badającym, które sektory gospodarki AI może już realnie przekształcić. Wcześniej zbudował w firmie zespół oceniający zagrożenia związane z modelami.\n\nRozmowa nagrana w połowie 2025 r. dotyczy tempa rozwoju AI, agentów, drogi do AGI, ryzyka i sposobów wpisywania wartości w modele, a także tego, dlaczego Polacy odnoszą sukcesy w tej dziedzinie i czego potrzebuje Polska, by nie przespać tej rewolucji.",
+   "points": [
+    {
+     "t": "Tempo, którego nie da się przewidzieć",
+     "d": "**Według gościa obecna fala AI zaczęła się ok. 2010 r., a co pięć lat okazywało się możliwe to, co wcześniej wydawało się fantastyką naukową.** Nawet w OpenAI potrafi przewidzieć rozwój najwyżej na pół roku naprzód; kandydatom do pracy mówi, że za trzy miesiące to będzie już inna firma. Najbardziej przekształcanym sektorem jest na razie samo programowanie i budowa AI."
+    },
+    {
+     "t": "Agenci zamiast czatu",
+     "d": "**Kierunkiem rozwoju jest „agentyczność”: zamiast pytania i natychmiastowej odpowiedzi model dostaje zadanie i pracuje nad nim minuty lub godziny, jak funkcja głębokiego wyszukiwania tworząca raport.** Docelowo AI ma być cichym asystentem, który zna nasze preferencje i np. w nocy przygotuje szkice odpowiedzi na maile do zatwierdzenia rano. Gość poleca film „Her” jako dobry punkt wyjścia do rozmowy o tym, jakiej przyszłości z AI chcemy jako społeczeństwo."
+    },
+    {
+     "t": "Od wąskiej AI do AGI i superinteligencji",
+     "d": "**Gość rozróżnia AI wąską (do jednego zadania), AGI zdolną przekształcić dużą część gospodarki niefizycznej oraz superinteligencję, dużo mądrzejszą od ludzi.** Uważa, że przełomy potrzebne do AGI już nastąpiły, a zostało dużo pracy inżynierskiej; do superinteligencji czegoś jeszcze brakuje. AGI nie pojawi się nagle, lecz będzie stopniowo obejmować kolejne sektory, a pod koniec 2026 r. przenikanie AI do gospodarki może być już według niego wyraźnie widoczne, choć zastrzega, że nie chce, by wybrzmiało to jako zapowiedź „AGI w 2026”."
+    },
+    {
+     "t": "Partner, nie automat",
+     "d": "**Zamiast myśleć o pełnej automatyzacji, gość woli myśleć o współpracy: ostatni etap automatyzacji jest bardzo trudny, co widać po samochodach autonomicznych.** Mimo to uważa AI za rewolucję porównywalną z przemysłową, nawet gdyby rozwój technologii się zatrzymał. Roboty nie miały jeszcze swojego „momentu ChatGPT”: dla ekspertów byłby nim robot, który zrobi cappuccino w obcej kuchni, a dla ludzi możliwość kupienia go za rozsądną cenę, co zajmie lata."
+    },
+    {
+     "t": "Trzy rodzaje zagrożeń",
+     "d": "**Gość dzieli zagrożenia na nadużycia (ktoś używa modelu np. do włamań, propagandy czy broni biologicznej), problem dopasowania wartości (alignment) i ekstremalny scenariusz utraty kontroli nad superinteligencją.** Alignment ilustruje taksówką: polecenie „jak najszybciej na lotnisko” model mógłby wykonać, jadąc 200 km/h na czerwonym. Zespół, który zbudował, sprawdzał, czy czarne scenariusze są realne, i wprowadzał zabezpieczenia opisane w publicznym dokumencie OpenAI o gotowości na zagrożenia."
+    },
+    {
+     "t": "Czyje wartości ma model",
+     "d": "**OpenAI opublikowało specyfikację zasad, według których mają odpowiadać modele, i potrafi trenować je tak, by się ich trzymały, choć użytkownicy próbują je oszukiwać, np. prosząc o „scenariusz sztuki” z instrukcją budowy bomby.** Gość podkreśla, że firma nie chce być arbitrem wartości, a społeczeństwa są pluralistyczne. Możliwe drogi to modele narodowe, o które apelował prezydent Francji Emmanuel Macron, albo personalizacja w ramach ogólnych granic, np. przeklinanie na życzenie dorosłego użytkownika."
+    },
+    {
+     "t": "Chiny, Europa i kultura porażki",
+     "d": "**Według gościa Chiny nie są daleko w tyle i mit, że tylko kopiują, jest fałszywy; ich głównym ograniczeniem są sankcje na procesory graficzne.** O postępach Rosji nie słyszał. Europa liczy się mniej, niż by chciał: jest DeepMind w Londynie i francuski Mistral. Przyczyny to przyciąganie talentów przez USA, łatwiejszy dostęp do kapitału i kultura, w której porażki są wpisane w ryzyko: w Dolinie Krzemowej jeden sukces na sto prób wystarcza, a w Europie liczy się 99 porażek."
+    },
+    {
+     "t": "Skąd Polacy w OpenAI",
+     "d": "**Na początku OpenAI wśród ok. 30 inżynierów było podobno 10 Polaków, a współzałożycielem firmy jest Wojciech Zaremba, zaś naczelnym naukowcem Jakub Pachocki.** Gość nie wierzy w wyjątkowe polskie mózgi; sukces przypisuje systemowi konkursów programistycznych od początku lat 2000 i mentorom, takim jak nauczyciel informatyki z gdyńskiego liceum Ryszard Szubartowski, którego uczniami byli Pachocki i Szymon Sidor. Sam zawdzięcza karierę mentorom na studiach we Wrocławiu i zasadzie mamy, by cokolwiek robić najlepiej, jak potrafi."
+    },
+    {
+     "t": "Czy wiemy, jak to działa",
+     "d": "**Gość przyznaje, że nikt naprawdę nie rozumie, dlaczego duże modele działają; nauka o nich przypomina bardziej biologię z eksperymentami niż matematykę.** Kolejne modele, od GPT-3 przez 3,5 do 4, przynosiły nieprzewidziane możliwości, więc AI jest po części odkrywana. Być może kiedyś trzeba będzie traktować ją jak inny gatunek. Pytanie o prawdopodobieństwo katastrofy (p(doom)) uważa za źle postawione, bo w przeciwieństwie do meteorytu to od nas zależy, jak bardzo ograniczymy ryzyko; o świadomości modeli woli mówić przez mierzalne kwestie kontroli i ludzkiej empatii."
+    },
+    {
+     "t": "Co powinna zrobić Polska",
+     "d": "**AI to według gościa wojna nie tylko o talenty, ale i o zasoby: moc obliczeniową, centra danych i energię, a Polska nie ma planu ich budowy i ma jedną z najdroższych energii w Europie.** OpenAI przed ChatGPT zebrało ok. 10 mld dolarów, co nie jest kwotą poza zasięgiem Polski. Polska może być centrum firm budujących zastosowania na bazie dużych modeli, jak Izrael. Gość proponuje traktować inwestycje w AI także jako inwestycję w obronność. Regulacje uważa za potrzebne, ale trudne przy takim tempie; wzorem byłby urząd otwarty na rozmowę, jak amerykańska SEC."
+    }
+   ],
+   "conclusion": "Gość widzi w AI rewolucję na miarę przemysłowej, w której kluczowe będą współpraca człowieka z modelem, odpowiedzialne ograniczanie ryzyka i społeczna rozmowa o wartościach. Polska ma według niego talenty, ale potrzebuje planu, mocy obliczeniowej i odwagi, by tej rewolucji nie przespać.",
+   "factchecks": [
+    {
+     "claim": "Jakub Pachocki jest naczelnym naukowcem OpenAI",
+     "verdict": "prawda",
+     "note": "Pełni tę funkcję od maja 2024 r., po odejściu Ilyi Sutskevera.",
+     "p": 7,
+     "src": [
+      [
+       "Wikipedia (ang.): biografia - hasło \"Jakub Pachocki\"",
+       "https://en.wikipedia.org/wiki/Jakub_Pachocki"
+      ]
+     ]
+    },
+    {
+     "claim": "Wojciech Zaremba jest współzałożycielem OpenAI",
+     "verdict": "prawda",
+     "note": "Hasło wymienia go jako współzałożyciela OpenAI od 2016 r.",
+     "p": 7,
+     "src": [
+      [
+       "Wikipedia (ang.): biografia - hasło \"Wojciech Zaremba\"",
+       "https://en.wikipedia.org/wiki/Wojciech_Zaremba"
+      ]
+     ]
+    },
+    {
+     "claim": "Mediana szacunków p(doom) wśród badaczy to kilka procent",
+     "verdict": "prawda",
+     "note": "W cytowanym badaniu badaczy AI średnia wyniosła 14,4%, a mediana 5%.",
+     "p": 8,
+     "src": [
+      [
+       "Wikipedia (ang.): opis pojęcia - hasło \"P(doom)\"",
+       "https://en.wikipedia.org/wiki/P(doom)"
+      ]
+     ]
+    }
+   ],
+   "bias": "Wywiad z pracownikiem OpenAI, więc perspektywa jest przychylna branży; gość zastrzega, że nie o wszystkim może mówić. Brakuje krytycznych pytań o biznes firmy."
+  },
+  {
    "id": "CfhsW1kaa2Q",
    "title_pl": "Jak działa EpiPen: trzy mechanizmy w jednym ruchu",
    "title": "The EpiPen Chain Reaction",
@@ -43703,6 +43914,106 @@
     }
    ],
    "bias": "Uczciwe śledztwo z wyraźnie zaznaczonymi domysłami; ocena brzmienia subiektywna, a powód porzucenia pozostaje nieznany."
+  },
+  {
+   "id": "KxYh6lG-0Vk",
+   "title_pl": "Jak naprawdę wyglądało życie chłopów? Prof. Mateusz Wyżga",
+   "title": "Jak naprawdę wyglądało życie chłopa? prof. Mateusz Wyżga - didaskalia#129",
+   "channel": "didaskalia",
+   "url": "https://www.youtube.com/watch?v=KxYh6lG-0Vk",
+   "date": "2025-05-04",
+   "duration": 6006,
+   "views": 205997,
+   "section": "Didaskalia",
+   "transcript": "youtube",
+   "added": "2026-12-02",
+   "tags": [
+    "Historia"
+   ],
+   "about": "Historyk i demograf z Krakowa o chłopach i szlachcie w dawnej Polsce: głodzie na przednówku, poddaństwie, sądach, honorze i szukaniu przodków.",
+   "intro": "Didaskalia to program wywiadów Patrycjusza Wyżgi. Gościem jest prof. Mateusz Wyżga, historyk i demograf historyczny z Uniwersytetu Komisji Edukacji Narodowej w Krakowie, autor książki „Chłopstwo. Historia bez krawata”, a w latach 2003-2011 sołtys podkrakowskiej wsi. Opisuje dawną Polskę od dołu, na podstawie ksiąg sądowych, metrykalnych i testamentów.\n\nRozmowa dotyczy tego, jak bardzo przenikały się stany, jaką rolę grał głód, czym było poddaństwo, jak wyglądały spory, honor i różne rodzaje wolności. Na koniec gość podpowiada, jak samodzielnie zacząć poszukiwania własnych przodków.",
+   "points": [
+    {
+     "t": "Stany bardziej płynne, niż myślimy",
+     "d": "**Według gościa w księgach metrykalnych szlachta to zwykle ok. 10%, mieszczanie może 20%, a reszta to chłopi, ale to tylko chwilowy obraz, bo ludzie stale przechodzili między stanami.** Służący stawał się gospodarzem, zubożały szlachcic spadał do poddanych, a bogaty plebejusz mógł kupić awans. Pod koniec epoki wielu biednych szlachciców szukało pracy u zamożnych chłopów. Udział drobnej szlachty był większy na wschodzie, bliżej Litwy. Serial „1670” gość uważa za dobre zaproszenie do tematu, bo trafnie pokazuje, że stany ze sobą rozmawiały."
+    },
+    {
+     "t": "Głód rozdawał karty",
+     "d": "**Największym zagrożeniem był głód, który wracał niemal co roku na przednówku, od marca do kwietnia, gdy kończyły się zapasy, a nowych plonów jeszcze nie było.** Zabijał przede wszystkim osłabionych, chorych i dzieci, a na osłabionych czekały zarazy, przed którymi mieszczanie uciekali na wieś do znajomych chłopów. Dopiero potem szły wojny, przy czym groźniejsze od bitew bywało zaopatrywanie się wojsk, nawet własnych, kosztem wsi; zdarzało się też, że chłopi sami rozbijali takie oddziały."
+    },
+    {
+     "t": "Poddaństwo jako umowa o przetrwanie",
+     "d": "**Gość widzi dziś poddaństwo mniej jako niewolę, a bardziej jako sposób organizowania rynku pracy przy niskim zaludnieniu i trudnej produkcji żywności.** Zakazywano np. podkupywania żniwiarzy wyższymi stawkami, bo niezebrane zboże groziło głodem. Dwór w razie niedoboru musiał wydać zboże poddanym, a dziedzic, który zbytnio docisnął chłopów, ryzykował, że znikną nocą do sąsiedniej wsi. Najbardziej wolni byli ludzie bez niczego: najemnicy i żebracy, ale ich wolność kończyła się na przednówku, gdy marli bezimiennie przy płotach."
+    },
+    {
+     "t": "Co jedli chłopi",
+     "d": "**Podstawą diety były zboża i rośliny, drobne zwierzęta, a wołowinę czy wieprzowinę jedzono okazjonalnie, np. na chrzcinach i weselach.** Wiele wiadomo z akt przestępców oskarżonych o kradzież żywności oraz z testamentów: bogaci chłopi zapisywali ubogim krowę do zjedzenia w zamian za modlitwę. Krowa była dla chłopa „samobieżną lodówką”, więc nie zjadano jej bez namysłu. Stricte głodowanie na wsi zdarzało się jeszcze do II wojny światowej, a kobiety były według gościa „menedżerkami ubóstwa”, łączącymi drobne źródła dochodu."
+    },
+    {
+     "t": "Sądy, okrucieństwo i solidarność",
+     "d": "**Szlachta częściej niż o kobiety procesowała się o krzywdę swoich poddanych, a z siniakiem jechało się od razu do sądu na obdukcję.** W aktach są przypadki straszne, np. dziedzic, który zakatował poddanego; wiemy o tym tylko dlatego, że sąsiad pozwał go, powołując się na „prawa ludzkie i boskie”. Są też przykłady dobra: szlachcic zwalnia poddankę, bo zakochał się w niej sąsiad, dzierżawca przygarnia i kształci chłopską sierotę, a chłop dostaje wolność za nauczenie córek dziedzica gry na klawikordzie."
+    },
+    {
+     "t": "Szlachta też musiała pracować",
+     "d": "**Większość szlachty, podobnie jak zamożni chłopi, odpowiadała według gościa dzisiejszej klasie średniej i musiała ciężko pracować.** Właściciel pół wsi wstawał pierwszy i kładł się ostatni, sam woził krowę na targ, a szlachta zagrodowa orała własne pola. Jeden z podróżników pisał, że żadna szlachta nie pracuje tak jak polska. Gość zauważa też, że dawniej miasto było spychane na bok: gardziła nim szlachta, a chłopi się do niego nie garnęli."
+    },
+    {
+     "t": "Honor i słowo jak cyngiel",
+     "d": "**W społeczeństwie niepiśmiennym lub słabo piśmiennym wypowiedziane słowo działało jak cyngiel pistoletu: obelga mogła rozpętać spór na pokolenia.** Strącenie czapki uzasadniało pobicie, a nazwanie sąsiadki czarownicą skończyło się dla kłótnika procesem i wysoką karą. Gość łączy to z honorem i silną spójnością lokalnych społeczności: łatwo się kłócić, ale w kryzysie natychmiast się jednoczyć, jak ochotnicza straż pożarna, w której rolnik na dźwięk syreny staje się strażakiem."
+    },
+    {
+     "t": "Mała ojczyzna przed narodem",
+     "d": "**Dla większości ludzi ojczyzną była przede wszystkim własna wieś lub miasto, a słowo „Polak” dotyczyło głównie warstwy rządzącej i walczącej.** Rzeczpospolita z góry wyglądała chaotycznie, ale od dołu składała się z twardych „diamentowych ziarenek” lokalnych wspólnot. Była wieloetniczna: obok katolików żyli niemieckojęzyczni mieszczanie i chłopi, Włosi w miastach, Rusini i gminy żydowskie. Według gościa była na ogół tolerancyjna, a nietolerancja miała częściej powody gospodarcze niż ideologiczne. Pogarda wobec wsi pochodzi z XIX w., gdy przeludnienie i rozdrobnienie gospodarstw zepchnęły ją w nędzę."
+    },
+    {
+     "t": "Śmiertelność i odporność",
+     "d": "**Kobiety rodziły od ok. 20. do 40. roku życia, a poród każdego dziecka niósł duże ryzyko śmierci; według gościa co drugie dziecko nie dożywało 5 lat.** Na 100 dziewczynek rodzi się 105-107 chłopców, ale chłopcy częściej umierają w dzieciństwie. Wiele małżeństw przerywała śmierć, więc częste były powtórne związki. To, że żyjemy, jest według gościa efektem wygranego przez naszych przodków wyścigu płodności ze śmiercią."
+    },
+    {
+     "t": "Jak szukać własnych przodków",
+     "d": "**Zacząć trzeba od nagrania wspomnień najstarszych krewnych i sąsiadów, potem spisać drzewo i zebrać dokumenty rodzinne z datami i miejscami.** Następnie warto sprawdzić cmentarze i bazy grobów, portal genealodzy.pl Polskiego Towarzystwa Genealogicznego oraz szukajwarchiwach.gov.pl, gdzie są skany ksiąg stanu cywilnego i metrykalnych. Przy odrobinie szczęścia można dojść do XVII w., a nawet wcześniej, a dalej pomagają księgi sądowe. Archiwum Narodowe w Krakowie ma samouczek czytania dawnego pisma, a coraz popularniejsze są też badania DNA."
+    }
+   ],
+   "conclusion": "Gość pokazuje dawną wieś jako świat surowy, ale złożony, w którym głód wymuszał współpracę, a stany przenikały się bardziej, niż sugerują podręczniki. Zachęca, by historię zwykłych ludzi poznawać także przez własną genealogię, bo to buduje poczucie zakorzenienia.",
+   "factchecks": [
+    {
+     "claim": "Na 100 dziewczynek rodzi się ok. 105-107 chłopców",
+     "verdict": "prawda",
+     "note": "Światowy współczynnik płci przy urodzeniu szacuje się na ok. 1,05.",
+     "p": 8,
+     "src": [
+      [
+       "Wikipedia (ang.): demografia - hasło \"Human sex ratio\"",
+       "https://en.wikipedia.org/wiki/Human_sex_ratio"
+      ]
+     ]
+    },
+    {
+     "claim": "Szukajwarchiwach udostępnia skany ksiąg metrykalnych i stanu cywilnego",
+     "verdict": "prawda",
+     "note": "To serwis Archiwów Państwowych z cyfrowymi kopiami archiwaliów, w tym akt stanu cywilnego.",
+     "p": 9,
+     "src": [
+      [
+       "Szukajwarchiwach.gov.pl: serwis Archiwów Państwowych",
+       "https://www.szukajwarchiwach.gov.pl/"
+      ]
+     ]
+    },
+    {
+     "claim": "Przednówek był okresem głodu na wsi",
+     "verdict": "prawda",
+     "note": "Przednówek to czas między wyczerpaniem zapasów a nowymi zbiorami, tradycyjnie okres niedoborów żywności.",
+     "p": 1,
+     "src": [
+      [
+       "Wikipedia (pol.): opis pojęcia - hasło \"Przednówek\"",
+       "https://pl.wikipedia.org/wiki/Przedn%C3%B3wek"
+      ]
+     ]
+    }
+   ],
+   "bias": "Rzetelna opowieść badacza oparta na źródłach; gość sam zaznacza, że uogólnia z ostrożnością i nie chce wybielać przeszłości. Niektóre liczby podaje szacunkowo."
   },
   {
    "id": "kDfP5vAbOS0",
