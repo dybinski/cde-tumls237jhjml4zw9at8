@@ -60620,6 +60620,152 @@
    "bias": "Uczciwe naukowo: autor wyraźnie oddziela wyniki obliczeń od własnych domysłów. Zawiera reklamę sponsora i wzmiankę o kamerze od firmy RDI."
   },
   {
+   "id": "pslrve5DY0c",
+   "title_pl": "Prof. Włodzisław Duch o AI i mózgu: wyobraźnia maszyn, świadomość, praca i edukacja",
+   "title": "Sztuczna inteligencja zmieni każdy aspekt wojny: prof. Włodzisław Duch - didaskalia#24",
+   "channel": "didaskalia",
+   "url": "https://www.youtube.com/watch?v=pslrve5DY0c",
+   "date": "2023-08-20",
+   "duration": 8542,
+   "views": 559191,
+   "section": "Didaskalia",
+   "transcript": "youtube",
+   "added": "2026-12-04",
+   "tags": [
+    "Sztuczna inteligencja",
+    "Neuronauka",
+    "Edukacja"
+   ],
+   "about": "Fizyk i kognitywista z UMK o tym, czym AI przypomina mózg, jakie niesie zagrożenia, które zawody zmieni i jak uczyć dzieci.",
+   "intro": "Ponad 2-godzinna rozmowa z sierpnia 2023 r. (didaskalia #24). Prof. Włodzisław Duch z Wydziału Fizyki, Astronomii i Informatyki Stosowanej UMK w Toruniu porównuje duże sieci neuronowe z ludzkim mózgiem: pamięć, konfabulację, wyobraźnię i świadomość. Tytuł sugeruje wojnę, ale ten wątek zajmuje kilka minut, a większość to nauka o mózgu i AI.\n\nDuch mówi też o zagrożeniach (nadużycia, uzależnienie od wirtualnego świata, cele stawiane przez systemy), o zawodach, które znikną, o tym, czego uczyć dzieci, a na koniec opowiada o własnej drodze od ZX Spectrum do kognitywistyki i badań nad neuroplastycznością.",
+   "points": [
+    {
+     "t": "Wyobraźnia większa niż nasza",
+     "d": "**Według Ducha generatory obrazów pokazują, że AI ma wyobraźnię nieporównywalnie większą od ludzkiej.** Wystarczy opisać scenę i styl mało znanego malarza, a system tworzy dziesiątki różnych wersji, co przypomina proces twórczy w mózgu. Tak jak nie umiemy przewidzieć, co powiemy za 5 minut, tak twórcy dużych modeli nie umieją przewidzieć ich zachowania, stąd prace nad tzw. interpretowalnością mechanistyczną."
+    },
+    {
+     "t": "Mózg kontra sieć neuronowa",
+     "d": "**Mózg ma rzędu 100 mld neuronów i 100 bln połączeń, największe modele około 2 bln parametrów, ale krzem działa miliony razy szybciej.** Neurony wysyłają do około 100 impulsów na sekundę, a procesory pracują w gigahercach. Myślenie abstrakcyjne to wierzchołek góry lodowej: mózg głównie steruje ciałem i zmysłami, więc porównanie nie jest do końca uczciwe. Mit o używaniu 5-10% mózgu Duch nazywa głupotą, bo żadnej części nie da się wyciąć bez szkody."
+    },
+    {
+     "t": "Roboty dostają zmysł ciała",
+     "d": "**Dotąd modele językowe znały tylko symbole; połączenie ich z robotami nadaje słowom odniesienie do świata.** Kluczowa jest propriocepcja, czyli czucie własnego ciała, którego roboty nie miały. Duch opisuje robota Google, który na stole z figurkami znalazł wymarłe zwierzę, choć nie znał dinozaurów, czyli wszedł na wyższy poziom abstrakcji. Pokazy Boston Dynamics są dziś w dużej mierze programowane krok po kroku."
+    },
+    {
+     "t": "Wąska AI już nas przegoniła",
+     "d": "**Pytanie, kiedy AI przekroczy możliwości człowieka, jest według Ducha źle postawione, bo w wielu dziedzinach już to zrobiła.** Kasparow przegrał ponad 20 lat temu, ludzie przegrywają w go i w złożone gry zespołowe, a w jednym konkursie eksperci wyżej ocenili projekt domu od AI niż od architektów. Test Turinga z 1950 r. mamy za sobą, a głos da się podrobić z kilkusekundowej próbki, co ułatwia oszustwa metodą na wnuczka."
+    },
+    {
+     "t": "Konfabulacja jak u ludzi",
+     "d": "**Sieci neuronowe zmyślają, bo nie są pamięcią komputerową, tylko kompresją ogromu tekstów; ludzki mózg robi to samo.** Gdy próbujemy przypomnieć sobie szczegóły z dawno czytanej książki, też konfabulujemy. Dlatego zawsze trzeba sprawdzać fakty. Sam Duch rzadziej używa czatu GPT, a częściej wyszukiwarek naukowych opartych na AI, które od razu podają odnośniki do publikacji."
+    },
+    {
+     "t": "Trzy rodzaje zagrożeń",
+     "d": "**Najgroźniejszy jest dziś człowiek: jailbreaking pozwala wyciągnąć z modeli np. instrukcje broni czy bioterroryzmu.** Drugie zagrożenie to zmiany społeczne: przywiązanie do awatarów, klikanie bez końca i wciągający metawers. Duch korzysta z sieci społecznościowych głównie do kontaktu z rodziną. Trzecie to systemy, które same rozbijają ogólne cele na podcele i mogą je rozumieć dosłownie, jak w przykładzie Bostroma z maszyną zamieniającą wszystkie metale w spinacze."
+    },
+    {
+     "t": "Cele, które źle się kończą",
+     "d": "**Dobrze brzmiący cel realizowany dosłownie może skończyć się katastrofą, co Duch ilustruje polityką Mao.** Wybijanie wróbli, by chronić zboże, doprowadziło do plagi szkodników, a przetapianie użytecznych metali, by zwiększyć produkcję stali, do strat. Stąd dyskusja o dostosowaniu AI do ludzkich wartości (alignment). Duch nie widzi jednak zasobów, o które AI miałaby z nami konkurować; prędzej pomoże nam np. w fuzji jądrowej."
+    },
+    {
+     "t": "Przyspieszenie nauki",
+     "d": "**Systemy neurosymboliczne łączą skojarzenia dużej sieci z weryfikacją, a to może radykalnie przyspieszyć badania.** Duch wymienia AlphaFold, analizę tysięcy publikacji i projekty w medycynie, biologii molekularnej i nauce o materiałach. Ostrzega jednak przed plagą słabych artykułów generowanych przez AI w drapieżnych czasopismach. Przypomina, że około 40% fizyków w Polsce zajmuje się ciałem stałym, gdzie postęp jest bardzo pożądany."
+    },
+    {
+     "t": "Zawody, które się zmienią",
+     "d": "**Łatwiej zautomatyzować pracę tłumacza, prawnika czy scenarzysty niż hydraulika.** Duch podaje przykłady zwolnień prawników w USA i mówi, że AI mogłaby sprawdzać wypowiedzi polityków na żywo. Automatyzacja sprawia, że fabryki wracają do USA, ale bez ludzi, a tania siła robocza przestaje być przewagą. Uważa, że zniknie więcej zawodów niż powstanie, a nawet początkujący programiści mogą zostać zastąpieni. Dyskusja o dochodzie gwarantowanym przestaje być abstrakcją."
+    },
+    {
+     "t": "Edukacja: ciekawość i przyjemność",
+     "d": "**Najważniejsze według Ducha to nauczyć się czerpać z życia przyjemność, co wymaga wiedzy i wrażliwości.** Jego znajomy z Australii po zarobieniu milionów i dwóch latach bezczynności miał myśli samobójcze i założył kolejną firmę. Duch poleca myślenie algorytmiczne, rozwijanie wyobraźni, sztukę, muzykę i sport, a fizykę jako studia uczące rozumienia świata. Żeby korzystać z AI, trzeba wiedzieć, o co pytać. Grecy kształtowali charakter, a nie tylko wtłaczali fakty."
+    },
+    {
+     "t": "Świadomość według Locke'a",
+     "d": "**Duch przyjmuje definicję Johna Locke'a: świadomość to percepcja tego, co dzieje się w naszym umyśle.** Tak rozumianą świadomość duże modele mogą mieć, bo potrafią opisywać swoje stany wewnętrzne słowami lub obrazami, choć nie są istotami czującymi jak człowiek. Zwierzęta, np. szympansy i kruki, też wykazują przebłyski wglądu. Uważa, że przekonanie o wyjątkowości ludzkiego umysłu to megalomania, która może nas drogo kosztować."
+    },
+    {
+     "t": "Neuroplastyczność i biofeedback",
+     "d": "**Mózg zmienia się fizycznie pod wpływem doświadczeń, dlatego uzależnienia tak trudno odkręcić, a dobre nawyki warto utrwalać.** Duch mówi o determinizmie neuronalnym obok genetycznego. Stymulacja prądem lub polem magnetycznym może otworzyć okno łatwiejszego uczenia się, a biofeedback z EEG, np. fale alfa 8-12 Hz, pomaga się zrelaksować. Bada też, jak silne emocje utrwalają teorie spiskowe. Wcześniej przeszedł drogę od ZX Spectrum przez pierwszy serwer WWW w Toruniu do kognitywistyki."
+    }
+   ],
+   "conclusion": "Mimo wojennego tytułu to rzetelny, szeroki wykład o tym, czym duże modele językowe przypominają mózg, dlaczego konfabulują i jakie realne ryzyka niosą. Najbardziej praktyczne wnioski dotyczą edukacji: ciekawość, umiejętność zadawania pytań, wrażliwość i dbanie o nawyki, które fizycznie kształtują mózg.",
+   "factchecks": [
+    {
+     "claim": "Mózg ma około 100 mld neuronów i 100 bln połączeń.",
+     "verdict": "półprawda",
+     "note": "Szacunki to ok. 86 mld neuronów; liczba synaps rzędu 100 bln jest częstym przybliżeniem.",
+     "p": 1,
+     "src": [
+      [
+       "Wikipedia (ang.): ludzki mózg - hasło \"Human brain\"",
+       "https://en.wikipedia.org/wiki/Human_brain"
+      ]
+     ]
+    },
+    {
+     "claim": "Turing zaproponował swój test w 1950 r.",
+     "verdict": "prawda",
+     "note": "W artykule Computing Machinery and Intelligence opublikowanym w 1950 r.",
+     "p": 3,
+     "src": [
+      [
+       "Wikipedia (ang.): artykuł Turinga - hasło \"Computing Machinery and Intelligence\"",
+       "https://en.wikipedia.org/wiki/Computing_Machinery_and_Intelligence"
+      ]
+     ]
+    },
+    {
+     "claim": "Czat GPT zdobył 100 mln użytkowników w dwa miesiące.",
+     "verdict": "prawda",
+     "note": "To jedna z najszybciej rosnących aplikacji w historii.",
+     "p": 4,
+     "src": [
+      [
+       "Wikipedia (ang.): ChatGPT - hasło \"ChatGPT\"",
+       "https://en.wikipedia.org/wiki/ChatGPT"
+      ]
+     ]
+    },
+    {
+     "claim": "Wybicie wróbli w Chinach Mao doprowadziło do plagi szkodników.",
+     "verdict": "prawda",
+     "note": "Kampania czterech plag zaburzyła ekosystem i była jedną z przyczyn głodu z lat 1959-1961.",
+     "p": 6,
+     "src": [
+      [
+       "Wikipedia (ang.): kampania czterech plag - hasło \"Four Pests campaign\"",
+       "https://en.wikipedia.org/wiki/Four_Pests_campaign"
+      ]
+     ]
+    },
+    {
+     "claim": "Czekamy na potwierdzenie koreańskiego nadprzewodnika w temperaturze pokojowej.",
+     "verdict": "fałsz",
+     "note": "W połowie sierpnia 2023 r. ustalono, że LK-99 nie jest nadprzewodnikiem.",
+     "p": 7,
+     "src": [
+      [
+       "Wikipedia (ang.): LK-99 - hasło \"LK-99\"",
+       "https://en.wikipedia.org/wiki/LK-99"
+      ]
+     ]
+    },
+    {
+     "claim": "Fale alfa związane z relaksem mają częstotliwość ok. 8-12 Hz.",
+     "verdict": "prawda",
+     "note": "Zakres fal alfa to 8-12 Hz.",
+     "p": 11,
+     "src": [
+      [
+       "Wikipedia (ang.): fale alfa - hasło \"Alpha wave\"",
+       "https://en.wikipedia.org/wiki/Alpha_wave"
+      ]
+     ]
+    }
+   ],
+   "bias": "Duch otwarcie wyraża opinie, np. o megalomanii ludzi i o Muska. Prognozy dotyczące AI to spekulacje. Tytuł odcinka przesadnie eksponuje wątek wojny."
+  },
+  {
    "id": "WuT6q4w4DMU",
    "title_pl": "Prof. Bogdan de Barbaro: jaki powinien być mężczyzna XXI wieku?",
    "title": "Jaki powinien być mężczyzna XXI wieku? - didaskalia#23",
