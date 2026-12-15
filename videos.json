@@ -13262,6 +13262,108 @@
    "bias": "Rzetelne, z zastrzeżeniami; część rad opiera się na własnym doświadczeniu autora. Reklama kancelarii Morgan & Morgan w środku filmu."
   },
   {
+   "id": "-9Xmy74BENY",
+   "title_pl": "Jak naprawdę naprawić sen (krótko i bez lania wody)",
+   "title": "How to ACTUALLY fix your sleep (but I respect your time)",
+   "channel": "Lucas de Souza",
+   "url": "https://www.youtube.com/watch?v=-9Xmy74BENY",
+   "date": "2026-11-29",
+   "duration": 156,
+   "views": 328026,
+   "section": "Sport",
+   "transcript": "youtube",
+   "added": "2026-12-15",
+   "tags": [
+    "Ciało i zdrowie",
+    "Nauka"
+   ],
+   "about": "Plan dnia pod dobry sen w 2,5 minuty: stała pobudka, poranne światło, kofeina, trening, kolacja, ciepły prysznic i sposoby na szybkie zasypianie.",
+   "intro": "Lucas de Souza, student biologii specjalizujący się w neuronauce, zaczyna od przytyku do długich, półgodzinnych filmów o śnie i obiecuje podać wszystko, co trzeba wiedzieć, w kilka minut. Swoją wiarygodność opiera na studiach i własnych wynikach: mówi, że poprawił sen i kilka razy dostał 100% oceny nocy w Oura (pierścieniu mierzącym sen).\n\nFilm to szybka lista zasad ułożona według pory dnia: od porannej pobudki, przez kawę, trening i kolację, po wieczorne wyciszenie i sypialnię. Na końcu autor dodaje trzy sposoby na szybsze zasypianie. Nie ma wplecionych reklam, jest tylko zachęta do darmowej społeczności autora z linku w opisie.",
+   "points": [
+    {
+     "t": "Stała godzina pobudki i poranne światło",
+     "d": "**Najważniejsze jest wstawanie codziennie o tej samej porze, z dokładnością do ok. 15 minut.** Według autora nie ma większego znaczenia, czy budzi nas budzik, ale warto unikać drzemek po wyłączeniu budzika (snooze).\n\nZaraz po wstaniu trzeba złapać trochę światła słonecznego, bo to ono reguluje zegar dobowy. Gdy rano jest jeszcze ciemno, autor poleca lampę o natężeniu 10 tys. luksów; zwykłe oświetlenie mieszkania według niego nie wystarcza."
+    },
+    {
+     "t": "Kawa najpóźniej w południe",
+     "d": "**Ostatnia kawa powinna być wypita najpóźniej w południe, co najmniej 9 godzin przed snem.** Autor nie zabrania kofeiny, sam pije dwie kawy dziennie, chodzi mu tylko o odstęp od pójścia do łóżka."
+    },
+    {
+     "t": "Trening i drzemki po południu",
+     "d": "**Trening trzeba skończyć co najmniej 4 godziny przed snem, niezależnie od jego intensywności.** Drzemki autor ogranicza do 30 minut i tylko do wczesnego popołudnia, i to pod warunkiem, że nie pogarszają nocnego snu."
+    },
+    {
+     "t": "Ostatni posiłek 3-4 godziny przed snem",
+     "d": "**Kolację warto zjeść ok. 3 godziny przed snem.** Autor zastrzega, że to raczej przyjęta konwencja niż naukowy konsensus. Sam woli zapas 4 godzin, zwłaszcza po dużym posiłku, bo u siebie zauważa gorszy sen, gdy je tuż przed położeniem się."
+    },
+    {
+     "t": "Wieczór: przygaszone światło i ciepły prysznic",
+     "d": "**W ostatniej godzinie przed snem, a najlepiej jeszcze wcześniej, trzeba przygasić jasne górne światło.** Ekrany autor radzi zastąpić spokojnymi zajęciami: czasem z rodziną, książką albo grą na instrumencie.\n\nGorący prysznic 1-2 godziny przed snem według niego obniża potem temperaturę głębokiego ciała, a to ułatwia zaśnięcie."
+    },
+    {
+     "t": "Stała pora snu i odpowiednia sypialnia",
+     "d": "**Do łóżka też warto kłaść się codziennie o tej samej porze, z dokładnością do ok. 15 minut, ale ważniejsza jest pobudka.** Autor podkreśla, że to godzinę wstawania kontrolujemy najłatwiej, więc nawet po późniejszym wieczorze trzeba wstać o zwykłej porze. Sypialnia ma być ciemna, cicha i chłodna."
+    },
+    {
+     "t": "Trzy sposoby na szybkie zasypianie",
+     "d": "**Przed snem warto spisać listę zadań na jutro, czyli zaplanować jutrzejszy dzień jeszcze dziś.** Według autora młodzi dorośli, którzy to robią, zasypiają nawet o 10 minut szybciej niż ci, którzy tego nie robią.\n\nŁóżko powinno służyć tylko do snu i seksu, bo inaczej mózg zaczyna kojarzyć je z innymi czynnościami. Własny sposób autora to wyobrażanie sobie przypadkowych scenariuszy, jakby oglądał w głowie film albo opowiadanie; jemu to pomaga zasnąć najszybciej."
+    }
+   ],
+   "conclusion": "Autor sprowadza higienę snu do kilku stałych nawyków rozłożonych na cały dzień, z naciskiem na jedną regułę: codziennie wstawać o tej samej porze i zaraz potem wyjść na światło. Resztę, czyli odstępy od kawy, treningu i jedzenia, wieczorne wyciszenie i chłodną, ciemną sypialnię, traktuje jako wsparcie tego rytmu.",
+   "factchecks": [
+    {
+     "claim": "Ostatnią kawę trzeba wypić co najmniej ok. 9 godzin przed snem",
+     "verdict": "prawda",
+     "note": "Metaanaliza z 2023 r. wyliczyła, że filiżankę kawy (107 mg kofeiny) trzeba wypić co najmniej 8,8 godz. przed snem.",
+     "p": 1,
+     "src": [
+      [
+       "PubMed: metaanaliza wpływu kofeiny na sen (Sleep Medicine Reviews, 2023)",
+       "https://pubmed.ncbi.nlm.nih.gov/36870101/"
+      ]
+     ]
+    },
+    {
+     "claim": "Trening trzeba skończyć co najmniej 4 godziny przed snem, bez względu na intensywność",
+     "verdict": "przesada",
+     "note": "Metaanaliza z 2019 r.: wieczorny trening zwykle nie psuje snu; zaszkodzić może głównie intensywny wysiłek kończony do 1 godz. przed snem.",
+     "p": 2,
+     "src": [
+      [
+       "PubMed: metaanaliza wieczornego wysiłku a sen (Sports Medicine, 2019)",
+       "https://pubmed.ncbi.nlm.nih.gov/30374942/"
+      ]
+     ]
+    },
+    {
+     "claim": "Ciepły prysznic 1-2 godziny przed snem przyspiesza zasypianie",
+     "verdict": "prawda",
+     "note": "Metaanaliza z 2019 r.: kąpiel lub prysznic w wodzie o temp. 40-42,5°C na 1-2 godz. przed snem skraca zasypianie.",
+     "p": 4,
+     "src": [
+      [
+       "PubMed: metaanaliza ciepłego prysznica i kąpieli przed snem (Sleep Medicine Reviews, 2019)",
+       "https://pubmed.ncbi.nlm.nih.gov/31102877/"
+      ]
+     ]
+    },
+    {
+     "claim": "Spisanie listy zadań na jutro pozwala zasnąć nawet o 10 minut szybciej",
+     "verdict": "prawda",
+     "note": "W badaniu z 2018 r. młodzi dorośli piszący listę zadań zasypiali szybciej (ok. 9 minut) niż opisujący zrobione rzeczy.",
+     "p": 6,
+     "src": [
+      [
+       "PubMed: badanie polisomnograficzne pisania przed snem (J Exp Psychol Gen, 2018)",
+       "https://pubmed.ncbi.nlm.nih.gov/29058942/"
+      ]
+     ]
+    }
+   ],
+   "bias": "Bardzo skrótowo: zasady podane jako sztywne reguły, bez źródeł; część to konwencje lub osobiste doświadczenie autora, co sam tylko czasem zaznacza.",
+   "requested_at": "2026-12-15T06:56:00+01:00"
+  },
+  {
    "id": "sH_tzr6RC2E",
    "title_pl": "Realistyczne teorie o tym, co naprawdę dzieje się wewnątrz czarnej dziury",
    "title": "Realistic Theories On What Actually Happens Inside A Black Hole",
