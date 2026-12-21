@@ -1,6 +1,220 @@
 {
  "videos": [
   {
+   "id": "8ukOhRZKJ-I",
+   "title_pl": "Rzeczy, które niszczysz, kiedy je czyścisz",
+   "title": "Things You're Ruining By Cleaning Them",
+   "channel": "Chill Dude Explains",
+   "url": "https://www.youtube.com/watch?v=8ukOhRZKJ-I",
+   "date": "2026-12-21",
+   "duration": 740,
+   "views": 5405,
+   "section": "Chill Dude Explains",
+   "transcript": "whisper",
+   "added": "2026-12-21",
+   "tags": [
+    "Mity",
+    "Ciało i zdrowie",
+    "Technika"
+   ],
+   "about": "Dziesięć codziennych przedmiotów i nawyków higienicznych, w których niewłaściwe czyszczenie powoduje trwałe szkody lub groźne zakażenia.",
+   "intro": "Kanał Chill Dude Explains bierze na warsztat popularny odruch dbania o czystość i pokazuje sytuacje, w których przynosi on skutek odwrotny do zamierzonego. Wiele domowych sprzętów, powierzchni ochronnych oraz tkanek ciała ma delikatne warstwy lub mikroflorę, które łatwo zniszczyć gorącem, chemią albo zwykłą wodą z kranu.\n\nMateriał ma formę odliczania od pozycji 10 do 1 - od kosztownych uszkodzeń piekarnika, ekranu laptopa czy muru z cegły, aż po błędy grożące utratą wzroku albo życia. Przy każdym punkcie narrator wyjaśnia mechanizm szkody i podaje prosty, bezpieczniejszy zamiennik.",
+   "points": [
+    {
+     "t": "10. Piekarniki z funkcją samoczyszczenia",
+     "d": "**Tryb pirolizy nagrzewa piekarnik do ok. 480°C, co często uszkadza jego elektronikę i uwalnia toksyczne opary.** Dla porównania pizzę piecze się w ok. 220°C. W nowoczesnych urządzeniach izolacja jest upakowana ciasno, a płyty sterujące leżą tuż za obudową, więc ekstremalne ciepło potrafi przepalić bezpieczniki termiczne i spalić elektronikę.\n\nWedług autora serwisanci AGD odradzają ten program zwłaszcza przed świętami, bo piekarnik może się zablokować lub całkowicie zepsuć. Wysoka temperatura rozkłada też resztki jedzenia, emalię i powłoki nieprzywierające na rusztach, wydzielając tlenek węgla i opary PTFE (politetrafluoroetylenu), które w kilka minut mogą zabić domowe ptaki; lepiej czyścić wnętrze pastą z sody oczyszczonej i wilgotną ściereczką."
+    },
+    {
+     "t": "9. Soczewki kontaktowe płukane kranówką",
+     "d": "**Woda z kranu nadaje się do picia, ale nie jest sterylna i może przenieść na soczewkę groźnego dla oka pełzaka Acanthamoeba.** Połknięty mikroorganizm jest nieszkodliwy, jednak po spłukaniu soczewki przywiera do plastiku i zostaje dociśnięty prosto do rogówki.\n\nPrzez mikroskopijne zadrapania pełzak wnika w głąb tkanki, wywołując pełzakowe zapalenie rogówki o silnym bólu, które początkowo przypomina zwykłe zapalenie spojówek. Autor podaje, że około jedna czwarta chorych wymaga przeszczepu rogówki lub traci wzrok w zakażonym oku, a leczenie polega na zakraplaniu antyseptyku co godzinę przez tygodnie albo miesiące; do soczewek wolno używać wyłącznie sterylnego płynu."
+    },
+    {
+     "t": "8. Ekrany laptopów czyszczone płynem do szyb",
+     "d": "**Nowoczesne matryce laptopów, tabletów i telewizorów nie są gołym szkłem, lecz mają cienkie powłoki antyrefleksyjne i oleofobowe, które rozpuszcza chemia do szyb.** Tradycyjne płyny zawierają amoniak, alkohol lub silne detergenty niszczące tę warstwę, której nie da się naprawić bez wymiany całego ekranu.\n\nSzkoda zwykle nie pojawia się po pierwszym przetarciu, lecz po kilku czyszczeniach jako trwałe, mętne plamy i łuszczące się smugi nazywane przez techników „staingate”. Pryskanie prosto na matrycę grozi też zalaniem dolnej ramki i zwarciem taśm sygnałowych; autor zaleca wyłącznie czystą mikrofibrę (ewentualnie lekko zwilżoną wodą destylowaną) i rezygnację z ręczników papierowych, które rysują powierzchnię."
+    },
+    {
+     "t": "7. Filtry akwariowe myte pod kranem",
+     "d": "**Brązowy, śliski nalot na gąbce filtra nie jest brudem, lecz kolonią pożytecznych bakterii nitryfikacyjnych utrzymujących ryby przy życiu.** Przekształcają one toksyczny amoniak z odchodów i skrzeli ryb w azotyny, a następnie w znacznie bezpieczniejsze azotany.\n\nWoda wodociągowa zawiera chlor lub chloraminę dodawane po to, by zabijać drobnoustroje. Opłukanie wkładu pod kranem niszczy budowaną tygodniami kolonię i załamuje cykl azotowy, przez co skok amoniaku parzy rybom skrzela i uszkadza układ nerwowy. Zamiast tego podczas podmiany wody należy odlać starą wodę z akwarium do wiadra i delikatnie wypłukać w niej gąbkę filtra."
+    },
+    {
+     "t": "6. Kaski motocyklowe czyszczone domową chemią",
+     "d": "**Płyny z amoniakiem, odtłuszczacze naftowe i chusteczki z wybielaczem osłabiają konstrukcję kasku, choć z zewnątrz wygląda on jak nowy.** Rozpuszczalniki wchodzą w reakcję ze skorupą z poliwęglanu, tworząc niewidoczne mikropęknięcia, przez które odporne tworzywo staje się kruche.\n\nCo gorsza, ciecze i opary przedostają się przez otwory wentylacyjne do grubej wkładki z EPS (spienionego polistyrenu), która podczas wypadku ma pochłonąć energię uderzenia, i niszczą jej strukturę komórkową. Autor zaleca ciepłą wodę, łagodny płyn do naczyń lub szampon dla dzieci oraz mikrofibrę (na zaschnięte owady warto położyć mokrą szmatkę na 10 minut), a na wizjerze unikać amoniaku i alkoholu, by chronić powłoki UV i anti-fog."
+    },
+    {
+     "t": "5. Rzadkie monety polerowane przed sprzedażą",
+     "d": "**Wyczyszczenie starej monety pastą, sodą albo ściereczką potrafi z miejsca obniżyć jej wartość kolekcjonerską o 50% lub więcej.** Ciemny nalot powstający w reakcji metalu z tlenem i siarką to naturalna patyna, która dla numizmatyków jest dowodem autentyczności i nienaruszonej historii egzemplarza.\n\nPolerowanie ściera mikroskopijną warstwę metalu i zostawia tysiące drobnych rys, przez co moneta spada do kategorii egzemplarzy uszkodzonych („details-graded”). Autor przypomina, że nienaruszone XIX-wieczne srebrne dolary osiągają setki tysięcy dolarów, a rzadki dolar Flowing Hair z 1794 r. przekroczył na aukcji 10 mln dolarów; ekspert z lupą 5x wykrywa zniszczony połysk menniczy w dwie sekundy, dlatego monety należy chwytać wyłącznie za krawędzie."
+    },
+    {
+     "t": "4. Zęby szczotkowane od razu po kwaśnych napojach",
+     "d": "**Mycie zębów tuż po soku pomarańczowym, napoju gazowanym, winie, izotoniku lub czarnej kawie fizycznie ściera osłabione kwasem szkliwo.** Choć szkliwo jest najtwardszą tkanką w ludzkim ciele, kwasy z napojów obniżają pH w ustach i przez 30-60 minut rozmiękczają jego zewnętrzną warstwę mineralną.\n\nDojrzałe szkliwo nie zawiera żywych komórek, więc organizm nigdy go nie odbuduje. Połączenie erozji kwasowej ze ścieraniem szczoteczką i pastą z czasem odsłania miększą, żółtawą zębinę. Lepiej odczekać 30-60 minut, aż jony wapnia i fosforanów ze śliny ponownie utwardzą powierzchnię, a od razu po piciu najwyżej przepłukać usta zwykłą wodą."
+    },
+    {
+     "t": "3. Ceglane domy myte myjką ciśnieniową",
+     "d": "**Strumień o ciśnieniu ok. 170-205 barów wypłukuje starą zaprawę wapienną i zdziera twardą, wypaloną warstwę wierzchnią cegieł.** W starszych budynkach zaprawa wapienna jest celowo miększa i bardziej porowata od samej cegły, aby przejmować naprężenia muru i bezpiecznie odprowadzać wilgoć.\n\nPorowate cegły chłoną wodę wtłoczoną pod wysokim ciśnieniem w głąb ściany. Zimą uwięziona woda zamarza i zwiększa objętość o ok. 9%, powodując odspajanie i pękanie lica cegieł (tzw. spalling), a woda za uszkodzoną zaprawą prowadzi do gnicia konstrukcji i ukrytej pleśni. Bezpieczniej zwilżyć mur zwykłą wodą, użyć środków do muru i myć delikatnie pod ciśnieniem poniżej ok. 35 barów."
+    },
+    {
+     "t": "2. Rany polewane wodą utlenioną",
+     "d": "**Charakterystyczne pienienie wody utlenionej nie dowodzi wyłącznie zabijania bakterii, lecz także niszczenia własnych komórek gojących ranę.** Piana powstaje, gdy enzym katalaza rozkłada nadtlenek wodoru na wodę i tlen, a katalazę mają nie tylko bakterie, lecz również ludzka krew i zdrowe tkanki.\n\nJako nieselektywny utleniacz woda utleniona uszkadza fibroblasty i keratynocyty odpowiedzialne za tworzenie kolagenu i nowej skóry. Według autora Mayo Clinic i Cleveland Clinic od dawna odradzają polewanie otwartych ran wodą utlenioną lub spirytusem, bo spowalnia to gojenie i pogarsza blizny; drobne skaleczenie wystarczy przemyć bieżącą wodą, umyć skórę wokół łagodnym mydłem, nałożyć wazelinę i zakleić plastrem."
+    },
+    {
+     "t": "1. Zatoki płukane nieprzegotowaną kranówką",
+     "d": "**Płukanie nosa ciepłą wodą z kranu w dzbanku neti pot lub butelce do irygacji bywa śmiertelne z powodu wolno żyjących pełzaków.** W żołądku kwas solny bez trudu niszczy takie drobnoustroje jak Acanthamoeba czy Naegleria fowleri (tzw. pełzak zjadający mózg), ale jama nosowa nie ma takiej bariery.\n\nU jej szczytu cienka, sitowata kość oddziela nerwy węchowe od mózgu, co daje pasożytowi krótką drogę do układu nerwowego. Wywołuje on pierwotne pełzakowe zapalenie opon mózgowo-rdzeniowych i mózgu o śmiertelności przekraczającej 97%, zwykle w ciągu pięciu dni od objawów, a CDC (amerykańskie Centrum Kontroli i Prewencji Chorób) odnotowało w USA wiele zgonów po płukaniu nosa kranówką; należy używać wyłącznie wody destylowanej, sterylnej lub przegotowanej przez pełną minutę (3 minuty na dużych wysokościach) i ostudzonej."
+    }
+   ],
+   "conclusion": "Autor pokazuje, że intuicyjne „im mocniej wyczyszczone, tym lepiej” często zawodzi w zetknięciu z chemią materiałów i biologią. Zamiast agresywnych detergentów, wysokiego ciśnienia czy zwykłej kranówki do celów medycznych lepiej sięgać po łagodniejsze, dopasowane do powierzchni lub organizmu metody - wtedy czyszczenie naprawdę chroni, zamiast szkodzić.",
+   "factchecks": [
+    {
+     "claim": "Samoczyszczenie piekarnika nagrzewa go do ok. 480°C, psuje elektronikę i emituje opary groźne dla ptaków",
+     "verdict": "prawda",
+     "note": "Piroliza osiąga 450-500°C; przegrzanie bezpieczników bywa problemem, a opary rozkładanego PTFE są śmiertelne dla ptaków.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): zasada działania pirolizy - hasło \"Self-cleaning oven\"",
+       "https://en.wikipedia.org/wiki/Self-cleaning_oven"
+      ],
+      [
+       "Wikipedia (ang.): toksyczność oparów PTFE - hasło \"Polymer fume fever\"",
+       "https://en.wikipedia.org/wiki/Polymer_fume_fever"
+      ]
+     ]
+    },
+    {
+     "claim": "Płukanie soczewek kranówką grozi pełzakowym zapaleniem rogówki i trwałą utratą wzroku",
+     "verdict": "prawda",
+     "note": "CDC potwierdza ryzyko zakażenia Acanthamoeba z kranówki, długie leczenie oraz przypadki przeszczepu rogówki lub ślepoty.",
+     "p": 1,
+     "src": [
+      [
+       "CDC: pełzakowe zapalenie rogówki a soczewki kontaktowe",
+       "https://www.cdc.gov/acanthamoeba/about/about-acanthamoeba-keratitis.html"
+      ],
+      [
+       "Wikipedia (ang.): przebieg i rokowanie - hasło \"Acanthamoeba keratitis\"",
+       "https://en.wikipedia.org/wiki/Acanthamoeba_keratitis"
+      ]
+     ]
+    },
+    {
+     "claim": "Płyny do szyb z amoniakiem degradują powłoki antyrefleksyjne ekranów",
+     "verdict": "prawda",
+     "note": "Amoniak i silne rozpuszczalniki niszczą cienkie powłoki optyczne wyświetlaczy; zaleca się czystą miękką mikrofibrę.",
+     "p": 2,
+     "src": [
+      [
+       "Wikipedia (ang.): delikatność powłok optycznych - hasło \"Anti-reflective coating\"",
+       "https://en.wikipedia.org/wiki/Anti-reflective_coating"
+      ]
+     ]
+    },
+    {
+     "claim": "Mycie filtra akwariowego w chlorowanej kranówce zabija bakterie nitryfikacyjne i załamuje cykl azotowy",
+     "verdict": "prawda",
+     "note": "Chlor i chloramina niszczą kolonie bakterii na wkładach, co prowadzi do toksycznego skoku amoniaku w akwarium.",
+     "p": 3,
+     "src": [
+      [
+       "Fritz Aquatics: cykl azotowy i rola bakterii filtracyjnych",
+       "https://fritzaquatics.com/how-to-guides/the-complete-nitrogen-cycle/"
+      ],
+      [
+       "Wikipedia (ang.): proces nitryfikacji - hasło \"Nitrogen cycle\"",
+       "https://en.wikipedia.org/wiki/Nitrogen_cycle"
+      ]
+     ]
+    },
+    {
+     "claim": "Rozpuszczalniki i amoniak osłabiają skorupę z poliwęglanu oraz wkładkę EPS w kasku motocyklowym",
+     "verdict": "prawda",
+     "note": "Poliwęglan i spieniony polistyren (EPS) ulegają degradacji pod wpływem rozpuszczalników; zaleca się łagodne mydło.",
+     "p": 4,
+     "src": [
+      [
+       "GDM: bezpieczne czyszczenie kasku motocyklowego",
+       "https://www.ridegdm.com/blogs/rider-resources/how-to-clean-a-motorcycle-helmet"
+      ],
+      [
+       "Wikipedia (ang.): budowa i wkładka EPS - hasło \"Motorcycle helmet\"",
+       "https://en.wikipedia.org/wiki/Motorcycle_helmet"
+      ]
+     ]
+    },
+    {
+     "claim": "Czyszczenie obniża wartość monet o ponad połowę, a dolar z 1794 r. przekroczył 10 mln dolarów",
+     "verdict": "prawda",
+     "note": "Firmy gradingowe obniżają ocenę czyszczonych monet (Details), a dolar Flowing Hair z 1794 r. osiągnął w 2013 r. ponad 10 mln USD.",
+     "p": 5,
+     "src": [
+      [
+       "Wikipedia (ang.): rekord aukcyjny - hasło \"Flowing Hair dollar\"",
+       "https://en.wikipedia.org/wiki/Flowing_Hair_dollar"
+      ],
+      [
+       "Wikipedia (ang.): wpływ czyszczenia na ocenę - hasło \"Coin grading\"",
+       "https://en.wikipedia.org/wiki/Coin_grading"
+      ]
+     ]
+    },
+    {
+     "claim": "Po kwaśnych napojach należy odczekać 30-60 minut przed myciem zębów",
+     "verdict": "prawda",
+     "note": "Amerykańskie Towarzystwo Stomatologiczne (ADA) zaleca odczekanie ok. 60 minut po kwaśnych produktach i płukanie wodą.",
+     "p": 6,
+     "src": [
+      [
+       "MouthHealthy (ADA): kwasy w diecie a ochrona szkliwa",
+       "https://www.mouthhealthy.org/all-topics-a-z/dietary-acids-and-your-teeth"
+      ]
+     ]
+    },
+    {
+     "claim": "Myjka 170-205 barów niszczy zaprawę wapienną i wywołuje odspajanie cegieł po mrozach",
+     "verdict": "prawda",
+     "note": "Wytyczne konserwatorskie NPS ostrzegają przed wysokim ciśnieniem na cegle; zamarzająca woda rozszerza się o ok. 9% i rozsadza lico.",
+     "p": 7,
+     "src": [
+      [
+       "National Park Service: Preservation Brief 1 - czyszczenie murów ceglanych",
+       "https://www.nps.gov/orgs/1739/upload/preservation-brief-01-cleaning-masonry.pdf"
+      ],
+      [
+       "Wikipedia (ang.): mechanizm łuszczenia się materiału - hasło \"Spalling\"",
+       "https://en.wikipedia.org/wiki/Spalling"
+      ]
+     ]
+    },
+    {
+     "claim": "Woda utleniona uszkadza zdrowe fibroblasty i keratynocyty, spowalniając gojenie ran",
+     "verdict": "prawda",
+     "note": "Współczesne zalecenia odradzają wodę utlenioną na otwarte rany, ponieważ niszczy komórki regenerujące tkankę.",
+     "p": 8,
+     "src": [
+      [
+       "Wikipedia (ang.): wpływ na gojenie ran - hasło \"Hydrogen peroxide\"",
+       "https://en.wikipedia.org/wiki/Hydrogen_peroxide"
+      ]
+     ]
+    },
+    {
+     "claim": "Płukanie zatok nieprzegotowaną kranówką grozi zakażeniem Naegleria fowleri o śmiertelności ponad 97%",
+     "verdict": "prawda",
+     "note": "CDC potwierdza zgony w USA i >97% śmiertelności PAM; zaleca wodę destylowaną, sterylną lub przegotowaną 1 min (3 min w górach).",
+     "p": 9,
+     "src": [
+      [
+       "CDC: bezpieczne płukanie zatok i profilaktyka Naegleria fowleri",
+       "https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html"
+      ],
+      [
+       "CDC: informacje o zakażeniu Naegleria fowleri",
+       "https://www.cdc.gov/naegleria/about/index.html"
+      ]
+     ]
+    }
+   ],
+   "bias": "Dramatyczny ton podkreśla skrajne scenariusze (np. rzadkie zakażenia Naegleria fowleri czy awarie pirolizy), choć same mechanizmy i rady są merytorycznie trafne."
+  },
+  {
    "id": "TRSTcMyFH2A",
    "title_pl": "Rzeczy, które właściciele zwierząt powinni wyrzucić jeszcze dziś",
    "title": "Things Pet Owners Should Throw Away Today",
@@ -201,6 +415,252 @@
     }
    ],
    "bias": "Dramatyczny, alarmistyczny ton miejscami upraszcza ryzyko (np. teza o uśpionych psach w karmie czy wiązanie zapachowego żwirku wprost ze śmiercią kota)."
+  },
+  {
+   "id": "TKGPZisml_Y",
+   "title_pl": "Kim byli nasi przodkowie i ile gatunków człowieka żyło na Ziemi? Prof. Małgorzata Kot",
+   "title": "Kim byli nasi przodkowie? Ile było gatunków ludzi na Ziemi? || Prof. Małgorzata Kot",
+   "channel": "didaskalia",
+   "url": "https://www.youtube.com/watch?v=TKGPZisml_Y",
+   "date": "2026-12-20",
+   "duration": 4678,
+   "views": 92232,
+   "section": "Didaskalia",
+   "transcript": "whisper",
+   "added": "2026-12-21",
+   "tags": [
+    "Nauka",
+    "Historia",
+    "Ewolucja"
+   ],
+   "about": "Archeolożka prof. Małgorzata Kot o tym, ile gatunków człowieka żyło obok Homo sapiens, o krzyżowaniu z neandertalczykami i wejściach do Europy.",
+   "intro": "Patrycjusz Wyżga rozmawia z prof. Małgorzatą Kot, archeolożką z Centrum Nowych Technologii Uniwersytetu Warszawskiego, która bada wczesne migracje ludzi w Azji Centralnej w ramach grantu Europejskiej Rady ds. Badań Naukowych (ERC). Pytanie wyjściowe brzmi: dlaczego dziś Homo sapiens jest jedynym gatunkiem człowieka, skoro wcześniej nigdy tak nie było.\n\nRozmowa idzie chronologicznie: od Homo erectus i jego rozejścia się po Afryce, Europie i Azji, przez gatunki żyjące równolegle z nami, po najnowsze odkrycia o pierwszych grupach ludzi współczesnych w Europie. Na koniec badaczka opowiada, czego szuka w jaskiniach Uzbekistanu.",
+   "points": [
+    {
+     "t": "Przełom 2010 r.: genom neandertalski",
+     "d": "**Do 2010 r. opowieść o neandertalczykach polegała na szukaniu, w czym byli od nas gorsi; skończyło się to po odczytaniu ich genomu.** Okazało się, że mamy domieszkę ich genów, więc krzyżowaliśmy się z nimi i mieliśmy płodne potomstwo, a największa domieszka występuje u Europejczyków.\n\nProf. Kot zauważa, że nasze opowieści o ewolucji mówią wiele o tym, jak sami się rozumiemy. Gospodarz szacuje, że każdy z nich ma ok. 2% genów neandertalskich."
+    },
+    {
+     "t": "Homo erectus i trzy niezależne linie",
+     "d": "**Homo erectus pojawił się w Afryce ok. 1,8 mln lat temu i szybko rozszedł się do Europy i Azji, gdzie populacje straciły ze sobą kontakt.** Było to na początku plejstocenu, czyli epoki lodowcowej z lądolodami sięgającymi czasem po Tatry.\n\nW Europie linia prowadziła przez Homo heidelbergensis do neandertalczyka (ok. 300 tys. lat temu). Na wyspach Indonezji i Filipin powstały karłowate formy, tzw. hobbity (Homo floresiensis, Homo luzonensis). W Azji wyewoluowali denisowianie, masywni i przystosowani także do życia wysoko w górach, np. w Tybecie."
+    },
+    {
+     "t": "Homo sapiens: Afryka, 300 tys. lat temu",
+     "d": "**Nasz gatunek powstał w Afryce ok. 300 tys. lat temu, najpewniej z późnych form Homo erectus.** Ok. 150 tys. lat temu ludzie współcześni byli już na Bliskim Wschodzie, skąd mogli iść do Europy albo do Azji.\n\nBadaczka wspomina świeżą informację o szczątkach z Chin, rozpoznanych na razie po białkach jako klasyczny Homo erectus, żyjący w warunkach subtropikalnych jeszcze ok. 100 tys. lat temu. Jej zdaniem pokazuje to, że gdy środowisko nie wymusza zmian, gatunek może trwać prawie niezmieniony."
+    },
+    {
+     "t": "Homo naledi: duże ciało, mały mózg",
+     "d": "**W jaskini Rising Star w RPA znaleziono kilkanaście szkieletów hominina o wzroście człowieka i mózgu ok. trzy razy mniejszym.** Według prof. Kot mierzyły ok. 1,70 m, a objętość czaszki była niewiele większa niż u szympansów; datowania wskazują na ok. 200-250 tys. lat temu, więc mogły spotkać ludzi współczesnych.\n\nZnalezisko sugeruje istnienie linii ewolucyjnej, która „zainwestowała” w ciało, a nie w intelekt. Pokazuje też, jak dziurawa jest wiedza: cała taka linia jest znana z jednej jaskini."
+    },
+    {
+     "t": "Co najmniej siedem gatunków naraz",
+     "d": "**Gdy żył już Homo sapiens, po Ziemi chodziło co najmniej siedem innych grup człowiekowatych.** Były to m.in. Homo erectus i Homo naledi w Afryce, dwie genetycznie odrębne populacje neandertalczyków, denisowianie i co najmniej dwie karłowate formy z Azji Południowo-Wschodniej.\n\nW genomie denisowian jest domieszka jeszcze jednego, nieznanego hominina, którego nie znaleziono. Według badaczki nigdy wcześniej nie byliśmy sami; ostatni inni ludzie wymarli ok. 40 tys. lat temu, najpewniej byli to neandertalczycy."
+    },
+    {
+     "t": "Dlaczego mówimy o różnych gatunkach",
+     "d": "**Skoro krzyżowaliśmy się z neandertalczykami, denisowianami i być może Homo erectus, biologicznie trudno mówić o osobnych gatunkach.** Prof. Kot porównuje to do grizzly i niedźwiedzi polarnych, które mogą mieć płodne potomstwo, ale zwykle żyją w innych ekosystemach.\n\nKażda grupa ludzi była przystosowana do swojej strefy: my do ciepłej Afryki, neandertalczycy do zimnej Europy, denisowianie do gór. Homo sapiens jako pierwszy po Homo erectus zaczął wchodzić w środowiska, do których nie był przystosowany."
+    },
+    {
+     "t": "Nieudane wejścia do Europy",
+     "d": "**Badania ostatnich pięciu lat pokazują, że ludzie współcześni kilka razy próbowali zasiedlić Europę i wymierali.** We Włoszech ok. 45-50 tys. lat temu kultura uluzzieńska z półksiężycowatymi ostrzami przetrwała ok. 5 tys. lat, we Francji ok. 55 tys. lat temu pojawiły się mikroskopijne ostrza kultury neronieńskiej, w obu przypadkach z zębem człowieka współczesnego.\n\nTrzecia grupa, z liściowatymi ostrzami od południowej Polski po Wielką Brytanię, pojawiła się ok. 47 tys. lat temu. Szczątki z Niemiec wskazują na populację 2,5-3 tys. osób z domieszką neandertalską, która wymarła, bo nie mamy dziś jej genów."
+    },
+    {
+     "t": "Co wzięliśmy od neandertalczyków",
+     "d": "**Od neandertalczyków przejęliśmy cechy przydatne w Europie: jaśniejszą skórę, szybsze gojenie ran i odporność na niektóre patogeny.** Jaśniejsza skóra pomagała wytwarzać witaminę D przy słabszym słońcu.\n\nBadaczka podkreśla, że nie wiemy, ile przejęliśmy kulturowo, np. sposobów polowania i przetrwania w zimnie, a to mogło być kluczowe. Afrykanie na południe od Sahary według niej nie mają domieszki neandertalskiej, a w Afryce Północnej jest ona niewielka."
+    },
+    {
+     "t": "Dlaczego neandertalczycy wymarli",
+     "d": "**Nauka nie ma dowodów, że to my wytępiliśmy neandertalczyków; ważniejsze mogły być demografia i przypadek.** Neandertalczyków mogło być w jednym czasie 10-12 tys. na obszarze od Portugalii po Ałtaj, w grupach po 8-10 osób, więc wystarczyła choroba przywleczona przez przybyszów, by sieć kontaktów się rozpadła.\n\nOk. 40 tys. lat temu doszło też do erupcji wulkanu w rejonie dzisiejszej Zatoki Neapolitańskiej; popioły sięgnęły po Wołgę, a w Czarnogórze ich warstwa ma 20-30 cm. Badaczka łączy z nią zniknięcie kultury uluzzieńskiej."
+    },
+    {
+     "t": "Zagadka jednostronnego przepływu genów",
+     "d": "**My mamy geny neandertalskie, ale w neandertalczykach z czasów kontaktów nie ma naszych.** Prof. Kot przypuszcza, że w patrylokalnych grupach neandertalczyków kobiety z naszego gatunku mogły umierać przy porodzie dzieci o większych główkach.\n\nKrzyżowanie trwało prawdopodobnie tylko ok. 5 tys. lat, na Bliskim Wschodzie, a później już do niego nie dochodziło, co sugeruje jakieś uwarunkowania społeczne."
+    },
+    {
+     "t": "Przewaga Homo sapiens: szybka adaptacja",
+     "d": "**Zdaniem badaczki weszliśmy komuś „z butami do domu” i wygrała nasza elastyczność w szukaniu nowych sposobów przetrwania.** Każda z grup w Europie szybko wymyślała inną broń; ci, którzy przetrwali (ok. 42 tys. lat temu), robili groty z ciosów mamutów, które są elastyczne i wytrzymałe.\n\nProf. Kot podejrzewa, że obróbka kości otworzyła drogę do rzeźby i sztuki; grupom, które wymarły, sztuka nie towarzyszy. Empatię, język i ogień mieli także neandertalczycy, czego dowodem jest niepełnosprawny mężczyzna z jaskini Szanidar, którym grupa opiekowała się przez lata."
+    },
+    {
+     "t": "Poszukiwania w Azji Centralnej",
+     "d": "**Azja to według prof. Kot księga, z której przeczytaliśmy trzy, cztery strony, dlatego bada przedgórza Tienszanu, Pamiru i Ałaju.** Ten pas o szerokości ok. 200 km między pustyniami a wysokimi górami miał wodę i zwierzynę, więc był najłatwiejszą drogą migracji.\n\nMieszkali tu neandertalczycy, czego dowodzi pochówek dziecka z jaskini Teszik-Tasz, a może też denisowianie. Zabytki sugerują obecność ludzi współczesnych nawet ok. 70 tys. lat temu; w 2026 r. zespół potwierdził drugą jaskinię z kośćmi zwierząt i buduje laboratorium do analiz DNA i białek."
+    }
+   ],
+   "conclusion": "Prof. Kot przekonuje, że historia człowieka to nie prosta drabina, tylko wiele równoległych linii i wiele wymierań, z których jednej grupie ludzi współczesnych udało się przetrwać, częściowo dzięki przystosowaniu, a częściowo przez przypadek. Najwięcej odpowiedzi na pytanie, z kim dzieliliśmy planetę, kryje wciąż słabo zbadana Azja.",
+   "factchecks": [
+    {
+     "claim": "Homo naledi dorównywał nam wzrostem, ok. 1,70 m",
+     "verdict": "fałsz",
+     "note": "Szacuje się wzrost ok. 1,4-1,5 m; zgadza się natomiast bardzo mały mózg i wiek ok. 235-335 tys. lat.",
+     "p": 3,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Homo naledi\"",
+       "https://en.wikipedia.org/wiki/Homo_naledi"
+      ],
+      [
+       "Wikipedia (pl.): hasło \"Homo naledi\"",
+       "https://pl.wikipedia.org/wiki/Homo_naledi"
+      ]
+     ]
+    },
+    {
+     "claim": "Pełny genom neandertalski opublikowano w 2010 r. i wykazał domieszkę u ludzi spoza Afryki",
+     "verdict": "prawda",
+     "note": "Wstępną sekwencję genomu opublikowano w maju 2010 r. w „Science”.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Neanderthal genome project\"",
+       "https://en.wikipedia.org/wiki/Neanderthal_genome_project"
+      ]
+     ]
+    },
+    {
+     "claim": "Afrykanie w ogóle nie mają genów neandertalskich",
+     "verdict": "półprawda",
+     "note": "Nowsze badania wykryły niewielką domieszkę także u Afrykanów, głównie przez wsteczne migracje z Eurazji.",
+     "p": 7,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Interbreeding between archaic and modern humans\"",
+       "https://en.wikipedia.org/wiki/Interbreeding_between_archaic_and_modern_humans"
+      ]
+     ]
+    },
+    {
+     "claim": "Ok. 40 tys. lat temu wybuchł wulkan w rejonie Zatoki Neapolitańskiej, a popioły doleciały po Wołgę",
+     "verdict": "prawda",
+     "note": "To erupcja ignimbrytu kampańskiego z Pól Flegrejskich, datowana na ok. 39-40 tys. lat temu.",
+     "p": 8,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Campanian Ignimbrite eruption\"",
+       "https://en.wikipedia.org/wiki/Campanian_Ignimbrite_eruption"
+      ]
+     ]
+    },
+    {
+     "claim": "Neandertalczyk z Szanidaru przeżył lata z ciężkimi urazami dzięki opiece grupy",
+     "verdict": "prawda",
+     "note": "Szanidar 1 miał zanik ręki, urazy nogi, ślepotę na jedno oko i prawdopodobnie głuchotę.",
+     "p": 10,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Shanidar 1\"",
+       "https://en.wikipedia.org/wiki/Shanidar_1"
+      ]
+     ]
+    }
+   ],
+   "bias": "Rzetelna rozmowa ekspertki, która sama oddziela fakty od hipotez; pojedyncze liczby (wzrost Homo naledi, brak domieszki u Afrykanów) podano zbyt kategorycznie."
+  },
+  {
+   "id": "FD4sSp6r-9I",
+   "title_pl": "Jak nie dopuścić do kłótni i być asertywnym? Piotr Mosak w Balansie",
+   "title": "Jak nie dopuścić do kłótni i być asertywnym?  || BALANS Piotr Mosak #146",
+   "channel": "balans",
+   "url": "https://www.youtube.com/watch?v=FD4sSp6r-9I",
+   "date": "2026-12-20",
+   "duration": 3731,
+   "views": 15358,
+   "section": "Didaskalia",
+   "transcript": "whisper",
+   "added": "2026-12-21",
+   "tags": [
+    "Psychologia"
+   ],
+   "about": "Psycholog i terapeuta par Piotr Mosak o asertywnych sposobach na wścibskie pytania, podziale obowiązków w domu i braku czasu dla siebie.",
+   "intro": "W kanale Balans prowadzący Kuba rozmawia z Piotrem Mosakiem, psychologiem i terapeutą par, autorem książki o asertywności „Bez ściemy”. Punktem wyjścia są święta, kiedy rodziny spotykają się rzadko, a przy stole padają pytania o dzieci, ślub czy politykę.\n\nPierwsza część to praktyczny poradnik: jak kolejno unikać odpowiedzi, zanim trzeba będzie postawić granicę. Dalej rozmowa przechodzi do kłótni w parach o obowiązki domowe, wzorców wyniesionych z domu, braku czasu wolnego i samotności młodych, a kończy się apelem o więcej życzliwości.",
+   "points": [
+    {
+     "t": "Święta jako czas kłótni",
+     "d": "**Mosak mówi, że według rozmów z policjantami najwięcej obrażeń ciała w rodzinach notuje się w okolicach Wielkanocy i Bożego Narodzenia.** Spotykamy się dwa razy w roku, nie znamy się już dobrze i nie umiemy akceptować różnic.\n\nWtedy wychodzą zazdrość, wycieczki osobiste, pytania o ciążę, ślub i głosowanie; do tego dochodzi polski temperament i gotowa awantura."
+    },
+    {
+     "t": "Asertywność zaczyna się od unikania",
+     "d": "**Pytanie nie oznacza obowiązku odpowiedzi, dlatego najpierw warto temat zgrabnie ominąć.** Na „kiedy dzieci?” można zapytać o przepis na sernik, zacząć głośno śpiewać kolędę, do której wszyscy dołączą, albo odpowiadać bardzo powoli, aż ktoś zmieni temat.\n\nMosak zna pary, które leczą niepłodność i zamieniają lawirowanie między pytaniami babci i mamy w zabawę, bo nie chcą mówić o tym przy stole."
+    },
+    {
+     "t": "Tajemnica i pytanie zwrotne",
+     "d": "**Natarczywej cioci można obiecać wyjaśnienie w cztery oczy albo oddać pytanie.** „Powiem ci, ale nie tutaj” sprawia, że czuje się wyróżniona i czeka; szczerą odpowiedź można dać później przez telefon.\n\nNa podchwytliwe pytanie, np. o „restrukturyzację życia”, działa „a co masz na myśli, bo są co najmniej trzy znaczenia?”, a na „kiedy dzieci?” żartobliwe „a jakie, małe czy duże?”. Pytający zwykle sam zmienia temat."
+    },
+    {
+     "t": "Granica między asertywnością a agresją",
+     "d": "**„Nie interesuj się” jest niegrzeczne, bo agresja to nie tylko przemoc, ale każde przekraczanie cudzych granic.** Pytanie „dlaczego ciocię to interesuje?” Mosak zostawia na sytuacje, gdy inne sposoby zawiodą.\n\nGdy ktoś wbija szpilę, np. „nie umiecie zrobić dziecka?”, wystarczy powiedzieć „stop, w ten sposób nie będę rozmawiać” i ostentacyjnie odwrócić się do kogoś innego, bez tłumaczenia się."
+    },
+    {
+     "t": "Metoda spokoju w trudnych rozmowach",
+     "d": "**W sporach biznesowych Mosak wygrywał, zachowując spokój, gdy druga strona się unosiła.** Daje rozmówcy się wygadać, a gdy ten plącze się i złości coraz bardziej, pyta „skończyłeś?” i przechodzi do faktów punkt po punkcie.\n\nJeśli rozmówca zaczyna krzyczeć, pyta, czy to naprawdę poziom rozmowy biznesowej."
+    },
+    {
+     "t": "Zgoda na coś, czego nie zrobimy, to kłamstwo",
+     "d": "**Kłótnie o obowiązki to często kłótnie o poczucie niedocenienia, a ich źródłem bywa fałszywe „dobra, zrobię”.** Mosak podaje typowy układ: kobieta od rana piecze i stroi dom, a partner przytaknął dla świętego spokoju i nic nie robi.\n\nJego zdaniem to oszustwo: „kłamstwo to chwila spokoju i długi czas niepokoju, prawda to chwila niepokoju i długi czas spokoju”. Radzi dzielić zadania po uzgodnieniu, np. wysłać partnera po choinkę czy do myjni."
+    },
+    {
+     "t": "Różne standardy i czepianie się wykonania",
+     "d": "**Bywa, że ktoś robi dużo, a i tak słyszy, że za mało, bo partner ma niewypowiedzianą wizję i ocenia sposób wykonania.** Przykłady to wyjście z dziećmi o 10:05 zamiast o 10:00 albo złość, że usterkę naprawił fachowiec, a nie mąż.\n\nMosak zaznacza też, że różnica standardów czystości to nie zawsze lenistwo: jednej osobie wystarcza odkurzanie co dwa tygodnie, drugiej codziennie. W gabinecie ustala się wtedy wspólne minimum, a resztę traktuje jako potrzebę tej osoby, która jej chce."
+    },
+    {
+     "t": "Wzorce z domu rodzinnego",
+     "d": "**Wiele nierówności w parach to przeniesione nawyki: dziewczynki uczono prowadzenia domu, chłopców obsługiwała mama.** Mosak opowiada, że żona zwróciła mu uwagę, iż u jego rodziców staje się „niepełnosprawny” i daje się obsługiwać, choć w domu dzielą się pracą.\n\nWedług niego to dwie role, syna i partnera, i trzeba je rozróżniać. Opisuje też rzadziej spotykaną strategię: celowe robienie czegoś źle, żeby partnerka w końcu zrobiła to sama."
+    },
+    {
+     "t": "Najpierw logistyka, potem problemy",
+     "d": "**Pracę z parami, które „się nie dogadują”, Mosak zaczyna od podziału obowiązków, ról i odpowiedzialności.** Para negocjuje, kto co lubi, a czego nie znosi, testuje podział przez miesiąc i przekazuje sobie zadania.\n\nGdy rodzina zaczyna działać logistycznie, większość problemów znika. Wcześniejsze „rozmowy” o obowiązkach często były tylko wzajemnymi pretensjami."
+    },
+    {
+     "t": "Nie mamy wolnego czasu, tylko przerwy",
+     "d": "**Wolny czas to według Mosaka stan, gdy wszystko zostało zrobione, a współczesny człowiek go nie zna.** Sam ma na liście co najmniej 100 zaległych spraw, od gniazdka, które od pół roku zwisa, po faktury, które odkłada do ostatniej chwili.\n\nRadzi pogodzić się z tym, że niektóre rzeczy nigdy nie zostaną zrobione; po 15 latach kazał zamurować kable po niezamontowanych kinkietach. Czas dla siebie znajduje późnym wieczorem, gdy domownicy śpią."
+    },
+    {
+     "t": "Odzyskać coś swojego w związku",
+     "d": "**Pary, które mają wszystko, a narzekają, często zrezygnowały z pasji i wspólnych przyjemności.** Mosak siada z nimi nad kalendarzami i wyznacza np. środę o 19:00 na kino; pary, które dawno nie wychodziły, zaczynają się znowu dobrze bawić.\n\nRadzi nie odkładać rozmów o wartościach i podziale obowiązków do czasu, aż dzieci dorosną, i zostawić każdemu czas na własne zajęcia z własnymi znajomymi. Prowadzący przywołuje badanie z ponad 40 krajów, w którym Polska wypadła najgorzej pod względem wypalenia rodzicielskiego."
+    },
+    {
+     "t": "Single i zbyt wysoka poprzeczka",
+     "d": "**Młodzi coraz częściej żyją sami, bo nie chcą kiepskiego związku, ale sami często stawiają poprzeczkę za wysoko.** Prowadzący przytacza dane CBOS, według których 44% osób do 30. roku życia to single.\n\nMosak zna szczęśliwe pary, w których partner nie spełniał wymarzonych kryteriów, np. wzrostu. Zamiast od razu oceniać, radzi wchodzić w znajomości z życzliwością i ciekawością człowieka."
+    }
+   ],
+   "conclusion": "Mosak przekonuje, że większości kłótni można uniknąć humorem, zręcznym unikaniem i jasnym, ale kulturalnym stawianiem granic, a w związku uczciwą rozmową o tym, kto co naprawdę zrobi. Życzy widzom więcej życzliwości, akceptacji i uśmiechu, także wobec odmów, bo to również element asertywności.",
+   "factchecks": [
+    {
+     "claim": "W badaniu z ponad 40 krajów Polska wypadła najgorzej pod względem wypalenia rodzicielskiego",
+     "verdict": "prawda",
+     "note": "W badaniu 42 krajów (Roskam i in., 2021) Polska miała najwyższy odsetek wypalonych rodziców.",
+     "p": 10,
+     "src": [
+      [
+       "Affective Science: badanie \"Parental Burnout Around the Globe: a 42-Country Study\"",
+       "https://link.springer.com/article/10.1007/s42761-020-00028-4"
+      ]
+     ]
+    },
+    {
+     "claim": "Najwięcej obrażeń ciała w rodzinach policja notuje w okolicach świąt",
+     "verdict": "nie da się sprawdzić",
+     "note": "Mosak powołuje się na rozmowy z policjantami, nie podaje danych; publicznych statystyk w tym ujęciu nie ma.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Domestic violence\"",
+       "https://en.wikipedia.org/wiki/Domestic_violence"
+      ]
+     ]
+    },
+    {
+     "claim": "44% osób do 30. roku życia w Polsce to single",
+     "verdict": "nie da się sprawdzić",
+     "note": "Prowadzący przywołuje CBOS bez tytułu raportu; wynik zależy od definicji bycia singlem.",
+     "p": 11,
+     "src": [
+      [
+       "Wikipedia (pl.): hasło \"Singel\"",
+       "https://pl.wikipedia.org/wiki/Singiel"
+      ]
+     ]
+    }
+   ],
+   "bias": "Poradnik oparty na doświadczeniu z gabinetu, nie na badaniach; operuje stereotypami płci (sam to zaznacza) i anegdotami, a liczby podaje z pamięci."
   },
   {
    "id": "Z22V4nPK2Ww",
@@ -11967,6 +12427,91 @@
    "requested_at": "2026-12-06T20:59:00+01:00"
   },
   {
+   "id": "4yi3c4STEMY",
+   "title_pl": "Oxford Street: rozsądne i szalone pomysły na transport",
+   "title": "Oxford Street's Sane and Insane Transport Schemes",
+   "channel": "Jago Hazzard",
+   "url": "https://www.youtube.com/watch?v=4yi3c4STEMY",
+   "date": "2026-12-04",
+   "duration": 586,
+   "views": 62225,
+   "section": "Historia",
+   "transcript": "whisper",
+   "added": "2026-12-21",
+   "tags": [
+    "Historia",
+    "Technika"
+   ],
+   "about": "Jago Hazzard przegląda dawne projekty tramwaju, kolei jednoszynowej i propelerowego Railplane'u dla londyńskiej Oxford Street.",
+   "intro": "Jago Hazzard opowiada o historii transportu w Londynie. Po filmie o zamknięciu części Oxford Street dla samochodów widzowie pytali, czy nie dało się tam poprowadzić roweru, tramwaju albo kolei jednoszynowej.\n\nFilm najpierw opisuje, jak dziś dotrzeć na deptak, a potem przegląda kolejne projekty z lat 2005-2012 i jeden archiwalny obrazek. Autor ocenia każdy z nich z perspektywy celu, jakim jest spokojna strefa dla pieszych.",
+   "points": [
+    {
+     "t": "Deptak i dojazd metrem",
+     "d": "**Deptakiem stał się ok. 1-kilometrowy odcinek od Great Portland Street do Orchard Street.** Na trasie leżą stacje Bond Street i Oxford Circus, a tuż obok Marble Arch i Tottenham Court Road; Bond Street i Tottenham Court Road mają dostęp bez schodów. Autobusy zatrzymują się w pobliżu, ale autor ich unika, bo w West Endzie są bardzo wolne."
+    },
+    {
+     "t": "Rowery i ścieżka rowerowa",
+     "d": "**Autor jest przeciwny ścieżce rowerowej przez deptak.** Rowery są oficjalnie zakazane, choć niektórzy próbują szczęścia. Według niego ścieżka zniweczyłaby sens strefy dla spacerujących, bo ludzie na pewno wchodziliby na nią i dochodziłoby do wypadków."
+    },
+    {
+     "t": "Tramwaj Kena Livingstone'a",
+     "d": "**W 2006 r. ówczesny burmistrz Ken Livingstone zaproponował tramwaj na całej długości ulicy do ok. 2013 r.** Pętla miała być przy Marble Arch, a okolica przebudowana, m.in. z centrum konferencyjnym. Projekt zakładał poszerzenie chodników, nie pełny deptak; po studium z 2007 r. sprawa ucichła.\n\nAutor docenia zalety tramwajów (cisza, zero emisji, niska podłoga), ale uważa, że cichy tramwaj wśród pieszych wymagałby albo sztywnego wydzielenia, albo jazdy tak wolnej, że straciłby sens."
+    },
+    {
+     "t": "Podwieszana kolej Monometro",
+     "d": "**W 2005 r. konsorcjum Monometro zaproponowało bezzałogową, podwieszaną kolej jednoszynową od Paddington do Stratford.** Miała być alternatywą dla rdzenia przyszłej linii Elizabeth, z odgałęzieniem na Isle of Dogs i terminem na 2012 r. Wymagałaby tylko podpór, bez przenoszenia instalacji pod ulicą.\n\nAutor zauważa jednak, że przystanki planowano rzadko, na wzór paryskiego RER, a kolej podwieszana ma problemy z dostępnością i ewakuacją."
+    },
+    {
+     "t": "Monorail z 2012 r.",
+     "d": "**W 2012 r. część radnych Westminsteru poparła kolejny monorail nad ulicą, wzorowany na kolei w Sydney.** Miał przejąć pętlę i przebudowę przy Marble Arch z projektu tramwajowego i jakoś połączyć się z Piccadilly Circus; ten pomysł także upadł."
+    },
+    {
+     "t": "Railplane George'a Benniego",
+     "d": "**Najdziwniejszy jest obrazek Oxford Street z Railplane'em, wagonem napędzanym śmigłami.** George Bennie zbudował prototyp w Milngavie w Szkocji w 1930 r.; wagon wisiał między szyną górną a dolną. Technicznie działał, ale nie znalazł finansowania, a Bennie zbankrutował w 1937 r.\n\nAutor uważa, że to raczej obrazek promocyjny niż poważny plan, bo atutem Railplane'u była prędkość, nieprzydatna przy częstych postojach."
+    }
+   ],
+   "conclusion": "Hazzard uważa, że każdy środek transportu poprowadzony przez deptak odbiera mu sens, a krytykom zamknięcia ulicy przypomina, że w przeszłości proponowano tam rzeczy znacznie bardziej absurdalne.",
+   "factchecks": [
+    {
+     "claim": "George Bennie zbudował prototyp Railplane'u w Milngavie w 1930 r. i zbankrutował w 1937 r.",
+     "verdict": "prawda",
+     "note": "Wikipedia potwierdza tor testowy w Milngavie z 1930 r. i bankructwo Benniego w 1937 r.",
+     "p": 5,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Bennie Railplane\"",
+       "https://en.wikipedia.org/wiki/Bennie_Railplane"
+      ]
+     ]
+    },
+    {
+     "claim": "Część Oxford Street zamieniono w strefę wyłącznie dla pieszych",
+     "verdict": "prawda",
+     "note": "Wikipedia ma zdjęcie zamkniętego dla ruchu odcinka ulicy z października 2026 r.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Oxford Street\"",
+       "https://en.wikipedia.org/wiki/Oxford_Street"
+      ]
+     ]
+    },
+    {
+     "claim": "Monorail z 2012 r. miał się wzorować na kolei jednoszynowej w Sydney",
+     "verdict": "nie da się sprawdzić",
+     "note": "Kolej w Sydney istniała w latach 1988-2013; szczegółów projektu z Westminsteru nie potwierdziliśmy.",
+     "p": 4,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Sydney Monorail\"",
+       "https://en.wikipedia.org/wiki/Sydney_Monorail"
+      ]
+     ]
+    }
+   ],
+   "bias": "Wyraźne opinie autora za deptakiem i przeciw transportowi na nim; sporo ironii wobec komentujących. Fakty o projektach podane rzetelnie."
+  },
+  {
    "id": "0hFQJNczMkA",
    "title_pl": "Japońskie zasady higieny, których nikt ci nie wytłumaczył",
    "title": "Japanese Hygiene Rules Nobody Taught You",
@@ -21418,6 +21963,95 @@
    "bias": "Pojedyncze przykłady pacjentów jako dowód; reklama własnej książki; brak zastrzeżenia, kiedy iść do lekarza."
   },
   {
+   "id": "MzRqUMgePik",
+   "title_pl": "Ocet - surowiec, na którym opierała się dawna kuchnia",
+   "title": "The Resource That Maintained Civilizations",
+   "channel": "Townsends",
+   "url": "https://www.youtube.com/watch?v=MzRqUMgePik",
+   "date": "2026-11-22",
+   "duration": 762,
+   "views": 475115,
+   "section": "Historia",
+   "transcript": "whisper",
+   "added": "2026-12-21",
+   "tags": [
+    "Historia",
+    "Nauka"
+   ],
+   "about": "Townsends wyjaśnia, jak powstaje ocet, do czego służył w XVIII w., i gotuje kurczaka w occie z 1734 r. oraz sos z 1759 r.",
+   "intro": "Kanał Townsends odtwarza kuchnię i codzienność XVIII wieku. Ten odcinek dotyczy octu, produktu na styku jedzenia, medycyny i sprzątania, który robiono zarówno w wytwórniach, jak i w każdym domu; w jednej ówczesnej książce kucharskiej ocet pojawia się 250 razy.\n\nFilm wyjaśnia, skąd bierze się nazwa i jak działa fermentacja, a potem przeplata historię dwoma przepisami: smażonym kurczakiem marynowanym w occie i prostym sosem do pieczeni.",
+   "points": [
+    {
+     "t": "Kwaśne wino",
+     "d": "**Słowo „vinegar” pochodzi od wina i kwaśności, czyli oznacza kwaśne lub zepsute wino.** Dlatego ocet z innego surowca trzeba było dookreślić: jabłkowy, piwny czy z ale. W XVIII w. ten ostatni nazywano „alegar”."
+    },
+    {
+     "t": "Drożdże, potem bakterie",
+     "d": "**Ocet powstaje, gdy po fermentacji alkoholowej do pracy biorą się bakterie potrzebujące powietrza.** Drożdże zamieniają cukier w alkohol i dwutlenek węgla, a bakterie zamieniają alkohol w kwas. Szczelnie zamknięte wino, piwo czy cydr pozostają dobre; wystawione na powietrze i ciepło kwaśnieją."
+    },
+    {
+     "t": "Zakażone beczki",
+     "d": "**Do zaszczepienia bakterii używano m.in. ściętych pędów winorośli i specjalnie „zakażonych” beczek.** Cydr zwykle przynosi bakterie sam. Piwowarzy, którzy nie chcieli octu, niszczyli lub palili takie beczki albo robili ocet w innym miejscu, żeby nie zarazić reszty produkcji."
+    },
+    {
+     "t": "Kurczak w occie z 1734 r.",
+     "d": "**Przepis Johna Middletona z 1734 r. każe marynować ćwiartki kurczaka w occie z przyprawami, a potem smażyć w cieście na maśle.** Marynata to ocet, sól, pieprz, goździki, szczypior i sok z cytryny; ciasto z mąki, mleka, wody, soli, jajka i masła, bez podanych proporcji.\n\nGęste ciasto smażone na patelni wyszło bardzo chrupiące, a mięso miękkie. Prowadzący uznał go za prawdopodobnie najlepszego smażonego kurczaka w życiu."
+    },
+    {
+     "t": "Wieczna beczka octu",
+     "d": "**Według przepisu z XIX w. dom powinien mieć beczkę, którą stale się dolewa.** Ocet zbierano z góry, a dolewano świeży cydr, który żywy ocet zamieniał w kolejną porcję. Robiono też ocet z wody z cukrem i melasy oraz smakowe: z kwiatu czarnego bzu, estragonu, malin."
+    },
+    {
+     "t": "Medycyna, sprzątanie, konserwacja",
+     "d": "**Najwięcej wzmianek o occie w książkach dotyczy konserwowania żywności.** Służył do marynowania, często występował w przepisach leczniczych (autor nie wie, czy skutecznie) i do czyszczenia pomieszczeń czy wnętrz statków, bo wiedziano, że pewne rzeczy trzeba odkażać."
+    },
+    {
+     "t": "Sos z 1759 r.",
+     "d": "**Sos z książki Williama Verralla z 1759 r. to ocet, woda, sól, szalotka, natka i sok z cytryny lub pomarańczy.** Miarą jest jedna łyżka, a sos powinien postać, żeby smaki się połączyły. Na kurczaku okazał się za mocny; prowadzący uznał, że lepiej nadaje się do marynowania, polewania podczas pieczenia albo skropienia na końcu."
+    }
+   ],
+   "conclusion": "Townsends podsumowuje, że ludzie robią ocet od tysięcy lat dzięki niemal przypadkowemu procesowi, a mimo to stał się podstawą kuchni, konserwacji żywności, medycyny i sprzątania. Kwaśna marynata potrafi według autora odmienić nawet zwykłego kurczaka.",
+   "factchecks": [
+    {
+     "claim": "Nazwa „vinegar” oznacza kwaśne wino",
+     "verdict": "prawda",
+     "note": "Słowo pochodzi od starofrancuskiego „vyn egre”, czyli kwaśne wino.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Vinegar\"",
+       "https://en.wikipedia.org/wiki/Vinegar"
+      ]
+     ]
+    },
+    {
+     "claim": "Ocet tworzą bakterie, które przy dostępie powietrza zamieniają alkohol w kwas",
+     "verdict": "prawda",
+     "note": "Bakterie octowe z rodzaju Acetobacter utleniają etanol do kwasu octowego w obecności tlenu.",
+     "p": 1,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Acetobacter\"",
+       "https://en.wikipedia.org/wiki/Acetobacter"
+      ]
+     ]
+    },
+    {
+     "claim": "Dodanie żywego octu do świeżego cydru zamienia go w ocet",
+     "verdict": "prawda",
+     "note": "Tak działa „matka octu”, kultura bakterii używana do zaszczepiania nowych partii.",
+     "p": 4,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Mother of vinegar\"",
+       "https://en.wikipedia.org/wiki/Mother_of_vinegar"
+      ]
+     ]
+    }
+   ],
+   "bias": "Spokojny, praktyczny film; kulinarne zachwyty prowadzącego subiektywne, a skuteczność medyczna octu słusznie pozostawiona bez oceny."
+  },
+  {
    "id": "C22_yJbzXV0",
    "title_pl": "Subtelne oznaki, że ktoś cię lubi, które wyglądają na nic",
    "title": "Subtle Signs Someone Likes You That Look Like Nothing",
@@ -30381,6 +31015,110 @@
     }
    ],
    "bias": "Lekki poradnik stylu z perspektywy amerykańskiej mody męskiej; legendę i anegdoty o celebrytach podaje bez źródeł, a twierdzenie o oszukiwaniu kamer daszkiem upraszcza."
+  },
+  {
+   "id": "T9Zz-M_LzNQ",
+   "title_pl": "Cydr - napój każdego człowieka w XVIII wieku",
+   "title": "Cider: The Drink Of Everyman",
+   "channel": "Townsends",
+   "url": "https://www.youtube.com/watch?v=T9Zz-M_LzNQ",
+   "date": "2026-11-08",
+   "duration": 726,
+   "views": 905718,
+   "section": "Historia",
+   "transcript": "youtube",
+   "added": "2026-12-21",
+   "tags": [
+    "Historia"
+   ],
+   "about": "Townsends opowiada, jak cydr stał się codziennym napojem Anglików i kolonistów w Ameryce, i pokazuje, jak robiono go w XVIII w.",
+   "intro": "Kanał Townsends zajmuje się kuchnią i codziennym życiem XVIII wieku, głównie w Ameryce Północnej. Tym razem pyta, dlaczego to cydr, a nie rum czy piwo, był najpowszechniejszym napojem tamtych czasów, zwłaszcza w koloniach.\n\nFilm łączy historię kulturową (cydr jako angielska odpowiedź na francuskie wino, podatek, ołowica z Devon) z praktyką: tłoczeniem jabłek, fermentacją i degustacją trzech cydrów na różnych etapach dojrzewania.",
+   "points": [
+    {
+     "t": "Angielska odpowiedź na francuskie wino",
+     "d": "**W Anglii cydr był sprawą tradycji i patriotyzmu.** Anglia często wojowała z Francją, a wino było napojem francuskim, więc angielscy dżentelmeni starali się robić szlachetny cydr, dojrzewający latami, i pisali o tym całe książki."
+    },
+    {
+     "t": "Jabłonie z pestek w Ameryce",
+     "d": "**W Ameryce większość jabłoni wyrastała z pestek, a nie ze szczepienia.** Szczepienie powiela to samo drzewo, a pestka daje losową odmianę. Powstawały więc kwaśne, dziwne jabłka, kiepskie do jedzenia i pieczenia, ale idealne na cydr.\n\nPonieważ społeczeństwo kolonii było bardziej egalitarne, pito tam zwykły cydr farmerski prosto z beczki, bez wyrafinowania."
+    },
+    {
+     "t": "Ilość jak dzisiejsze napoje gazowane",
+     "d": "**Według niektórych historyków przeciętny Amerykanin pił do ok. 68 l cydru rocznie.** Autor porównuje to z dzisiejszym spożyciem napojów gazowanych w USA, ok. 132 l rocznie. Cydr był po prostu domyślnym napojem do posiłku; istniały też słabsze wersje, m.in. dla dzieci."
+    },
+    {
+     "t": "Podatek od cydru i ustawa stemplowa",
+     "d": "**Po wojnie siedmioletniej rząd brytyjski opodatkował cydr, co wywołało zamieszki na zachodzie Anglii.** Oburzał nie tylko sam podatek, ale też to, że poborca akcyzy mógł wchodzić do domów. Część polityków musiała ustąpić, a podatek zniknął po kilku latach.\n\nWedług autora rząd nadal potrzebował pieniędzy, więc wprowadził ustawę stemplową, która stała się zarzewiem rewolucji amerykańskiej. Protest przetrwał na grawerowanych kieliszkach z napisem „No excise”."
+    },
+    {
+     "t": "Ołowica z Devon",
+     "d": "**Tzw. kolka z Devon okazała się zatruciem ołowiem z urządzeń do robienia cydru.** Lekarz porównał Herefordshire i Devon: w pierwszym używano drewnianych koryt, w drugim naczyń wyłożonych ołowiem, z którego kwas cydru wypłukiwał metal. Za podważanie miejscowego cydru był atakowany, ale gdy wymieniono sprzęt, choroba zniknęła."
+    },
+    {
+     "t": "Napój, który zrobi każdy",
+     "d": "**Cydr wymagał tylko jabłek, czegoś do ich zgniecenia i beczki.** Jabłka można było rozgnieść w korycie, a sok wycisnąć rękami. Jednocześnie cydr był towarem na sprzedaż i sposobem na przechowanie plonu przez cały rok. Pojawiał się też w ówczesnych przepisach leczniczych, choć autor nie wie, czy komuś pomagał."
+    },
+    {
+     "t": "Jak robiono cydr",
+     "d": "**Kwaśne jabłka mielono na miazgę, odstawiano na dzień lub dwa, a potem tłoczono.** Duże prasy bywały wielkości małego samochodu. Sok fermentował tydzień do trzech w otwartej kadzi, potem miesiąc lub dwa w zatkanej beczce, a na koniec przelewano go do butelek lub kolejnej beczki. W Ameryce większość cydru pito zapewne już z pierwszej beczki."
+    },
+    {
+     "t": "Degustacja trzech etapów",
+     "d": "**Świeży sok, cydr po tygodniu i dojrzały cydr to zupełnie różne napoje.** Świeży, słodki sok w XVIII w. nie był w ogóle nazywany cydrem. Po tygodniu ma nutę octu i odrobinę alkoholu. Cydr dojrzewający 3-6 miesięcy jest klarowny, lekko musujący i według autora nieporównywalny z sokiem; dzisiejszy pasteryzowany sok tak nie fermentuje."
+    }
+   ],
+   "conclusion": "Townsends przekonuje, że cydr był w XVIII w. tym, czym dziś napoje gazowane: tanim, wszechobecnym napojem, który każdy farmer mógł zrobić sam. Różnica między świeżym sokiem a dojrzałym cydrem pokazuje, jak bardzo zmieniło się znaczenie słowa.",
+   "factchecks": [
+    {
+     "claim": "Podatek od cydru z 1763 r. wywołał zamieszki na zachodzie Anglii i przyczynił się do ustąpienia rządu",
+     "verdict": "prawda",
+     "note": "Projekt rządu Lorda Bute wywołał zamieszki w West Country; Bute ustąpił w 1763 r.",
+     "p": 3,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Cider Bill of 1763\"",
+       "https://en.wikipedia.org/wiki/Cider_Tax"
+      ]
+     ]
+    },
+    {
+     "claim": "Brak pieniędzy po podatku od cydru doprowadził do ustawy stemplowej i rewolucji",
+     "verdict": "przesada",
+     "note": "Ustawa stemplowa z 1765 r. wynikała z długów po wojnie siedmioletniej; rewolucja miała wiele przyczyn.",
+     "p": 3,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Stamp Act 1765\"",
+       "https://en.wikipedia.org/wiki/Stamp_Act_1765"
+      ]
+     ]
+    },
+    {
+     "claim": "Kolka z Devon była zatruciem ołowiem z urządzeń do produkcji cydru",
+     "verdict": "prawda",
+     "note": "W latach 60. XVIII w. George Baker powiązał ją z ołowiem w prasach i naczyniach do cydru.",
+     "p": 4,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Devon colic\"",
+       "https://en.wikipedia.org/wiki/Devon_colic"
+      ]
+     ]
+    },
+    {
+     "claim": "Przeciętny Amerykanin w XVIII w. pił do ok. 68 l cydru rocznie",
+     "verdict": "nie da się sprawdzić",
+     "note": "To szacunek części historyków; brak dokładnych danych o spożyciu w koloniach.",
+     "p": 2,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Cider\"",
+       "https://en.wikipedia.org/wiki/Cider"
+      ]
+     ]
+    }
+   ],
+   "bias": "Lekki, gawędziarski film; wątek o rewolucji amerykańskiej mocno uproszczony, liczby spożycia podane bez źródła."
   },
   {
    "id": "lIW_nWFm9V0",
@@ -53466,6 +54204,127 @@
    "bias": "Rzetelny i szczegółowy; drobne przejęzyczenia (np. 1992 zamiast 1982 przy STS-4). Brak reklam."
   },
   {
+   "id": "rwETvPfMjWs",
+   "title_pl": "Zjawiska w kosmosie, które powtarzają się jak w zegarku",
+   "title": "Things In Space That Keep Happening On Schedule",
+   "channel": "Chill Dude Explains",
+   "url": "https://www.youtube.com/watch?v=rwETvPfMjWs",
+   "date": "2026-08-26",
+   "duration": 616,
+   "views": 46582,
+   "section": "Chill Dude Explains",
+   "transcript": "whisper",
+   "added": "2026-12-21",
+   "tags": [
+    "Kosmos",
+    "Nauka"
+   ],
+   "about": "Dziewięć cyklicznych zjawisk kosmicznych: od 11-letniego cyklu Słońca, przez zaćmienia Algola i burze Saturna, po kometę Halleya.",
+   "intro": "Kanał Chill Dude Explains zbiera zjawiska astronomiczne, które wracają według stałego rozkładu, czasem co kilka dni, czasem co kilkadziesiąt lat. Pokazuje, że za regularnością zwykle stoi prosta mechanika: obroty, orbity i pływy.\n\nFilm to odliczanie od 9 do 1. Przy każdym zjawisku autor wyjaśnia przyczynę, podaje przykłady z historii obserwacji i mówi, kiedy zjawisko wróci. Przy jednym, powtarzającym się sygnale radiowym, przyznaje, że wyjaśnienie wciąż nie jest pewne.",
+   "points": [
+    {
+     "t": "9. Jedenastoletni cykl Słońca",
+     "d": "**Co ok. 11 lat Słońce wchodzi w maksimum aktywności z rozbłyskami i burzami.** Różne części gazowej gwiazdy obracają się z różną prędkością, skręcając pole magnetyczne, aż bieguny się zamieniają; pojawiają się plamy i wyrzuty, które mogą uszkadzać satelity i sieci energetyczne.\n\nAutor przypomina burzę z 1989 r., po której 6 mln mieszkańców Quebecu straciło prąd w mniej niż 90 s, i zdarzenie Carringtona z 1859 r., gdy zapalały się telegrafy, a zorze widziano na Kubie. Dziś podobna burza mogłaby według szacunków kosztować do 20 bln USD; w maju 2024 r. Ziemię uderzyła najsilniejsza burza od 20 lat."
+    },
+    {
+     "t": "8. Algol, „gwiazda demona”",
+     "d": "**Algol przygasa co ok. 69 godzin na ok. 10 godzin, bo to para gwiazd zaćmiewających się nawzajem.** Dawni obserwatorzy uważali ją za złowrogie mrugające oko, a według autora starożytni Egipcjanie uwzględniali ten cykl w kalendarzach.\n\nJaśniejsza gwiazda wysysa materię z towarzyszki, która kiedyś była większa, i to ta „ofiara” co 69 godzin zasłania „napastnika”."
+    },
+    {
+     "t": "7. Rezonans księżyców Jowisza",
+     "d": "**Io, Europa i Ganimedes okrążają Jowisza w stałej proporcji 4:2:1.** Rezonans orbitalny sprawia, że przy każdym ustawieniu dwa księżyce szarpią Io grawitacją.\n\nTo ugniatanie grzeje wnętrze Io tak mocno, że ma ponad 400 czynnych wulkanów i jest najbardziej aktywnym wulkanicznie ciałem Układu Słonecznego. Europę ogrzewa słabiej, co pozwala utrzymać ocean pod lodem, w którym według naukowców mogą istnieć warunki dla życia."
+    },
+    {
+     "t": "6. Wielka Biała Plama Saturna",
+     "d": "**Mniej więcej co 30 lat, czyli raz na rok saturnowy, na półkuli północnej Saturna wybucha burza, która owija całą planetę.** Mieściłoby się w niej 10 Ziem, a wiatry osiągają ok. 1770 km/h.\n\nAutor wymienia lata 1876, 1903, 1933, 1960, 1990 i 2010; burzę z 1933 r. dostrzegali amatorzy przez przydomowe teleskopy. Ta z 2010 r. była największa, trwała ok. 200 dni i zostawiła ślad na lata. Następnej autor spodziewa się ok. 2040 r."
+    },
+    {
+     "t": "5. Epsilon Aurigae i ciemny towarzysz",
+     "d": "**Co 27 lat jasna gwiazda Epsilon Aurigae przez dwa lata traci ok. połowę blasku.** Obserwuje się to od lat 20. XIX w.; przez ponad sto lat nie było wiadomo, co ją zasłania, podejrzewano czarną dziurę albo gigantyczny obłok.\n\nPodczas zaćmienia w 2009 r. ustalono, że to ogromny, pochylony dysk pyłu, w którego środku najpewniej kryje się mniejsza, słaba gwiazda."
+    },
+    {
+     "t": "4. Nowe powrotne i T Coronae Borealis",
+     "d": "**Biały karzeł (gęsta pozostałość gwiazdy) kradnie gaz sąsiadce, a co jakiś czas nagromadzona warstwa wybucha jako nowa.** Karzeł przeżywa wybuch i zaczyna „jeść” od nowa, dlatego część takich układów wybucha regularnie.\n\nPrzykładem jest T Coronae Borealis, która wybuchła w 1946 r. Autor twierdzi, że zgodnie z prognozami wybuchła znowu w 2024 r. i przez kilka dni była widoczna gołym okiem."
+    },
+    {
+     "t": "3. SS 433, kosmiczny zraszacz",
+     "d": "**Układ SS 433 wyrzuca dwa strumienie materii z prędkością 26% prędkości światła, a ich oś zatacza pełny obrót co 162 dni.** To para: gwiazda neutronowa albo czarna dziura i masywna gwiazda, z której materia jest wysysana.\n\nCzęść materii ucieka w przeciwnych dżetach o prędkości ok. 80 tys. km/s, które wydłużyły otaczającą mgławicę W50 i ciągną się na setki lat świetlnych."
+    },
+    {
+     "t": "2. Powtarzalny błysk radiowy FRB 180916",
+     "d": "**Szybki błysk radiowy FRB 180916 nadaje przez 4 dni, milknie na 12 i zaczyna od nowa.** Pojedynczy taki błysk uwalnia w milisekundę więcej energii niż Słońce w 3 dni; większość FRB pojawia się tylko raz.\n\nŹródło leży w galaktyce oddalonej o ok. 500 mln lat świetlnych. Kandydatami są gwiazda neutronowa albo para gwiazd, ale według autora żadne wyjaśnienie nie pasuje w pełni."
+    },
+    {
+     "t": "1. Kometa Halleya co 76 lat",
+     "d": "**Kometa Halleya wraca mniej więcej co 76 lat, ostatnio w 1986 r., następnym razem w 2061 r.** Zapisy jej obserwacji sięgają 240 r. p.n.e.; pojawiła się też w 1066 r. podczas najazdu Normanów i widnieje na tkaninie z Bayeux.\n\nPrzy każdym przejściu koło Słońca traci ok. 1,8 m materiału z powierzchni. Mark Twain urodził się w 1835 r., w roku jej pojawienia się, zapowiedział, że z nią odejdzie, i zmarł w 1910 r. dzień po jej powrocie."
+    }
+   ],
+   "conclusion": "Autor pokazuje, że kosmiczne „rozkłady jazdy” wynikają z fizyki orbit, obrotów i pływów, a nie z przypadku, i że wiele z nich da się przewidzieć na dekady naprzód. Nieliczne wyjątki, jak powtarzalny błysk radiowy, wciąż zmuszają astronomów do szukania wyjaśnień.",
+   "factchecks": [
+    {
+     "claim": "T Coronae Borealis wybuchła ponownie w 2024 r. i była widoczna gołym okiem",
+     "verdict": "fałsz",
+     "note": "Wybuch prognozowano na 2024 r., ale według Wikipedii nadal jest oczekiwany (przewidywany przed 2027 r.).",
+     "p": 5,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"T Coronae Borealis\"",
+       "https://en.wikipedia.org/wiki/T_Coronae_Borealis"
+      ]
+     ]
+    },
+    {
+     "claim": "Burza z 1989 r. odcięła prąd 6 mln mieszkańców Quebecu w mniej niż 90 s",
+     "verdict": "prawda",
+     "note": "Sieć Hydro-Québec padła w ok. 90 s, bez prądu zostało ok. 6 mln osób na ok. 9 godzin.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"March 1989 geomagnetic storm\"",
+       "https://en.wikipedia.org/wiki/March_1989_geomagnetic_storm"
+      ]
+     ]
+    },
+    {
+     "claim": "Algol przygasa co ok. 69 godzin na ok. 10 godzin",
+     "verdict": "prawda",
+     "note": "Okres zaćmień wynosi 2,867 doby (ok. 68,75 h), a spadek jasności trwa ok. 10 h.",
+     "p": 1,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Algol\"",
+       "https://en.wikipedia.org/wiki/Algol"
+      ]
+     ]
+    },
+    {
+     "claim": "Wielka Biała Plama pojawia się co ok. 30 lat, ostatnio w 2010 r.",
+     "verdict": "prawda",
+     "note": "Burze te powracają mniej więcej raz na rok saturnowy (ok. 29,5 roku).",
+     "p": 3,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Great White Spot\"",
+       "https://en.wikipedia.org/wiki/Great_White_Spot"
+      ]
+     ]
+    },
+    {
+     "claim": "FRB 180916 ma cykl: 4 dni aktywności i 12 dni przerwy",
+     "verdict": "prawda",
+     "note": "Źródło ma okres ok. 16,35 dnia z ok. 4-dniowym oknem aktywności.",
+     "p": 7,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"FRB 20180916B\"",
+       "https://en.wikipedia.org/wiki/FRB_20180916B"
+      ]
+     ]
+    }
+   ],
+   "bias": "Film rzetelny w ogólnych zarysach, ale dramatyzuje język („tantrum”, „kanibal”) i podaje jako fakt wybuch T CrB w 2024 r., którego nie odnotowano."
+  },
+  {
    "id": "3XI-2jLUI24",
    "title_pl": "Najgorszy handlarz miedzią w historii i jego 4000-letnie ciasto",
    "title": "History's Worst Copper Merchant & His 4000 Year Old Cake",
@@ -54083,6 +54942,131 @@
     }
    ],
    "bias": "Spokojny, rzetelny materiał oparty na źródłach z epoki; przy medycynie ludowej autor sam zaznacza brak dowodów skuteczności. Brak wyraźnych przekłamań."
+  },
+  {
+   "id": "KZJ6hvvDepE",
+   "title_pl": "Stałe przyrody, które nie powinny być takie, jakie są",
+   "title": "Constants In Nature That Shouldn't Be Constant",
+   "channel": "Chill Dude Explains",
+   "url": "https://www.youtube.com/watch?v=KZJ6hvvDepE",
+   "date": "2026-08-23",
+   "duration": 638,
+   "views": 54898,
+   "section": "Chill Dude Explains",
+   "transcript": "whisper",
+   "added": "2026-12-21",
+   "tags": [
+    "Nauka",
+    "Kosmos"
+   ],
+   "about": "Dziesięć stałych fizycznych, od stałej Hubble'a po stałą struktury subtelnej, których wartości pozwalają istnieć gwiazdom, atomom i życiu.",
+   "intro": "Kanał Chill Dude Explains opowiada o zjawisku nazywanym dostrojeniem Wszechświata: kilka liczb opisujących przyrodę ma akurat takie wartości, przy których mogą powstać galaktyki, atomy i chemia życia. Żadna znana teoria nie wyjaśnia, dlaczego te liczby są właśnie takie.\n\nFilm ma formę odliczania od 10 do 1. Przy każdej stałej autor tłumaczy, za co odpowiada, co by się stało, gdyby była nieco większa albo mniejsza, i gdzie fizycy wciąż mają otwarte spory. Kończy na stałej struktury subtelnej, którą Richard Feynman nazywał jedną z największych zagadek fizyki.",
+   "points": [
+    {
+     "t": "10. Stała Hubble'a i spór o tempo rozszerzania",
+     "d": "**Tempo rozszerzania się Wszechświata musiało trafić w wąskie okno, a dziś nie umiemy nawet zgodnie go zmierzyć.** Autor porównuje przestrzeń do rosnącego ciasta z rodzynkami, w którym galaktyki oddalają się od siebie; stała Hubble'a wynosi ok. 70 km/s na megaparsek.\n\nGdyby ekspansja była szybsza, materia nie zdążyłaby się zlepić w galaktyki, a przy wolniejszej grawitacja ścisnęłaby wszystko z powrotem. Do tego pomiary z reliktowego światła Wielkiego Wybuchu i z pobliskich galaktyk dają różne wyniki (tzw. napięcie Hubble'a)."
+    },
+    {
+     "t": "9. Pięć razy więcej ciemnej materii niż zwykłej",
+     "d": "**Na jedną część zwykłej materii przypada ok. pięć części ciemnej i ta proporcja miała według autora kluczowe znaczenie.** Ciemna materia, widoczna tylko przez swoją grawitację, zlepiła się pierwsza w niewidzialną sieć, do której potem wpadała zwykła materia, tworząc galaktyki.\n\nPrzy proporcji 2:1 rusztowanie byłoby za słabe, a przy 50:1 wszystko zapadałoby się zbyt gwałtownie w czarne dziury. Oba rodzaje materii powstały różnymi drogami, więc zbieżność ich ilości pozostaje niewyjaśniona."
+    },
+    {
+     "t": "8. Kwark górny lżejszy od dolnego",
+     "d": "**Drobna różnica mas kwarków sprawia, że proton jest trwały.** Protony i neutrony składają się z kwarków górnych i dolnych, a górny jest minimalnie lżejszy.\n\nGdyby było odwrotnie, protony rozpadałyby się, a atomy, z których zbudowane są ciało, Ziemia i Słońce, rozsypałyby się w promieniowanie. Masa kwarka nie wynika z żadnego głębszego prawa, autor porównuje ją do rzutki trafiającej w środek tarczy w ciemnym pokoju."
+    },
+    {
+     "t": "7. Ładunek elektronu równy ładunkowi protonu",
+     "d": "**Ładunki elektronu i protonu są równe co do wartości z dokładnością do co najmniej 21 miejsc po przecinku.** To dwie zupełnie różne cząstki, a żadne prawo nie wymaga od nich takiej zgodności.\n\nGdyby różnica wynosiła choćby jedną miliardową, każdy atom miałby mały ładunek i odpychałby pozostałe. Po przemnożeniu przez ok. 7 kwadryliardów (7 × 10²⁷) atomów w ciele ta siła rozerwałaby nas, a także Ziemię i Słońce."
+    },
+    {
+     "t": "6. Czas życia swobodnego neutronu",
+     "d": "**Neutron poza jądrem rozpada się średnio po ok. 14 min 38 s i ten zegar ustalił skład wczesnego Wszechświata.** Po Wielkim Wybuchu tylko neutrony, które zdążyły połączyć się z protonem, przetrwały w pierwszych jądrach, co zadecydowało o proporcji wodoru i helu.\n\nPrzy 15 minutach powstałoby więcej helu, przy 13 prawie sam wodór i gwiazdy miałyby trudność z powstaniem. Do tego dwie metody pomiaru (neutrony w pułapce i w wiązce) różnią się o ok. 9 s; część fizyków spekuluje, że neutrony rozpadają się też na cząstki ciemnej materii."
+    },
+    {
+     "t": "5. Masa bozonu Higgsa",
+     "d": "**Masa bozonu Higgsa, ok. 125 GeV, jest stabilna, choć według mechaniki kwantowej nie powinna.** Cząstki wirtualne powinny nieustannie wywindowywać ją do olbrzymich wartości, więc coś musi te poprawki niemal idealnie znosić.\n\nFizycy liczyli, że wyjaśni to supersymetria z cząstkami-lustrzanymi odbiciami, ale Wielki Zderzacz Hadronów ich nie znalazł. Autor porównuje sytuację do ołówka balansującego na czubku w środku huraganu."
+    },
+    {
+     "t": "4. Rezonans węgla i tlenu",
+     "d": "**Węgiel powstaje w gwiazdach dzięki precyzyjnie ustawionemu poziomowi energii, a tlen ma swój poziom ustawiony akurat tak, by węgla nie zniszczyć.** W 1953 r. astronom Fred Hoyle obliczył, jaki rezonans musi mieć węgiel, by trzy jądra helu mogły się połączyć, a laboratorium potwierdziło jego przewidywanie.\n\nPrzy rezonansie przesuniętym o 1% węgla prawie by nie było. Gdyby z kolei rezonans tlenu był nieco niższy, cały węgiel w gwiazdach zamieniałby się w tlen, zanim trafiłby w kosmos."
+    },
+    {
+     "t": "3. Problem hierarchii: słaba grawitacja",
+     "d": "**Elektromagnetyzm jest ok. 10³⁶ razy silniejszy od grawitacji i nikt nie wie dlaczego.** Autor ilustruje to spinaczem: tani magnes na lodówce wygrywa z przyciąganiem całej Ziemi.\n\nPrzy nieco silniejszej grawitacji gwiazdy wypalałyby się w tysiące lat zamiast miliardów i nie byłoby czasu na planety ani życie, a przy słabszym elektromagnetyzmie atomy by się nie trzymały. Hipotezy mówią o grawitacji uciekającej do ukrytych wymiarów, ale LHC nie znalazł nowych cząstek."
+    },
+    {
+     "t": "2. Stała kosmologiczna",
+     "d": "**Zmierzona energia próżni jest ok. 10¹²⁰ razy mniejsza od tej, którą przewiduje teoria kwantowa.** Autor nazywa to najgorszą prognozą w historii nauki.\n\nGdyby stała była nieco większa, odpychanie pustej przestrzeni rozerwałoby młody Wszechświat przed powstaniem galaktyk; gdyby mniejsza, grawitacja dawno by wszystko zgniotła. Część teoretyków mówi o wieloświecie, w którym żyjemy w szczęśliwej bańce, co autor kwituje jako wyszukany sposób powiedzenia „nie wiem”."
+    },
+    {
+     "t": "1. Stała struktury subtelnej, ok. 1/137",
+     "d": "**Bezwymiarowa liczba ok. 1/137 decyduje o tym, jak światło oddziałuje z materią i jak mocno elektrony trzymają się jąder.** Autor nazywa ją pokrętłem głośności całej chemii; Richard Feynman mówił o niej jako o jednej z największych zagadek fizyki.\n\nPrzy wartości większej o 4% elektrony trzymałyby się zbyt luźno, a przy mniejszej o 4% spadałyby na jądro, więc według autora nie byłoby cząsteczek. Niektóre obserwacje dawnego światła sugerują nawet, że stała może nieznacznie różnić się w różnych kierunkach nieba."
+    }
+   ],
+   "conclusion": "Autor chce pokazać, że istnienie gwiazd, atomów i ludzi zależy od kilku liczb, których żadna teoria dziś nie wyprowadza. Puenta brzmi: istniejemy, bo pewna bezwymiarowa liczba „postanowiła” być dokładnie taka, jaka jest, choć nikt jej tak nie zaprogramował.",
+   "factchecks": [
+    {
+     "claim": "Swobodny neutron żyje ok. 14 min 38 s, a dwie metody pomiaru różnią się o ok. 9 s",
+     "verdict": "prawda",
+     "note": "Średni czas życia to ok. 878-888 s zależnie od metody; rozbieżność pułapki i wiązki to znany problem.",
+     "p": 4,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Free neutron decay\"",
+       "https://en.wikipedia.org/wiki/Free_neutron_decay"
+      ]
+     ]
+    },
+    {
+     "claim": "Teoria przewiduje energię próżni ok. 10^120 razy większą niż zmierzona",
+     "verdict": "prawda",
+     "note": "Tak opisuje się problem stałej kosmologicznej, choć sama liczba zależy od przyjętego odcięcia energii.",
+     "p": 7,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Cosmological constant problem\"",
+       "https://en.wikipedia.org/wiki/Cosmological_constant_problem"
+      ]
+     ]
+    },
+    {
+     "claim": "Zmiana stałej struktury subtelnej o 4% uniemożliwiłaby istnienie cząsteczek",
+     "verdict": "przesada",
+     "note": "Obliczenia dotyczą głównie syntezy węgla w gwiazdach; autor upraszcza skutki do zapadania się elektronów.",
+     "p": 8,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Fine-structure constant\"",
+       "https://en.wikipedia.org/wiki/Fine-structure_constant"
+      ]
+     ]
+    },
+    {
+     "claim": "Hoyle przewidział rezonans węgla, a laboratorium go potwierdziło",
+     "verdict": "prawda",
+     "note": "Stan Hoyle'a w węglu-12 przewidziano w 1953 r. i potwierdzono doświadczalnie w tym samym okresie.",
+     "p": 5,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Triple-alpha process\"",
+       "https://en.wikipedia.org/wiki/Triple-alpha_process"
+      ]
+     ]
+    },
+    {
+     "claim": "Pomiary stałej Hubble'a różnymi metodami dają niezgodne wyniki",
+     "verdict": "prawda",
+     "note": "Napięcie Hubble'a to rozbieżność ok. 67 i 73 km/s/Mpc między metodami.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Hubble's law\"",
+       "https://en.wikipedia.org/wiki/Hubble%27s_law"
+      ]
+     ]
+    }
+   ],
+   "bias": "Film mocno dramatyzuje dostrojenie („bez tego nie byłoby nic”), pomija, że część fizyków uważa je za efekt selekcji obserwacyjnej, i upraszcza skutki zmian stałych."
   },
   {
    "id": "NvkZaWLe0Sk",
@@ -54967,6 +55951,132 @@
    "bias": "Wyważona, osobista rozmowa; gość podaje statystyki bez źródeł (wypalenie, badania z USA), a perspektywa opiera się na jego doświadczeniu i wąskiej grupie pacjentów."
   },
   {
+   "id": "MqnBtWHwwMA",
+   "title_pl": "Zwierzęta, które rozwiązały problemy inżynierskie przed ludźmi",
+   "title": "Animals That Solved Engineering Before Humans Did",
+   "channel": "Chill Dude Explains",
+   "url": "https://www.youtube.com/watch?v=MqnBtWHwwMA",
+   "date": "2026-08-16",
+   "duration": 668,
+   "views": 31556,
+   "section": "Chill Dude Explains",
+   "transcript": "whisper",
+   "added": "2026-12-21",
+   "tags": [
+    "Natura",
+    "Technika",
+    "Nauka"
+   ],
+   "about": "Dziesięć przykładów biomimetyki: od zębatek skoczka i szczęk krewetki-pistoletu po dziób zimorodka, igłę komara i lot albatrosa.",
+   "intro": "Kanał Chill Dude Explains opowiada o biomimetyce, czyli podpatrywaniu rozwiązań z przyrody przez inżynierów. Teza filmu: wiele wynalazków, które uważamy za ludzkie, ewolucja „wymyśliła” miliony lat wcześniej.\n\nFilm to ranking od 10 do 1. Przy każdym zwierzęciu autor opisuje, jak działa jego rozwiązanie, a potem pokazuje, co z niego przejęli ludzie: od turbin wiatrowych i pociągów Shinkansen po roboty ratunkowe i drony szybujące bez paliwa.",
+   "points": [
+    {
+     "t": "10. Skoczek z prawdziwymi zębatkami",
+     "d": "**Owad z rodziny skoczków ma w nogach zazębiające się koła zębate, które synchronizują skok.** Obie tylne nogi muszą odbić się w tym samym ułamku milisekundy, inaczej owad obraca się i spada; zęby na jednej nodze zazębiają się z zębami drugiej, bez udziału mózgu.\n\nOdkryto to w 2013 r. Dorosłe osobniki tracą zębatki i przechodzą na inny sposób koordynacji, bo u większego owada awaria przekładni byłaby groźniejsza."
+    },
+    {
+     "t": "9. Krewetka-pistolet i pęcherzyk kawitacyjny",
+     "d": "**Krewetka zatrzaskuje szczypce tak szybko, że powstaje pęcherzyk, którego zapadnięcie ogłusza ofiarę.** Strumień wody ma ok. 97 km/h, a pęcherzyk przy zapadaniu daje falę uderzeniową, błysk i temperaturę ok. 4400°C, czyli według autora ok. 80% temperatury powierzchni Słońca.\n\nTrzask należy do najgłośniejszych dźwięków w oceanie; w czasie II wojny światowej okręty podwodne chowały się przy koloniach krewetek. Inżynierowie badają ten mechanizm, by budować podwodne narzędzia tnące."
+    },
+    {
+     "t": "8. Dzięcioł i pochłanianie wstrząsów",
+     "d": "**Dzięcioł uderza w drzewo do 20 razy na sekundę przy ok. 24 km/h i nie uszkadza mózgu.** Chroni go warstwa gąbczastej kości i długi język owinięty wokół czaszki; autor podaje przeciążenie ok. 1200 g na uderzenie, wobec ok. 100 g w wypadku samochodowym.\n\nWedług filmu na tej zasadzie przeprojektowano rejestratory lotu, tzw. czarne skrzynki, które odtąd wytrzymują silniejsze uderzenia."
+    },
+    {
+     "t": "7. Płetwy humbaka i turbiny wiatrowe",
+     "d": "**Guzki na krawędzi płetw humbaka opóźniają przeciągnięcie i pozwalają ok. 36-tonowemu wielorybowi ciasno zawracać.** Każdy guzek tworzy mały wir, który utrzymuje opływ przy płetwie dłużej, dając więcej siły nośnej.\n\nPodręczniki uznawały nierówności za źródło oporu, tymczasem łopaty turbin z takimi guzkami według autora stały się o 32% wydajniejsze."
+    },
+    {
+     "t": "6. Zimorodek i nos Shinkansena",
+     "d": "**Dziób zimorodka był wzorem dla nosa japońskiego pociągu, który hukiem wylatywał z tuneli.** Shinkansen jadący ok. 320 km/h wypychał z tunelu sprężone powietrze, co dawało huk i drgania szyb.\n\nInżynier i obserwator ptaków Eiji Nakatsu zauważył, że zimorodek wchodzi do wody prawie bez plusku dzięki długiemu, stopniowo rozszerzającemu się dziobowi. Po zmianie kształtu huk zniknął, a pociąg był o 10% szybszy i zużywał 15% mniej energii."
+    },
+    {
+     "t": "5. Chrząszcz z Namibu i sieci na mgłę",
+     "d": "**Chrząszcz z pustyni Namib zbiera wodę z mgły dzięki wypukłościom na pancerzu.** Pustynia dostaje ok. 13 mm deszczu rocznie; rano owad ustawia się pod wiatr, krople osiadają na szczytach wypukłości i spływają rowkami do pyszczka.\n\nNa tej zasadzie działają sieci łapiące mgłę; według autora jedna wielkości boiska do siatkówki daje setki litrów wody pitnej dziennie i zaopatruje całe wioski."
+    },
+    {
+     "t": "4. Koszyczek Wenus i światłowody",
+     "d": "**Gąbka szklana koszyczek Wenus ma szkieletowe włókna, które przewodzą światło i nie pękają przy zginaniu.** Warstwowa budowa jak w sklejce zatrzymuje rozchodzenie się pęknięć.\n\nGąbka używa ich do doprowadzania słabego światła do glonów żyjących u jej podstawy. Autor zestawia to z kruchością naszych światłowodów."
+    },
+    {
+     "t": "3. Komar i igła, która mniej boli",
+     "d": "**Kłujka komara składa się z sześciu elementów, w tym dwóch ząbkowanych piłek, które tną skórę na przemian.** Zamiast jednego mocnego nacisku powstają setki mikronacięć, a komar dodatkowo wstrzykuje substancję znieczulającą.\n\nJapońscy inżynierowie zbudowali giętką igłę na tej zasadzie; według autora badani czuli znacznie mniejszy ból, niektórzy prawie żaden."
+    },
+    {
+     "t": "2. Karaluch i robot CRAM",
+     "d": "**Karaluch spłaszcza się do ok. 3 mm i przebiega przez szczelinę bez zwalniania.** Jego pancerz to nakładające się płytki, które można ścisnąć, a owad wytrzymuje nacisk ok. 900 razy większy od masy ciała.\n\nBadacze z Uniwersytetu Kalifornijskiego w Berkeley zbudowali robota CRAM, który zmniejsza wysokość o prawie 50% i ma przeszukiwać gruzowiska po katastrofach."
+    },
+    {
+     "t": "1. Albatros i szybowanie dynamiczne",
+     "d": "**Albatros według autora potrafi przelecieć ok. 16 tys. km bez machania skrzydłami, korzystając z różnicy prędkości wiatru na różnych wysokościach.** Nurkuje ku wodzie, gdzie wiatr jest słabszy, nabiera prędkości i wznosi się w szybszą warstwę, powtarzając cykl.\n\nSkrzydła o rozpiętości do ok. 3,4 m blokuje specjalne ścięgno bez wysiłku mięśni. Według autora dron naśladujący tę technikę latał nad Oceanem Południowym 15 dni bez paliwa."
+    }
+   ],
+   "conclusion": "Autor przekonuje, że przyroda od milionów lat testuje rozwiązania, do których inżynierowie dochodzą dopiero teraz, i że warto się jej przyglądać. Puenta: albatros nie liczy gradientów wiatru, po prostu leci, a my potrzebowaliśmy superkomputerów, żeby go dogonić.",
+   "factchecks": [
+    {
+     "claim": "Skoczek Issus ma w nogach mechaniczne zębatki, opisane w 2013 r.",
+     "verdict": "prawda",
+     "note": "Publikacja w „Science” z 2013 r.; zębatki występują u nimf i zanikają po ostatnim linieniu.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Issus coleoptratus\"",
+       "https://en.wikipedia.org/wiki/Issus_coleoptratus"
+      ]
+     ]
+    },
+    {
+     "claim": "Guzki na łopatach turbin zwiększyły ich wydajność o 32%",
+     "verdict": "przesada",
+     "note": "Efekt guzków zależy od warunków; poprawa dotyczy głównie zachowania przy przeciągnięciu, nie całej wydajności.",
+     "p": 3,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Tubercle effect\"",
+       "https://en.wikipedia.org/wiki/Tubercle_effect"
+      ]
+     ]
+    },
+    {
+     "claim": "Nowy nos Shinkansena dał 10% większą prędkość i 15% mniej zużytej energii",
+     "verdict": "prawda",
+     "note": "Te liczby podaje się dla serii 500 projektowanej z udziałem Eijiego Nakatsu.",
+     "p": 4,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Shinkansen 500 Series\"",
+       "https://en.wikipedia.org/wiki/Shinkansen_500_Series"
+      ]
+     ]
+    },
+    {
+     "claim": "Pęcherzyk krewetki-pistoletu osiąga temperaturę zbliżoną do powierzchni Słońca",
+     "verdict": "prawda",
+     "note": "Szacunki mówią o ok. 4700°C w chwili zapadania się pęcherzyka, przez bardzo krótki czas.",
+     "p": 1,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Alpheidae\"",
+       "https://en.wikipedia.org/wiki/Alpheidae"
+      ]
+     ]
+    },
+    {
+     "claim": "Albatros szybuje dzięki różnicy prędkości wiatru przy wodzie i wyżej",
+     "verdict": "prawda",
+     "note": "To tzw. szybowanie dynamiczne, opisywane u albatrosów i naśladowane przez szybowce i drony.",
+     "p": 9,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Dynamic soaring\"",
+       "https://en.wikipedia.org/wiki/Dynamic_soaring"
+      ]
+     ]
+    }
+   ],
+   "bias": "Film rzetelny co do biologii, ale lubi przesadne liczby i efekty (32% wydajności, „czarne skrzynki” wzorowane na dzięciole) podane bez źródeł."
+  },
+  {
    "id": "hp3rkKHWwEc",
    "title_pl": "Ukryte bizantyjskie ruiny Stambułu",
    "title": "Istanbul's Hidden Byzantine Ruins",
@@ -55751,6 +56861,119 @@
     }
    ],
    "bias": "Wyważony przegląd z rozróżnieniem siły dowodów; zalecenia liczbowe podane bez źródeł w filmie. Reklama NordVPN ok. 7. minuty i promocja własnych kursów i aplikacji na końcu."
+  },
+  {
+   "id": "69olhONmSdI",
+   "title_pl": "Największe problemy inżynierskie, jakie udało się rozwiązać",
+   "title": "The Biggest Engineering Problems Ever Solved",
+   "channel": "Chill Dude Explains",
+   "url": "https://www.youtube.com/watch?v=69olhONmSdI",
+   "date": "2026-08-09",
+   "duration": 629,
+   "views": 45635,
+   "section": "Chill Dude Explains",
+   "transcript": "whisper",
+   "added": "2026-12-21",
+   "tags": [
+    "Technika",
+    "Historia"
+   ],
+   "about": "Dziesięć przełomów inżynierii: od podziemnego zbiornika przeciwpowodziowego Tokio po sarkofag Czarnobyla i ratunek górników w Chile.",
+   "intro": "Kanał Chill Dude Explains opowiada o dziesięciu sytuacjach, w których inżynierowie stanęli przed problemem uznawanym za prawie nierozwiązywalny. Są tu budowle, pojazdy i akcje ratunkowe, a przy większości autor pokazuje, jaką lekcję wynieśli z nich następcy.\n\nFilm ma formę odliczania od 10 do 1. Każda historia składa się z trzech części: na czym polegał problem, jaki pomysł go rozwiązał i z jakim skutkiem. Ranking kończy się akcją ratowania 33 górników uwięzionych w kopalni w Chile w 2010 r.",
+   "points": [
+    {
+     "t": "10. Podziemna „katedra” przeciwpowodziowa Tokio",
+     "d": "**Pod Tokio zbudowano system tuneli i silosów, który przejmuje wodę wezbranych rzek.** Pięć tuneli, każdy według autora tak szeroki, że zmieściłby prom kosmiczny, łączy pięć silosów głębokich na 20 pięter z ogromną komorą pod boiskiem.\n\nPompy napędzane zmodyfikowanymi silnikami odrzutowymi wyrzucają do większej rzeki do 200 ton wody na sekundę, czyli basen olimpijski w niecałe 13 s. Projekt kosztował 2 mld USD, a według autora wcześniej regularne powodzie przestały być zagrożeniem."
+    },
+    {
+     "t": "9. Tytanowa „wanna” samolotu A-10",
+     "d": "**Kabinę szturmowego A-10 otacza ok. 540 kg tytanowego pancerza grubości do ok. 3,8 cm.** Samolot lata nisko i wolno nad polem bitwy, więc pilot jest stale na celowniku.\n\nWedług autora „wanna” wytrzymuje bezpośrednie trafienia pociskami 23 mm, a tytan wybrano, bo przy tej samej wytrzymałości jest lżejszy od stali, która uniemożliwiłaby lot."
+    },
+    {
+     "t": "8. Zimorodek i pociąg bez huku",
+     "d": "**Nos Shinkansena przeprojektowano na wzór dzioba zimorodka, by usunąć huk przy wyjeździe z tunelu.** Pociąg pchał przed sobą ścianę sprężonego powietrza, która przy wylocie tunelu dawała huk zdolny według autora tłuc szyby; szersze tunele i ekrany nie pomogły.\n\nInżynier Eiji Nakatsu, miłośnik ptaków, zaproponował długi, wąski nos o długości ok. 15 m. Huk zniknął, a pociąg był o 10% szybszy i zużywał 15% mniej energii."
+    },
+    {
+     "t": "7. Odbijające się lądowanie na Marsie",
+     "d": "**Łaziki Pathfinder, Spirit i Opportunity lądowały na Marsie w kuli poduszek powietrznych.** Atmosfera Marsa jest za rzadka, by wyhamować na spadochronie, a dość gęsta, by rozgrzać lądownik.\n\nKula odbijała się na wysokość do 15 m i toczyła prawie kilometr, przez 2-3 minuty bez kontroli NASA. Poduszki z kilku warstw włókna Vectran znosiły uderzenia w skały przy ponad 97 km/h; system zadziałał w 1997 i 2004 r."
+    },
+    {
+     "t": "6. Osłona Whipple'a na ISS",
+     "d": "**Cienka warstwa aluminium przed kadłubem odparowuje kosmiczne odłamki, zanim dotrą do właściwej ściany.** Płatek farby leci na orbicie z prędkością ok. 27 tys. km/h, a grubsze ściany są za ciężkie, bo wyniesienie 1 kg kosztuje według autora ok. 22 tys. USD.\n\nAstrofizyk Fred Whipple zaproponował, by odłamek uderzał w osłonę kilka centymetrów przed kadłubem i zamieniał się wraz z jej fragmentem w rozproszony obłok. Stacja była trafiana tysiące razy bez odczuwalnych skutków dla załogi."
+    },
+    {
+     "t": "5. Most Tacoma Narrows",
+     "d": "**Nowy most wiszący w stanie Waszyngton rozpadł się cztery miesiące po otwarciu, bo wiatr wprowadził go w drgania skrętne.** 7 listopada 1940 r. wiatr o prędkości ok. 64 km/h natrafił na pełne stalowe boki jezdni działające jak żagiel.\n\nZjawisko, nazwane flatterem aeroelastycznym, rozkołysało pomost do przechyłów 45° w każdą stronę; po ok. godzinie konstrukcja runęła. Jedyną ofiarą był pies Tubby; od tamtej pory mosty projektuje się z ażurowymi kratownicami przepuszczającymi wiatr."
+    },
+    {
+     "t": "4. Przeniesienie świątyń Abu Simbel",
+     "d": "**W latach 60. pocięto świątynie Abu Simbel na ponad 1000 bloków i złożono je ponownie wyżej, by nie zalała ich Wysoka Tama Asuańska.** Chodziło o ok. 3000-letnie świątynie z 20-metrowymi posągami Ramzesa wykutymi w skale.\n\nOd 1964 r. bloki do 30 t numerowano i ustawiano ok. 60 m wyżej i ok. 180 m dalej od rzeki. Całość trwała 4 lata; nad świątyniami zbudowano betonowe kopuły przykryte sztucznymi wzgórzami, a położenie dobrano tak, by dwa razy w roku słońce nadal oświetlało wnętrze sanktuarium."
+    },
+    {
+     "t": "3. Nowa osłona Czarnobyla",
+     "d": "**Nad zniszczonym reaktorem nasunięto największą ruchomą konstrukcję lądową, jaką zbudowano.** Pierwszy betonowy sarkofag z 1986 r. w latach 2000. kruszył się i przepuszczał deszcz.\n\nŁuk Nowej Bezpiecznej Osłony, wyższy od Statui Wolności i ważący 36 tys. t, złożono ok. 270 m od reaktora z powodu promieniowania, a potem przesunięto na miejsce siłownikami hydraulicznymi z prędkością ok. 9 m/h przez 2 tygodnie. Ma służyć 100 lat, a w środku zdalne dźwigi mają rozbierać stary reaktor."
+    },
+    {
+     "t": "2. Most Brookliński i choroba kesonowa",
+     "d": "**Fundamenty mostu budowano w kesonach ze sprężonym powietrzem, co u robotników wywoływało nieznaną wówczas chorobę.** Przy zbyt szybkim powrocie do normalnego ciśnienia azot rozpuszczony we krwi tworzył pęcherzyki w stawach, rdzeniu i mózgu; ból zginał ludzi wpół, stąd angielska nazwa „the bends”.\n\nChoroba trwale okaleczyła głównego inżyniera Washingtona Roeblinga, który kierował budową z okna przez lunetę, a jego żona Emily nauczyła się inżynierii, by być jego oczami na budowie. Rozwiązaniem okazało się stopniowe wynurzanie."
+    },
+    {
+     "t": "1. Ratunek 33 górników w Chile",
+     "d": "**W 2010 r. wywiercono szyb ratunkowy do 33 górników uwięzionych ok. 800 m pod ziemią.** Przez 17 dni nie było wiadomo, czy żyją, aż wiertło wróciło z kartką „Jesteśmy cali w schronie, wszyscy 33”.\n\nWiercenie kierunkowe z czujnikami pozwalało sterować świdrem, a równolegle prowadzono trzy próby: plan A, B i C. Pierwszy dotarł plan B; po 69 dniach górników wyciągano kapsułą Fenix 2, każdy jechał ok. 15 minut. 13 października 2010 r. wszyscy byli na powierzchni."
+    }
+   ],
+   "conclusion": "Autor chce pokazać, że najtrudniejsze problemy inżynierii rozwiązywano nie tylko obliczeniami, ale też obserwacją przyrody, uporem i gotowością na kilka planów naraz. Przypomina przy tym, że wiele lekcji, jak przy moście Tacoma czy Brooklińskim, zapłacono wysoką ceną.",
+   "factchecks": [
+    {
+     "claim": "Most Tacoma Narrows zawalił się 7 listopada 1940 r., a jedyną ofiarą był pies",
+     "verdict": "prawda",
+     "note": "Zgadza się, choć runęło środkowe przęsło, a nie cały most; od tamtej pory bada się aerodynamikę mostów.",
+     "p": 4,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Tacoma Narrows Bridge (1940)\"",
+       "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)"
+      ]
+     ]
+    },
+    {
+     "claim": "Nowa Bezpieczna Osłona Czarnobyla to największa ruchoma konstrukcja lądowa na świecie",
+     "verdict": "prawda",
+     "note": "Tak ją opisuje się w źródłach; łuk nasunięto nad reaktor w listopadzie 2016 r.",
+     "p": 7,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Chernobyl New Safe Confinement\"",
+       "https://en.wikipedia.org/wiki/Chernobyl_New_Safe_Confinement"
+      ]
+     ]
+    },
+    {
+     "claim": "Przeniesienie Abu Simbel trwało 4 lata i zaczęło się w 1964 r.",
+     "verdict": "prawda",
+     "note": "Prace prowadzono w latach 1964-1968 pod egidą UNESCO.",
+     "p": 6,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Abu Simbel\"",
+       "https://en.wikipedia.org/wiki/Abu_Simbel"
+      ]
+     ]
+    },
+    {
+     "claim": "Górnicy w Chile przeżyli pod ziemią 69 dni i wszyscy zostali uratowani",
+     "verdict": "prawda",
+     "note": "Katastrofa w kopalni San José zaczęła się 5 sierpnia, ratunek zakończył się 13 października 2010 r.",
+     "p": 9,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"2010 Copiapó mining accident\"",
+       "https://en.wikipedia.org/wiki/2010_Copiap%C3%B3_mining_accident"
+      ]
+     ]
+    }
+   ],
+   "bias": "Przystępna, rzetelna w ogólnym zarysie lista, ale z efekciarskimi porównaniami i kilkoma liczbami bez źródeł (np. tłuczone szyby przy tunelach, koszt 1 kg na orbitę)."
   },
   {
    "id": "hTpkPApSBs8",
@@ -71426,6 +72649,124 @@
    "bias": "Ostry sceptycyzm z mocnymi uogólnieniami (WTC, samotność, kultura ofiary) i spekulacjami o kryzysie męskości; prowadzący część tez kwestionuje."
   },
   {
+   "id": "K7cCAUFh4Qk",
+   "title_pl": "Kto był naszym przodkiem, gdy wyginęły dinozaury?",
+   "title": "Who was our ancestor when the dinosaurs died?",
+   "channel": "Stefan Milo",
+   "url": "https://www.youtube.com/watch?v=K7cCAUFh4Qk",
+   "date": "2026-02-11",
+   "duration": 1283,
+   "views": 1257158,
+   "section": "Historia",
+   "transcript": "whisper",
+   "added": "2026-12-21",
+   "tags": [
+    "Ewolucja",
+    "Nauka",
+    "Natura"
+   ],
+   "about": "Stefan Milo szuka w skamieniałościach pierwszych naczelnych i ssaka, który mógł przetrwać uderzenie planetoidy 66 mln lat temu.",
+   "intro": "Stefan Milo, popularyzator prehistorii i ewolucji człowieka, zadaje pytanie: kto z naszych przodków przeżył uderzenie planetoidy, która 66 mln lat temu zabiła dinozaury? Żeby na nie odpowiedzieć, trzeba najpierw wiedzieć, po czym paleontolog rozpoznaje naczelne w skamieniałościach.\n\nFilm idzie wstecz w czasie: od cech wspólnych naczelnych, omawianych z badaczem Andrew Schwarzem, przez pierwsze prawdziwe naczelne sprzed 56 mln lat, aż po maleńkie Purgatorius z czasów tuż po katastrofie. Kończy się hipotezą, że ewolucję naczelnych napędzały kwitnące rośliny.",
+   "points": [
+    {
+     "t": "Dzień, w którym zginęły dinozaury",
+     "d": "**Uderzenie planetoidy w dzisiejszy Meksyk zniszczyło ok. 75% życia na Ziemi.** Według filmu obiekt miał ok. 12 km średnicy i leciał z prędkością 72 tys. km/h. Wszystko w promieniu 180 km wyparowało, fala uderzeniowa sięgnęła 1500 km, wybuchły globalne pożary, a pył na lata zasłonił słońce i zatrzymał fotosyntezę.\n\nMilo przyznaje, że myśl o tym dniu działa na niego uspokajająco, bo każe nabrać dystansu do własnych problemów."
+    },
+    {
+     "t": "Po czym poznać naczelne",
+     "d": "**Naczelne łączą duże, skierowane do przodu oczy, większy mózg i chwytne dłonie oraz stopy.** Andrew Schwarz, badacz wczesnych naczelnych, pokazuje na replice czaszki orangutana tzw. pręt zaoczodołowy, czyli kostną obręcz zamykającą oczodół, której u wielu ssaków brak.\n\nDo tego dochodzą paznokcie zamiast pazurów, odstający duży palec stopy i dość pierwotne uzębienie. Wszystkie te cechy wskazują, że przodkowie naczelnych żyli na drzewach."
+    },
+    {
+     "t": "Wspólne pochodzenie czy zbieżność?",
+     "d": "**Cechy naczelnych uznaje się za odziedziczone po wspólnym przodku, bo mają je praktycznie wszystkie gatunki.** Schwarz zaznacza, że niektóre z nich pojawiają się też gdzie indziej: tupaja, spokrewniona z naczelnymi, ma pręt zaoczodołowy, ale to przykład ewolucji zbieżnej (niezależnego wykształcenia tej samej cechy).\n\nO wspólnym pochodzeniu przesądza to, że setki żyjących i kopalnych gatunków naczelnych mają cały ten zestaw cech."
+    },
+    {
+     "t": "Gorący świat PETM",
+     "d": "**Pierwsze prawdziwe naczelne pojawiają się ok. 56 mln lat temu, w paleoceńsko-eoceńskim maksimum termicznym (PETM).** Klimat ocieplił się wtedy o 5-8°C w ciągu kilku do kilkudziesięciu tysięcy lat, prawdopodobnie przez uwolnienie metanu z dna oceanu. W Arktyce rosły palmy, a pierwsze konie były wielkości kota.\n\nMilo dodaje, że obecne ocieplenie jest szybsze niż PETM, i wspomina, że na zboczu Mount Hood w styczniu prawie nie ma śniegu, choć zwykle leży go 1,8-2,4 m."
+    },
+    {
+     "t": "Archicebus, Cantius i Teilhardina",
+     "d": "**Najstarsze znane naczelne były malutkie i rozsiane po całej półkuli północnej.** Archicebus z Chin ważył poniżej ok. 28 g, a płaskie kości palców wskazują na paznokcie. Teilhardinę znaleziono w Chinach, Belgii i aż po Missisipi; ma cechy wspinacza i pełny pręt zaoczodołowy.\n\nZasięg tłumaczy klimat: w PETM to właśnie tam rosły lasy, w których mogły żyć naczelne."
+    },
+    {
+     "t": "Za późno na pierwszych przodków",
+     "d": "**Te naczelne są już zbyt wyspecjalizowane, by być wspólnym przodkiem wszystkich.** Teilhardina i Archicebus stoją prawdopodobnie po stronie linii wyrakowatych, a Cantius po stronie lemurów (naczelnych mokronosych). Skoro główny podział rzędu już nastąpił, wspólny przodek żył wyraźnie wcześniej."
+    },
+    {
+     "t": "Dlaczego trudno znaleźć starsze ślady",
+     "d": "**Cechy naczelnych nie powstały naraz, a ich nosiciele byli wielkości wiewiórki lub myszy.** Skamieniałości z mieszanką cech trudno umieścić na drzewie rodowym. Do tego małe zwierzę rzadko staje się skamieniałością: musi zostać szybko i delikatnie przysypane, przetrwać miliony lat i zostać odkopane, zanim zniszczy je erozja."
+    },
+    {
+     "t": "Plesiadapiformes, prawie naczelne",
+     "d": "**Przed PETM znamy tylko plezjadapiformy, najbliższych kuzynów naczelnych.** To raczej szereg kolejnych gatunków niż jedna rodzina. Nie mają dużego mózgu, pełnego pręta zaoczodołowego ani paznokci, a niektóre były dziwne, jak Chiromyoides z wielkimi przednimi zębami, być może do zdzierania kory.\n\nCarpolestes simpsoni miał jednak odstający duży palec z paznokciem, a więc typowo naczelną cechę."
+    },
+    {
+     "t": "Purgatorius z Hell Creek",
+     "d": "**Purgatorius to najbliższy, jak dziś wiemy, odpowiednik przodka, który przeżył katastrofę.** Znaleziono go w Hell Creek w Montanie, na zboczu wzgórza Purgatory. Miał ok. 15 cm i najwyżej 100 g, zęby trzonowe podobne do plezjadapiformów i kostki przystosowane do chwytania gałęzi.\n\nSkamieniałości pochodzą z warstw zaledwie ok. 100 tys. lat młodszych od uderzenia. Milo podkreśla, że to obraz tymczasowy, który może się zmienić."
+    },
+    {
+     "t": "Hipoteza koewolucji z kwiatami",
+     "d": "**Według jednej z hipotez ewolucję naczelnych napędzały rośliny kwiatowe.** Rośliny okrytonasienne pojawiły się ponad 100 mln lat temu, ale zdominowały szatę roślinną ok. 85 mln lat temu, a według danych genetycznych naczelne oddzieliły się od krewnych ok. 80 mln lat temu.\n\nMałe, futrzaste i wszystkożerne zwierzę, które mogło skryć się w norze lub dziupli i żywić owadem, owocem albo kwiatem, łatwiej przetrwało lata chłodu niż wielki drapieżnik jak tyranozaur."
+    },
+    {
+     "t": "Wątek sponsorowany",
+     "d": "**Część filmu to reklama organizacji Planet Wild, finansującej ochronę przyrody.** Milo zestawia przypadkową katastrofę sprzed 66 mln lat z obecnym wymieraniem, które, jak mówi, jest wywołane przez ludzi i możliwe do uniknięcia."
+    }
+   ],
+   "conclusion": "Według Milo przodkiem, który przeżył katastrofę, było coś w rodzaju Purgatorius: małe, futrzaste zwierzę żyjące na drzewach i jedzące, co się trafiło. Puenta brzmi: być może wszystko zawdzięczamy kwiatom, futru i zdolności do skubania owadów, czyli jesteśmy trochę „ludźmi kwiatów”.",
+   "factchecks": [
+    {
+     "claim": "Planetoida miała ok. 12 km średnicy i uderzyła 66 mln lat temu w dzisiejszy Meksyk",
+     "verdict": "prawda",
+     "note": "Krater Chicxulub na Jukatanie ma ponad 66 mln lat; średnicę obiektu szacuje się na ok. 10-15 km.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Chicxulub crater\"",
+       "https://en.wikipedia.org/wiki/Chicxulub_crater"
+      ]
+     ]
+    },
+    {
+     "claim": "W PETM, ok. 56 mln lat temu, klimat ocieplił się o 5-8°C",
+     "verdict": "prawda",
+     "note": "Wikipedia podaje wzrost średniej temperatury o 5-8°C i czas trwania zjawiska ok. 200 tys. lat.",
+     "p": 3,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Paleocene-Eocene thermal maximum\"",
+       "https://en.wikipedia.org/wiki/Paleocene%E2%80%93Eocene_Thermal_Maximum"
+      ]
+     ]
+    },
+    {
+     "claim": "Archicebus z Chin ważył mniej niż ok. 28 g",
+     "verdict": "prawda",
+     "note": "Masę Archicebus achilles szacuje się na 20-30 g; to wczesny naczelny wczesnego eocenu z prowincji Hubei.",
+     "p": 4,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Archicebus\"",
+       "https://en.wikipedia.org/wiki/Archicebus"
+      ]
+     ]
+    },
+    {
+     "claim": "Skamieniałości Purgatorius są tylko ok. 100 tys. lat młodsze od uderzenia planetoidy",
+     "verdict": "prawda",
+     "note": "Najstarsze szczątki datuje się na 105-139 tys. lat po granicy kredy i paleogenu.",
+     "p": 8,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Purgatorius\"",
+       "https://en.wikipedia.org/wiki/Purgatorius"
+      ]
+     ]
+    }
+   ],
+   "bias": "Rzetelny przegląd z udziałem badacza; autor zaznacza niepewność. Długi wątek sponsorowany i osobiste dygresje o klimacie; kwiatowa hipoteza to jedna z kilku konkurencyjnych."
+  },
+  {
    "id": "swHJ6I9yhaU",
    "title_pl": "Pełna historia szelek: skąd się wzięły i dlaczego wyparły pasek",
    "title": "The Full History Of Gentleman's Suspenders (Braces)",
@@ -78915,6 +80256,142 @@
    "bias": "Rzetelny, techniczny film; liczby z modelu mają charakter poglądowy. Na końcu reklama Planet Wild."
   },
   {
+   "id": "4Jrejk_mJmU",
+   "title_pl": "Czy jesteśmy wolni w swoich wyborach? Prof. Dariusz Doliński w Balansie",
+   "title": "Jesteśmy wolni w swoich wyborach?  || Dariusz Doliński #83",
+   "channel": "balans",
+   "url": "https://www.youtube.com/watch?v=4Jrejk_mJmU",
+   "date": "2025-10-05",
+   "duration": 3416,
+   "views": 45186,
+   "section": "Didaskalia",
+   "transcript": "whisper",
+   "added": "2026-12-21",
+   "tags": [
+    "Psychologia"
+   ],
+   "about": "Psycholog prof. Dariusz Doliński o posłuszeństwie, krytycznym myśleniu, mitach o komunikacji, narzekaniu Polaków i kupowaniu zbędnych rzeczy.",
+   "intro": "W kanale Balans (siostrzanym wobec Didaskaliów) prowadzący rozmawia z prof. Dariuszem Dolińskim, psychologiem społecznym, specjalistą od wpływu społecznego i posłuszeństwa wobec autorytetu, współautorem polskich badań w paradygmacie eksperymentu Milgrama. Wspólny wątek to pytanie, na ile nasze wybory są naprawdę nasze, a na ile wynikają z wychowania, sytuacji i kultury.\n\nRozmowa przechodzi przez kolejne tematy: posłuszeństwo i wychowanie dzieci, wpływ spojrzenia, mit „reguły Mehrabiana”, dobór partnerów, wstyd przed niewiedzą, motywację, polskie narzekanie, zmiany w rodzinie i konsumpcjonizm. W zapisie rozmowy są krótkie luki.",
+   "points": [
+    {
+     "t": "Posłuszeństwo wyrządziło więcej zła niż nieposłuszeństwo",
+     "d": "**Według Dolińskiego tragedie historii brały się z posłuszeństwa zwykłych ludzi wobec dyktatorów, a nie z samego dyktatora.** Hitler, Stalin czy Pol Pot nie zrobiliby niczego bez ludzi, którzy wykonywali rozkazy.\n\nZarazem posłuszeństwo bywa konieczne, np. przy ewakuacji płonącego budynku. Jako przykład pożytecznego nieposłuszeństwa podaje Stanisława Pietrowa, radzieckiego oficera, który uznał alarm o kilku amerykańskich rakietach za fałszywy i nie przekazał go dalej."
+    },
+    {
+     "t": "Uczyć refleksyjności, a nie posłuszeństwa",
+     "d": "**Dzieci nie należy uczyć ani posłuszeństwa, ani nieposłuszeństwa, tylko refleksyjnego zastanowienia się nad poleceniem.** Doliński przywołuje pojęcie rozumnego nieposłuszeństwa Iry Chaleffa: wykonać, zapytać „dlaczego” albo odmówić.\n\nPrzykład: zamiast „weź kurtkę, bo tak mówię” lepiej wyjaśnić, że wieczorem będzie zimno. Kultura, w której dobre dziecko, pracownik czy pacjent to ten, kto nie pyta, wychowuje konformistów i ofiary manipulacji. Granicę wolności wyznacza dobro innych, co ilustruje odmową szczepień narażającą dzieci, które nie mogą być zaszczepione."
+    },
+    {
+     "t": "Nawyki bez sensu i ucieczka od wolności",
+     "d": "**Ludzie często powtarzają zachowania, nie pytając, czemu służą.** Doliński opowiada anegdotę o behawioryście Watsonie, który w forcie wojskowym zauważył, że żołnierze omijają pewne miejsce, bo tak chodził poprzedni rocznik; okazało się, że kiedyś rosło tam drzewo.\n\nPrzerzucanie odpowiedzialności na przełożonego to według niego to, co Erich Fromm nazwał ucieczką od wolności, ale koszt niepodjętej decyzji i tak ponosimy sami."
+    },
+    {
+     "t": "Sytuacja zmienia zachowanie bardziej, niż sądzimy",
+     "d": "**Przeceniamy wpływ osobowości, a nie doceniamy drobnych czynników sytuacyjnych.** W badaniach w paradygmacie Milgrama kontakt wzrokowy z osobą wydającą polecenie znacząco zmieniał posłuszeństwo.\n\nDoliński zauważa, że skazańcom zasłania się oczy nie po to, by łatwiej umierali, tylko by łatwiej było ich zabić: trudno strzelić komuś, kto patrzy nam w oczy."
+    },
+    {
+     "t": "„Reguła Mehrabiana” to nieporozumienie",
+     "d": "**Popularne twierdzenie, że treść słów to tylko 7% komunikatu, Doliński nazywa totalną bzdurą.** Albert Mehrabian badał wyłącznie pierwsze wrażenie: aktorzy wypowiadali pojedyncze słowa z niespójną miną i intonacją, a badani oceniali, na ile lubią mówiącego.\n\nMina liczyła się najbardziej, a słowo najmniej, ale tylko w tej wąskiej sytuacji. Sam Mehrabian przez lata prostował nadinterpretację, aż się poddał."
+    },
+    {
+     "t": "Przyciągają nas podobni w ważnych sprawach",
+     "d": "**Szukamy partnerów o podobnej atrakcyjności do tej, jaką sami sobie przypisujemy, i ludzi podobnych w kwestiach dla nas ważnych.** Chodzi nie tylko o wygląd: mężczyzna przekonany o swoim dowcipie i inteligencji celuje w bardziej atrakcyjne partnerki.\n\nPodobieństwo poglądów w sprawach ważnych zbliża, a drobne różnice w sprawach marginalnych wręcz nie przeszkadzają. Dlatego przyjaźnie rozpadają się przy różnicach politycznych, a parom, które się rozchodzą, Doliński radzi szukać tego, co wspólne, np. muzyki."
+    },
+    {
+     "t": "Wstyd przed „nie wiem”",
+     "d": "**Boimy się przyznać do niewiedzy, bo szkoła nauczyła nas, że „nie wiem” to dwója, a zgadywanie daje szansę na trójkę.** Publiczna niewiedza obniża też samoocenę, więc ludzie wolą zmyślać.\n\nDoliński pyta gospodarza o najpowszechniejszego ptaka lęgowego w Polsce i podaje skowronka, a kapturkę zalicza do pięciu najpopularniejszych, o której mało kto słyszał. Proponuje lekcje, na których „nie wiem” otwiera nowe pytanie: „nie wiem, sprawdźmy”."
+    },
+    {
+     "t": "Zdrowa iluzja i szkodliwe złudzenie",
+     "d": "**Uważanie się za trochę lepszego, niż się jest, rozwija, ale duży rozziew między wyobrażeniem a rzeczywistością szkodzi.** Nawiązując do pojęcia flow Mihálya Csíkszentmihályiego, Doliński mówi, że najlepiej rozwijają nas zadania nieco powyżej naszych umiejętności.\n\nNp. 85% polskich kierowców uważa się za lepszych od przeciętnego; kto jednak widzi w sobie mistrza rajdowego, szybko spowoduje wypadek. Modne mowy motywacyjne, według Roya Baumeistera, działają jak narkotyk: najpierw podnoszą samoocenę, a na dłuższą metę niszczą."
+    },
+    {
+     "t": "„Udało ci się” kontra „zrobiłeś to”",
+     "d": "**Chwaląc dzieci, trzeba łączyć sukces z ich wysiłkiem, a polskie „udało ci się” sugeruje szczęście.** W amerykańskim filmie dorosły łapie dziecko na dole zjeżdżalni i mówi „you did it”, ucząc związku działania z efektem.\n\nDoliński krytykuje też nadmierną polską skromność: w zabawie z kłębkiem wełny Polacy łatwo mówią o sobie coś negatywnego, a z trudem coś pozytywnego."
+    },
+    {
+     "t": "Polskie narzekanie i wiara w sprawiedliwy świat",
+     "d": "**W badaniu nastroju Amerykanie mieli średnio +1,2 na skali od -5 do +5, a Polacy w dawnej replikacji -0,8.** Amerykanin „zwykle czuje się lepiej niż zwykle”, a Polak gorzej; nowsza replikacja na polskich studentach dała wynik bliski zera.\n\nAmerykanie mocno wierzą w sprawiedliwy świat, co motywuje do pracy. Wiara w niesprawiedliwy świat pełni funkcję obronną: 45-latek, który widzi lepsze auta kolegów, może uznać, że sukces osiągają kombinatorzy, i ochronić samoocenę. Młodzi Polacy po 1989 r. stają się pod tym względem coraz bardziej „zachodni”."
+    },
+    {
+     "t": "Zmiany w rodzinie i kontakt z dziadkami",
+     "d": "**Osłabienie więzi wielopokoleniowych ma według Dolińskiego skutki dobre i złe.** Kontakt z dziadkami ma duże znaczenie wychowawcze, ale w badaniu 65-letnich Amerykanów ci, którzy w dzieciństwie rzadko widywali dziadków, lepiej funkcjonowali intelektualnie.\n\nWyjaśnienie: kto oglądał starzejących się dziadków, wcześnie „nauczył się”, że starość oznacza gorszą pamięć i decyzje, i powiela ten wzór. Doliński wspomina też o psach i kotach zastępujących dzieci oraz o tym, że wspólny internet, jak kiedyś rock, łączy pokolenia."
+    },
+    {
+     "t": "Skąd bierze się kupowanie zbędnych rzeczy",
+     "d": "**Kupujemy niepotrzebne rzeczy z powodu mody, snobizmu, budowania samooceny i presji marketingu.** Przykładem jest torebka Gucci albo sportowe auto jako symbol statusu; najczęstszą techniką reklamy jest według niego wzbudzanie poczucia, że bez danej rzeczy jesteśmy mniej warci.\n\nDziecku z gorszym telefonem nie wystarczy powiedzieć, że telefon nie jest ważny. Lepiej pomóc mu rozwinąć dziedzinę, w której jest naprawdę dobre, np. język obcy czy matematykę, bo takie kompetencje zostaną na całe życie."
+    }
+   ],
+   "conclusion": "Doliński przekonuje, że o naszych wyborach decydują w dużej mierze wychowanie, kultura i drobne czynniki sytuacyjne, a najlepszą obroną jest wyuczony nawyk zadawania pytania „dlaczego”. Zamiast bezrefleksyjnego posłuszeństwa, wstydu przed niewiedzą i narzekania proponuje krytyczne myślenie, odwagę mówienia „nie wiem” i budowanie poczucia wartości na realnych kompetencjach.",
+   "factchecks": [
+    {
+     "claim": "Reguła 7-38-55 Mehrabiana nie dotyczy komunikacji w ogóle",
+     "verdict": "prawda",
+     "note": "Sam Mehrabian zastrzegał, że wyniki dotyczą tylko wyrażania uczuć i postaw przy niespójnych sygnałach.",
+     "p": 4,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Albert Mehrabian\"",
+       "https://en.wikipedia.org/wiki/Albert_Mehrabian"
+      ]
+     ]
+    },
+    {
+     "claim": "Stanisław Pietrow nie przekazał dalej alarmu o ataku kilku amerykańskich rakiet",
+     "verdict": "prawda",
+     "note": "We wrześniu 1983 r. uznał alarm systemu Oko za fałszywy; według relacji nie złamał wprost rozkazu odpalenia rakiet.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Stanislav Petrov\"",
+       "https://en.wikipedia.org/wiki/Stanislav_Petrov"
+      ]
+     ]
+    },
+    {
+     "claim": "Skowronek jest najpowszechniejszym ptakiem lęgowym w Polsce",
+     "verdict": "półprawda",
+     "note": "Skowronek należy do najliczniejszych ptaków lęgowych, ale według szacunków liczebność zięby jest podobna lub wyższa.",
+     "p": 6,
+     "src": [
+      [
+       "Wikipedia (pl.): hasło \"Skowronek zwyczajny\"",
+       "https://pl.wikipedia.org/wiki/Skowronek_zwyczajny"
+      ],
+      [
+       "Wikipedia (pl.): hasło \"Zięba zwyczajna\"",
+       "https://pl.wikipedia.org/wiki/Zi%C4%99ba_zwyczajna"
+      ]
+     ]
+    },
+    {
+     "claim": "Większość kierowców uważa się za lepszych od przeciętnego",
+     "verdict": "prawda",
+     "note": "To dobrze opisany efekt lepszego od przeciętnego; konkretnej liczby 85% dla Polski nie da się tu sprawdzić.",
+     "p": 7,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Illusory superiority\"",
+       "https://en.wikipedia.org/wiki/Illusory_superiority"
+      ]
+     ]
+    },
+    {
+     "claim": "Wiara w sprawiedliwy świat pomaga ludziom tłumaczyć sobie sukcesy i porażki",
+     "verdict": "prawda",
+     "note": "Hipotezę sprawiedliwego świata opisał Melvin Lerner; wiąże się ona z obwinianiem ofiar i chwaleniem zwycięzców.",
+     "p": 9,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Just-world fallacy\"",
+       "https://en.wikipedia.org/wiki/Just-world_fallacy"
+      ]
+     ]
+    }
+   ],
+   "bias": "Rozmowa oparta na badaniach, ale kilka przykładów (dziadkowie, skowronek, nastrój Polaków) podano bez źródeł i dość kategorycznie; przeważa perspektywa jednego autora."
+  },
+  {
    "id": "4PbkThIkdiM",
    "title_pl": "Dysk z Fajstos: minojska tabliczka, której wciąż nie umiemy odczytać",
    "title": "The Minoan tablet we still can't solve",
@@ -81843,6 +83320,139 @@
     }
    ],
    "bias": "Rzetelne i oparte na badaniach, z zastrzeżeniem konsultacji z fizjoterapeutą. Na końcu jest reklama własnych programów kanału."
+  },
+  {
+   "id": "UFu-XU0dNn0",
+   "title_pl": "Jak wygląda początek depresji? Kinga Rajchel w Balansie",
+   "title": "Jak wygląda początek depresji? || Kinga Rajchel #73",
+   "channel": "balans",
+   "url": "https://www.youtube.com/watch?v=UFu-XU0dNn0",
+   "date": "2025-07-27",
+   "duration": 4444,
+   "views": 38127,
+   "section": "Didaskalia",
+   "transcript": "whisper",
+   "added": "2026-12-21",
+   "tags": [
+    "Psychologia",
+    "Ciało i zdrowie"
+   ],
+   "about": "Psychoterapeutka Kinga Rajchel o przyczynach i objawach depresji, ruminacjach, skutecznych metodach leczenia i wyborze bezpiecznego terapeuty.",
+   "intro": "W kanale Balans prowadzący rozmawia z Kingą Rajchel, psycholożką i psychoterapeutką poznawczo-behawioralną z poradni Selfspace. Rozmowa dotyczy depresji: skąd się bierze, jak odróżnić ją od zwykłego spadku nastroju i gdzie szukać pomocy.\n\nNajpierw omówione są przyczyny i mechanizmy, zwłaszcza ruminacje, potem nietypowe objawy, różnice między kobietami i mężczyznami, styl życia oraz metody leczenia. Ostatnia część dotyczy tego, jak sprawdzić kwalifikacje terapeuty, i krytyki projektu ustawy o zawodzie psychoterapeuty.",
+   "points": [
+    {
+     "t": "Przyczyny: model biopsychospołeczny",
+     "d": "**Depresja nie ma jednej przyczyny; składają się na nią geny, psychologiczna podatność i środowisko.** Rajchel uważa, że nauka skłania się dziś ku większej roli środowiska, które może uruchamiać lub wyciszać działanie genów.\n\nCzynnikami ryzyka są utrata bliskiej osoby (także przez odejście czy wyjazd), traumy, molestowanie, depresja u rodzica lub rodzeństwa, a według niej także bardzo reaktywny układ nerwowy już u niemowląt. Chronią wsparcie społeczne, przyjaciele, dobrzy nauczyciele i choćby jeden zdrowy dorosły w otoczeniu."
+    },
+    {
+     "t": "Ruminacje to nie refleksyjność",
+     "d": "**Badania Susan Nolen-Hoeksemy wskazały ruminacje, czyli ciągłe przeżuwanie porażek i przykrych zdarzeń, jako ważny czynnik depresji.** Rajchel odróżnia je od refleksyjności, która prowadzi do rozwiązania problemu.\n\nWszyscy czasem ruminujemy, zwykle przed snem albo z nudów; kłopot polega na trudności z zatrzymaniem tego procesu. Terapia nie ma go wyeliminować, tylko nauczyć nim zarządzać; przy dużym nasileniu pomaga też farmakoterapia."
+    },
+    {
+     "t": "Ćwiczenia: czas na martwienie się i defuzja",
+     "d": "**Jedno z ćwiczeń polega na wyznaczeniu stałej pory na ruminowanie, np. o 19:40 przez określony czas, zakończonej sygnałem dźwiękowym.** Po nim wraca się do zajęć, a natrętne myśli można zapisać i odłożyć do jutra; pacjenci często mówią potem, że „zapomnieli się pomartwić”.\n\nDrugie ćwiczenie, defuzja, pochodzi z nurtu uważności: myśli traktuje się jak spam albo przepływające chmury i nazywa na głos, np. „mam dziś dużo myśli, że jestem beznadziejny, ale to tylko myśli”."
+    },
+    {
+     "t": "Kiedy myśli stają się sygnałem alarmowym",
+     "d": "**Granica jest indywidualna, ale niepokoić powinny myśli rezygnacyjne i te, które zajmują większość dnia.** Chodzi o myśli o bezsensie życia, własnej bezwartościowości i czarnej przyszłości, zgodnie z triadą Becka (negatywny obraz siebie, świata i przyszłości).\n\nSygnałem są też zmiany w zachowaniu: zaniedbywanie obowiązków, izolowanie się i stale obniżony nastrój."
+    },
+    {
+     "t": "Depresja maskowana",
+     "d": "**Depresja nie zawsze wygląda jak smutek; bywa maskowana złością, drażliwością, pobudzeniem albo uzależnieniami.** Dotyczy to zwłaszcza mężczyzn i młodzieży; ucieczką może być też pracoholizm, a nawet sport.\n\nUśmiech bywa skuteczną strategią ukrywania choroby, ale przez to otoczenie długo nie widzi problemu. Alkohol na chwilę wycisza myśli, lecz na dłuższą metę jest według Rajchel najsilniejszym depresantem i tworzy błędne koło depresji i uzależnienia."
+    },
+    {
+     "t": "Biologia: wiemy mniej, niż się wydaje",
+     "d": "**Nie da się powiedzieć, że depresja to po prostu niedobór serotoniny czy dopaminy; nie wiemy nawet dokładnie, jak działają leki SSRI i SNRI.** Coraz mocniejsze dowody wspierają teorię zapalną depresji, w której ważną rolę grają prozapalne cytokiny.\n\nRajchel dopuszcza, że w przyszłości pomogą badania krwi, ale zaznacza, że cytokiny odpowiadają też za wiele innych chorób."
+    },
+    {
+     "t": "Kobiety i mężczyźni",
+     "d": "**Kobiety częściej i szybciej szukają pomocy, mężczyźni trafiają późno, częściej sięgają po alkohol i reagują złością.** U kobiet dochodzą czynniki hormonalne: depresja poporodowa, menopauza z niedoborem estrogenu, choroby tarczycy i autoimmunologiczne; częściej też ruminują.\n\nPrzywołując teorię socjotropii i autonomii, Rajchel mówi, że mężczyzn częściej uruchamiają problemy finansowe i utrata pracy, a kobiety rozwód czy utrata relacji. Prowadzący zauważa, że wyższe statystyki u kobiet mogą wynikać z rzadszej diagnozy u mężczyzn."
+    },
+    {
+     "t": "Zły nastrój a depresja",
+     "d": "**Spadek nastroju raz w tygodniu jest normalny i bywa sposobem organizmu na regenerację; depresja to co najmniej dwa tygodnie obniżonego nastroju z dodatkowymi objawami.** Należą do nich gorsza koncentracja i pamięć, zaburzenia snu, anhedonia (utrata zdolności odczuwania radości) i emocjonalne stępienie.\n\nTypowo gorsze są poranki z wybudzaniem ok. 4-5 rano, a wieczorem nastrój się poprawia. Diagnozę stawia się na podstawie wywiadu, kryteriów diagnostycznych i dokumentacji."
+    },
+    {
+     "t": "Nawroty i „apteczka” narzędzi",
+     "d": "**Każdy epizod depresji zwiększa ryzyko kolejnego, ale szybkie leczenie to ryzyko zmniejsza.** Rajchel odwołuje się do teorii zróżnicowanej aktywacji Teasdale'a: wydeptane ścieżki negatywnego myślenia łatwiej uruchamia nawet lekki spadek nastroju.\n\nTerapia daje „apteczkę pierwszej pomocy” z technikami na ruminacje i emocje. Często nawracająca depresja bywa sygnałem źle postawionej diagnozy, np. niezauważonego zaburzenia osobowości, ADHD albo spektrum autyzmu."
+    },
+    {
+     "t": "Sen i scrollowanie",
+     "d": "**Z elementów stylu życia Rajchel za najważniejsze uważa sen i scrollowanie, bo ustawiają wszystko inne.** Przeglądanie krótkich filmów w łóżku do północy pogarsza sen, choć niektóre osoby z ADHD mówią, że je to wycisza.\n\nPodkreśla, że liczy się nie tylko długość snu, ale i pora zasypiania. Szkodzi też ciągłe porównywanie się w mediach społecznościowych; pomaga uważność, czyli obserwowanie własnych myśli i emocji bez oceniania."
+    },
+    {
+     "t": "Co leczy skutecznie, a co szkodzi",
+     "d": "**Rajchel mówi, że wytyczne NICE i APA z 2018 r. rekomendują najpierw terapię poznawczo-behawioralną, potem farmakoterapię, a w trzecim rzucie terapię psychodynamiczną.** Dawną psychoanalizę freudowską uważa za przeżytek bez wystarczających dowodów skuteczności.\n\nUstawienia hellingerowskie nazywa niebezpiecznym eksperymentem na ludziach, który może wywołać psychozę. O psylocybinie i ketaminie mówi, że wyniki są obiecujące, ale za wcześnie na wnioski, zwłaszcza u osób z chorobą dwubiegunową i schizofrenią."
+    },
+    {
+     "t": "Jak sprawdzić terapeutę i gdzie szukać pomocy",
+     "d": "**Psychoterapeutą w Polsce można się nazwać po 72-godzinnym kursie, choć pełne szkolenie trwa latami; samą 4-letnią szkołę Rajchel oszacowała na ok. 70 tys. zł.** Radzi sprawdzić w wytycznych NICE lub APA zalecany nurt, a potem listę certyfikowanych terapeutów towarzystwa, dyplom z psychologii, superwizora i ukończone szkolenie.\n\nBez pieniędzy można skorzystać z ośrodków interwencji kryzysowej i terapii na NFZ, a przy myślach samobójczych wezwać pogotowie. Krytykuje projekt ustawy o zawodzie psychoterapeuty za to, że nie odróżnia metod o udowodnionej skuteczności."
+    }
+   ],
+   "conclusion": "Rajchel przekonuje, że depresja jest chorobą, która „nie wybiera”, a im szybciej się ją leczy, tym mniejsze ryzyko nawrotów. Kluczowe są sen, ograniczenie scrollowania, uważność i wybór terapeuty pracującego metodą o udowodnionej skuteczności, a nie kogoś po weekendowym kursie.",
+   "factchecks": [
+    {
+     "claim": "Najnowsze wytyczne NICE i APA w sprawie depresji pochodzą z 2018 r.",
+     "verdict": "półprawda",
+     "note": "Wytyczne APA wydano w 2019 r., a NICE zaktualizowało wytyczne dla dorosłych w 2022 r.",
+     "p": 10,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Management of depression\"",
+       "https://en.wikipedia.org/wiki/Management_of_depression"
+      ]
+     ]
+    },
+    {
+     "claim": "Mężczyźni są bardziej socjotropiczni, czyli wrażliwi na utratę pracy i pieniędzy",
+     "verdict": "fałsz",
+     "note": "U Becka socjotropia to wrażliwość na relacje; wrażliwość na porażki i osiągnięcia nazywa się autonomią.",
+     "p": 6,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Sociotropy\"",
+       "https://en.wikipedia.org/wiki/Sociotropy"
+      ]
+     ]
+    },
+    {
+     "claim": "Ruminacje są ważnym czynnikiem ryzyka depresji (badania Nolen-Hoeksemy)",
+     "verdict": "prawda",
+     "note": "Teoria stylów reagowania Nolen-Hoeksemy łączy ruminacje z dłuższą i cięższą depresją.",
+     "p": 1,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Response styles theory\"",
+       "https://en.wikipedia.org/wiki/Response_styles_theory"
+      ]
+     ]
+    },
+    {
+     "claim": "Ustawienia hellingerowskie nie są uznaną metodą psychoterapii",
+     "verdict": "prawda",
+     "note": "Metoda nie ma naukowych podstaw skuteczności i bywa krytykowana za ryzyko szkód.",
+     "p": 10,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Family Constellations\"",
+       "https://en.wikipedia.org/wiki/Family_Constellations"
+      ]
+     ]
+    },
+    {
+     "claim": "Depresja wiąże się ze stanem zapalnym",
+     "verdict": "półprawda",
+     "note": "U części chorych stwierdza się podwyższone markery zapalne, ale nie dotyczy to wszystkich.",
+     "p": 5,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Biology of depression\"",
+       "https://en.wikipedia.org/wiki/Biology_of_depression"
+      ]
+     ]
+    }
+   ],
+   "bias": "Rzetelna rozmowa, ale z perspektywy terapeutki poznawczo-behawioralnej: inne nurty i projekt ustawy oceniono ostro i jednostronnie, a kilka liczb podano z pamięci."
   },
   {
    "id": "qqFCHxacUww",
