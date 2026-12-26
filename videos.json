@@ -348,6 +348,129 @@
    "bias": "Autor nazywa spekulatywne hipotezy „realistycznymi teoriami”, dramatyzuje ryzyko nagłego końca (np. jutro) i pomija, że wiele z tych modeli nie ma dowodów obserwacyjnych."
   },
   {
+   "id": "XhxgnM3QQVk",
+   "title_pl": "Akumulatorki są dziś naprawdę dobre - koniec sensu baterii alkalicznych",
+   "title": "Batteries are really good now",
+   "channel": "Technology Connections",
+   "url": "https://www.youtube.com/watch?v=XhxgnM3QQVk",
+   "date": "2026-12-25",
+   "duration": 3143,
+   "views": 2004722,
+   "section": "Technologie",
+   "transcript": "whisper",
+   "added": "2026-12-26",
+   "tags": [
+    "Technika",
+    "Nauka",
+    "Mity"
+   ],
+   "about": "Technology Connections testuje akumulatorki NiMH i ogniwa AA litowo-jonowe ładowane przez USB-C, dowodząc, że baterie alkaliczne straciły sens.",
+   "intro": "Alec Watson z kanału Technology Connections (twórca filmów wyjaśniających działanie codziennej elektroniki) rozwija wątek z poprzedniego odcinka o jednorazowych bateriach. Stawia proste pytanie: skoro mamy dziś tanie i dopracowane akumulatorki, dlaczego wciąż kupujemy jednorazowe baterie alkaliczne, które po jednym użyciu lądują w koszu?\n\nFilm prowadzi od historii ogniw niklowo-wodorkowych (NiMH) przez testy nowych paluszków AA litowo-jonowych z wbudowanym portem USB-C aż po ich rozbiórkę, pomiary tętnień napięcia, opłacalność i trwałość ogniw po dekadzie leżenia w szufladzie.",
+   "points": [
+    {
+     "t": "Gdzie jednorazowe ogniwa wciąż mają sens",
+     "d": "**Jednorazowe baterie nie znikną całkiem, ale ich nisza jest dziś wąska.** Autor przyznaje, że jednorazowe ogniwa litowo-metalowe nadal wygrywają tam, gdzie bateria ma działać dekadę bez wymiany (np. w czujnikach dymu), w bardzo niskich temperaturach (zewnętrzne stacje pogodowe) oraz w małych ogniwach guzikowych.\n\nZaznacza jednak, że w wielu urządzeniach baterie guzikowe nie są konieczne - w kluczyku samochodowym po drobnej zmianie obudowy zmieściłyby się dwa ogniwa AAA, które są łatwiej dostępne i trudniejsze do połknięcia przez dzieci."
+    },
+    {
+     "t": "NiMH: dlaczego wygrywają pod dużym obciążeniem",
+     "d": "**Akumulatorki niklowo-wodorkowe (NiMH) mają mniej energii na papierze, ale oddają ją znacznie sprawniej niż baterie alkaliczne.** Te ostatnie mają niezłą gęstość energii, ale słabą gęstość mocy - przy dużym poborze prądu ich pojemność gwałtownie spada.\n\nAutor podaje przykład swojego aparatu Pentax z 2009 r.: cztery baterie alkaliczne wystarczały na ok. 210 zdjęć, a cztery akumulatorki NiMH na ok. 650 zdjęć, czyli ponad trzy razy więcej. Wczesne NiMH szybko traciły ładunek w szufladzie, ale przełom przyniosły ogniwa o niskim samorozładowaniu, zapoczątkowane przez Sanyo Eneloop (dziś pod marką Panasonic), co obecnie jest standardem u wielu producentów."
+    },
+    {
+     "t": "Pułapka napięcia 1,2 V zamiast 1,5 V",
+     "d": "**Główna wada NiMH to niższe napięcie nominalne, które bywa mylące dla elektroniki.** Ogniwo alkaliczne startuje z 1,5 V i jego napięcie spada w miarę rozładowania, natomiast NiMH daje ok. 1,2 V.\n\nW wielu urządzeniach nie ma to znaczenia, ale niektóre sprzęty (jak pokazany w filmie aparat) na podstawie napięcia błędnie uznają świeżo naładowane NiMH za niemal rozładowane. Z tego powodu akumulatorki NiMH nie są w pełni bezproblemowym zamiennikiem każdego paluszka."
+    },
+    {
+     "t": "Paluszki AA litowo-jonowe z portem USB-C",
+     "d": "**Nowe akumulatorki AA z USB-C to w praktyce miniaturowe powerbanki udające baterię 1,5 V.** Wewnątrz siedzi ogniwo litowo-jonowe o napięciu nominalnym ok. 3,7 V, ale wbudowany układ z przetwornicą obniżającą (buck) zamienia je na stałe 1,5 V na stykach i obsługuje ładowanie z dowolnego źródła 5 V przez USB.\n\nKosztują ok. 3 dolarów za sztukę, więc cenowo konkurują z Eneloopami, a nie wymagają osobnej ładowarki i ładują się szybciej (w zestawie mają rozgałęźnik na cztery ogniwa). Zdaniem autora obalają też fałszywy wybór między wygodą ładowania USB a wymiennością standardowych baterii."
+    },
+    {
+     "t": "Testy pojemności i sprytny sygnał rozładowania",
+     "d": "**W testach obciążeniowych ogniwa USB dorównały najlepszym NiMH, a nawet je pobiły.** Najlepsze testowane przez autora NiMH (Duracell 2500 mAh) oddały ok. 2,5-2,6 Wh. Pomarańczowo-zielone ogniwa AA z USB (deklarowane 2,8 Wh) dały realnie ok. 2,5 Wh, zachowały ok. 69% ładunku po wyjęciu z pudełka i nawet przy obciążeniu 5 W dla czterech sztuk oddały 9,25 Wh (ponad 90% pojemności) bez grzania się.\n\nBrązowe ogniwa deklarowały 4,07 Wh, a oddały 3,1 Wh (76% obietnicy, ale wciąż najwięcej ze wszystkich poza jednorazowymi Energizer Ultimate Lithium). Gdy ogniwo w środku spada poniżej ok. 15%, układ obniża napięcie z 1,5 V do 1,1 V, informując urządzenie o słabej baterii - choć przy trzech lub więcej ogniwach szeregowo nierówne zużycie może spowodować nagłe wyłączenie sprzętu."
+    },
+    {
+     "t": "Co kryje się w środku: układ LC9205D i znikomy pobór w spoczynku",
+     "d": "**Rozbiórka ujawniła różne ogniwa, ale niemal identyczną i bardzo sprawną elektronikę.** Brązowy paluszek miał w środku nieoznakowane ogniwo cylindryczne (wymiarowo 14430) z płytką w \"kapeluszu\" na górze, a pomarańczowo-zielony - foliowe ogniwo litowo-polimerowe 13450 o pojemności 2,775 Wh w stalowej obudowie, co oznacza ponad 90% sprawności przetwornicy.\n\nZa ładowanie, zabezpieczenia i konwersję odpowiada jeden układ scalony (LC9205D lub nowszy LC9215D, który obsługuje też ładowarki USB-PD). Według znalezionych danych układ pobiera w spoczynku zaledwie 6 mikroamperów, czyli ok. 7% pojemności rocznie - ogniwa nadają się więc nawet do zegarów i pilotów."
+    },
+    {
+     "t": "Największy haczyk: anonimowe marki i test zakłóceń audio",
+     "d": "**Obecnie paluszki USB pochodzą głównie od nieznanych marek z Amazona, co budzi obawy o jakość ogniw litowych.** Autor nie straszy pożarami (są bardzo rzadkie), ale podkreśla, że w przeciwieństwie do słabego NiMH kiepskie ogniwo litowo-jonowe wiąże się z większym ryzykiem, a jakości wykonania nie da się ocenić bez tomografii.\n\nSprawdził też potencjalny problem tętnień napięcia z przetwornicy impulsowej: na oscyloskopie widać niewielkie falowanie, ale w praktycznych testach trzy odtwarzacze kasetowe (także z radiem AM), odtwarzacz CD, Game Boy Color i czuły rejestrator dźwięku Tascam DR-05 nie wykazały żadnego brumu ani pisku."
+    },
+    {
+     "t": "Opłacalność i nawyk kupowania jednorazówek",
+     "d": "**Akumulatorki zwracają się błyskawicznie, ale wygrywają z nimi przyzwyczajenie i niskie kwoty.** Przy budżecie 50 dolarów można kupić ładowarkę Panasonic za ok. 20 dolarów i 32 tanie ogniwa NiMH (np. Amazon Basics) albo 16 ogniw AA z USB po 3 dolary - więc na dziś NiMH są tańsze i bezpieczniejsze, choć mniej wygodne.\n\nTanie NiMH zwraca się po ok. czterech ładowaniach względem najtańszych alkalicznych (i po jednym względem cynkowo-węglowych). Autor przyznaje jednak, że sam przez lata kupował jednorazówki z nawyku, bo wydawał na nie ok. 15 dolarów co parę lat (ok. 100 dolarów w dekadę), a popyt na paluszki i tak spadł od 2003 r., gdy Nintendo wprowadziło wbudowany akumulator w Game Boy Advance SP."
+    },
+    {
+     "t": "Trwałość po dekadzie w szufladzie i kwestia środowiska",
+     "d": "**Nowoczesne akumulatorki starzeją się głównie od cykli ładowania, a nie od samego upływu czasu.** Autor podaje przykład swojego 5-letniego auta elektrycznego po ok. 96 tys. km bez zauważalnego spadku zasięgu, akumulatora aparatu Pentax sprawnego po dekadzie leżenia oraz hybryd Toyota Prius.\n\nPrzetestował też cztery stare akumulatorki Rayovac NiMH nieużywane od ok. 2016 r.: po uruchomieniu funkcji odświeżania w lepszej ładowarce Panasonic trzy z czterech odzyskały ok. 70% pojemności (ponad 2 Wh). Produkcja pojedynczego ogniwa NiMH (m.in. z lantanem, cerem, neodymem, prazeodymem, kobaltem, manganem i niklem) szkodzi środowisku bardziej niż baterii alkalicznej, ale możliwość setek użyć oraz recykling całkowicie zmieniają ten bilans."
+    }
+   ],
+   "conclusion": "Autor zapowiada, że kończy z kupowaniem baterii alkalicznych, bo w 2026 r. jednorazowe ogniwa przestały mieć sens w większości domowych zastosowań. Nie narzuca wyboru między tańszymi i sprawdzonymi NiMH a wygodnymi paluszkami AA z USB-C, ale apeluje, by przestać wyrzucać cenne surowce po jednym użyciu i zaktualizować przestarzałe przekonania o rzekomej kruchości akumulatorków.",
+   "factchecks": [
+    {
+     "claim": "Sanyo wprowadziło akumulatorki Eneloop (NiMH o niskim samorozładowaniu), przejęte potem przez Panasonic.",
+     "verdict": "prawda",
+     "note": "Sanyo wypuściło serię Eneloop w 2005 r.; po przejęciu Sanyo w 2009 r. marka trafiła pod skrzydła Panasonic.",
+     "p": 1,
+     "src": [
+      [
+       "Wikipedia (ang.): historia marki - hasło \"Eneloop\"",
+       "https://en.wikipedia.org/wiki/Eneloop"
+      ]
+     ]
+    },
+    {
+     "claim": "Ogniwa AA z USB wykorzystują przetwornicę obniżającą (buck), by zejść z ok. 3,7 V na 1,5 V.",
+     "verdict": "prawda",
+     "note": "Przetwornica typu buck sprawnie obniża napięcie stałe ogniwa litowo-jonowego (ok. 3,6-3,7 V) do 1,5 V.",
+     "p": 3,
+     "src": [
+      [
+       "Wikipedia (ang.): zasada działania przetwornicy obniżającej - hasło \"Buck converter\"",
+       "https://en.wikipedia.org/wiki/Buck_converter"
+      ]
+     ]
+    },
+    {
+     "claim": "Nintendo przeszło na wbudowany akumulator litowo-jonowy w Game Boy Advance SP w 2003 r.",
+     "verdict": "prawda",
+     "note": "Game Boy Advance SP zadebiutował w lutym-marcu 2003 r. jako pierwsza przenośna konsola Nintendo z wbudowanym akumulatorem Li-ion.",
+     "p": 7,
+     "src": [
+      [
+       "Wikipedia (ang.): specyfikacja konsoli - hasło \"Game Boy Advance SP\"",
+       "https://en.wikipedia.org/wiki/Game_Boy_Advance_SP"
+      ]
+     ]
+    },
+    {
+     "claim": "W ogniwach NiMH występują metale ziem rzadkich (lantan, cer, neodym, prazeodym) oraz nikiel, kobalt i mangan.",
+     "verdict": "prawda",
+     "note": "Elektroda ujemna NiMH typu AB5 wykorzystuje stop mischmetalu (La, Ce, Nd, Pr) z niklem, kobaltem i manganem.",
+     "p": 8,
+     "src": [
+      [
+       "Wikipedia (ang.): skład elektrod - hasło \"Nickel-metal hydride battery\"",
+       "https://en.wikipedia.org/wiki/Nickel%E2%80%93metal_hydride_battery"
+      ]
+     ]
+    },
+    {
+     "claim": "Baterie w autach elektrycznych żyją dłużej niż w telefonach przez mniej cykli i zarządzanie termiczne.",
+     "verdict": "prawda",
+     "note": "Duża pojemność (mniej pełnych cykli na ten sam przebieg) i aktywne chłodzenie/grzanie wyraźnie spowalniają degradację ogniw EV.",
+     "p": 8,
+     "src": [
+      [
+       "Wikipedia (ang.): żywotność baterii trakcyjnych - hasło \"Electric vehicle battery\"",
+       "https://en.wikipedia.org/wiki/Electric_vehicle_battery"
+      ]
+     ]
+    }
+   ],
+   "bias": "Autor wyraźnie kibicuje akumulatorkom i żartobliwie krytykuje jednorazówki, ale rzetelnie opisuje ich wady (napięcie NiMH, ryzyko tanich ogniw Li-ion, tętnienia).",
+   "requested_at": "2026-12-26T21:03:11+01:00"
+  },
+  {
    "id": "fsMv5AYVKKE",
    "title_pl": "Rzeczy, które pogarszasz, próbując je naprawić",
    "title": "Things You're Making Worse By Trying To Fix Them",
@@ -126348,6 +126471,133 @@
     }
    ],
    "bias": "Rzetelne, eksperymentalne wyjaśnienie bez przesady; jedyne potknięcie to przypisanie pierwszeństwa Einsteinowi. Reklama KiwiCo."
+  },
+  {
+   "id": "de2fO17nIk4",
+   "title_pl": "Roman Polański o kulisach powstania filmu \"Lokator\" (1976)",
+   "title": "Roman Polanski on \"The Tenant\" (1976)",
+   "channel": "squirt reynolds",
+   "url": "https://www.youtube.com/watch?v=de2fO17nIk4",
+   "date": "2022-07-05",
+   "duration": 1624,
+   "views": 36875,
+   "section": "Historia",
+   "transcript": "whisper",
+   "added": "2026-12-26",
+   "tags": [
+    "Historia",
+    "Ciekawostki",
+    "Psychologia"
+   ],
+   "about": "Wywiad z Romanem Polańskim z 2019 r. o tym, jak w niecały rok nakręcił w Paryżu \"Lokatora\" i dlaczego film poniósł klęskę w Cannes.",
+   "intro": "W wywiadzie nagranym w 2019 r. Roman Polański (reżyser i odtwórca głównej roli w \"Lokatorze\" z 1976 r.) wraca do okoliczności powstania swojego pierwszego pełnometrażowego filmu nakręconego we Francji. Punktem wyjścia było załamanie jego hollywoodzkiego projektu \"Piraci\" i potrzeba szybkiego wejścia na plan za niewielki budżet.\n\nReżyser po kolei omawia drogę od uścisku dłoni w studiu Paramount (wytwórnia, z którą zrobił wcześniej \"Dziecko Rosemary\" i \"Chinatown\") po pracę w Paryżu: dobór obsady, nietypową scenografię, pionierskie rozwiązania techniczne i przyczyny chłodnego przyjęcia filmu na festiwalu w Cannes.",
+   "points": [
+    {
+     "t": "Szybka umowa z Paramount i prawa do książki",
+     "d": "**Projekt ruszył po jednej rozmowie z szefem Paramount, Barrym Dillerem.** Gdy przygotowania do \"Piratów\" stanęły w miejscu, Polański przypomniał sobie, że studio ma prawa do powieści \"Lokator\" Rolanda Topora, która według niego leżała na półce od ok. 10 lat.\n\nDiller nie znał tej książki, ale ufał reżyserowi po sukcesach \"Dziecka Rosemary\" i \"Chinatown\", więc po określeniu stosunkowo niskiego budżetu zgodził się na realizację uściskiem dłoni. Topor nie brał udziału w pisaniu scenariusza, bo po sprzedaży pełnych praw wytwórnia nie chciała już angażować autora oryginału."
+    },
+    {
+     "t": "Paryskie doświadczenia i inspiracja obcością",
+     "d": "**Klimat podejrzliwości w filmie wyrósł z własnych wspomnień Polańskiego z Paryża.** Reżyser urodził się we Francji, ale przed wojną rodzice zabrali go jako trzylatka do Polski; jego matka zginęła w Auschwitz, a starsza siostra przeżyła obóz i osiadła w Paryżu.\n\nGdy jako dwudziestolatek ze szkoły filmowej odwiedził siostrę, a później przez trzy lata próbował z Gérardem Brachem (swoim stałym współscenarzystą) uruchomić filmy we Francji, uderzyła go niechęć paryżan do wszystkiego, co nieparyskie. Jak wspomina, w przeciwieństwie do innych twórców chciał pokazać ten Paryż takim, jaki był naprawdę."
+    },
+    {
+     "t": "Obsada: francuska młodzież i amerykańskie \"potwory\"",
+     "d": "**Polański podzielił obsadę pokoleniowo i narodowościowo.** Barry Diller nalegał na amerykańskich aktorów, żeby film miał szansę na rynku w USA, co przy kręceniu po angielsku było też wygodniejsze. Reżyser obsadził więc młodych bohaterów ze swojego otoczenia francuskimi aktorami z modnych wtedy paryskich scen café-théâtre (małych kabaretów teatralnych), a starszych sąsiadów, których nazywa \"potworami\", powierzył Amerykanom.\n\nGłówną rolę żeńską zagrała młoda aktorka świetnie znana wtedy z poważnych ról w paryskim teatrze. Z kolei w scenie wyjścia Trelkovsky'ego do kina na film z Bruce'em Lee pojawił się ukłon w stronę aktora, z którym Polański przyjaźnił się i trenował za sprawą swojej żony Sharon."
+    },
+    {
+     "t": "Studio w dawnym kinie Kinopanorama",
+     "d": "**Scenografię kamienicy zbudowano jako jedną całość w budynku dawnego kina panoramicznego.** Ponieważ ekipa chciała zdążyć na festiwal w Cannes w mniej niż rok, prace nad scenariuszem i dekoracjami szły równolegle.\n\nWybrano salę dawnego Kinopanorama (kina projektowanego dla trzech ekranów tworzących jeden szeroki obraz), której nietypowy kształt wykorzystano na kompletną makietę: wejście z portiernią po prawej, przeszkloną galerię naprzeciwko, mieszkanie Trelkovsky'ego pośrodku oraz początek i koniec klatki schodowej."
+    },
+    {
+     "t": "Debiut kranu Louma i efekty optyczne na planie",
+     "d": "**Na planie \"Lokatora\" wypróbowano nowy zdalnie sterowany kran kamerowy Louma oraz pokój Amesa.** Polański dał szansę młodym wynalazcom kranu Louma (ramienia z kamerą na końcu, sterowanego z oddalonego stanowiska), który według niego zaczął karierę właśnie od tego filmu, a dziś jest standardem nawet na meczach piłkarskich.\n\nWraz ze scenografem (późniejszym laureatem Oscara za \"Tess\") zbudował też do sceny choroby Trelkovsky'ego pokój Amesa o odwróconej perspektywie, w którym postać idąca w głąb kadru malała nienaturalnie względem otoczenia. Reżyser był jednak rozczarowany efektem i zostawił w montażu chyba tylko jedno ujęcie."
+    },
+    {
+     "t": "Sven Nykvist za kamerą i muzyka na szklankach",
+     "d": "**Polański namówił operatora Svena Nykvista do pracy z osobnym szwenkierem.** Nykvist, słynny autor zdjęć Ingmara Bergmana, wcześniej pracował głównie w Szwecji i sam obsługiwał kamerę. Polański przekonał go, by oddał prowadzenie kamery operatorowi kamery i skupił się na świetle - od tamtej pory Nykvist pracował tak już na wszystkich kolejnych filmach.\n\nMuzykę skomponował Philippe (brat producenta wykonawczego filmu), który często bywał na planie. Ze względu na finałową scenę skoku przez szklany dach kompozytor zatrudnił muzyka grającego na szklankach, którego Polański określa jako Austriaka."
+    },
+    {
+     "t": "Przedwczesny pokaz dla ministra i klęska w Cannes",
+     "d": "**Niefortunny pokaz niedokończonej kopii popsuł relacje z prasą i pogrążył premierę.** W pośpiechu przed 10 maja, gdy muzyka nie była jeszcze gotowa, Polański nie potrafił odmówić prośbie francuskiego ministra kultury o wcześniejsze obejrzenie filmu. Minister przyprowadził jednak przyjaciela krytyka, który od razu opublikował artykuł.\n\nPozostali dziennikarze uznali, że ktoś dostał tekst na wyłączność przed ukończeniem filmu, i w Cannes rozpętała się burza. Mimo dobrej promocji ze strony Paramount film zebrał fatalne recenzje i okazał się finansową klapą."
+    }
+   ],
+   "conclusion": "Polański wspomina pracę na planie \"Lokatora\" jako bardzo udaną i pełną entuzjazmu mimo zabójczego tempa, a samą klęskę w Cannes ocenia po latach z dystansem jako niemal komiczny zbieg okoliczności. Z perspektywy czasu podkreśla też, że niskobudżetowy projekt nakręcony na szybko w Paryżu stał się poligonem dla trwałych zmian w kinie, takich jak kran kamerowy Louma.",
+   "factchecks": [
+    {
+     "claim": "Paramount trzymał prawa do \"Lokatora\" ok. 10 lat bez żadnych prac nad filmem.",
+     "verdict": "półprawda",
+     "note": "Paramount kupił prawa w 1971 r. (5 lat przed premierą), a Jack Clayton i Christopher Hampton pisali wcześniej szkic scenariusza.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): historia praw i produkcji - hasło \"The Tenant (1976 film)\"",
+       "https://en.wikipedia.org/wiki/The_Tenant_(1976_film)"
+      ]
+     ]
+    },
+    {
+     "claim": "Kran kamerowy Louma zaczął swoją filmową karierę na planie \"Lokatora\".",
+     "verdict": "prawda",
+     "note": "Zdalnie sterowany kran Louma (konstrukcji Lavalou i Masserona) zadebiutował w filmie fabularnym właśnie w \"Lokatorze\" w 1976 r.",
+     "p": 4,
+     "src": [
+      [
+       "Wikipedia (ang.): historia kranów kamerowych - hasło \"Camera crane\"",
+       "https://en.wikipedia.org/wiki/Camera_crane"
+      ]
+     ]
+    },
+    {
+     "claim": "Scenograf \"Lokatora\" zdobył później Oscara za film \"Tess\".",
+     "verdict": "prawda",
+     "note": "Pierre Guffroy, scenograf \"Lokatora\", otrzymał w 1981 r. Oscara za najlepszą scenografię do \"Tess\" Polańskiego.",
+     "p": 4,
+     "src": [
+      [
+       "Wikipedia (ang.): biografia i nagrody - hasło \"Pierre Guffroy\"",
+       "https://en.wikipedia.org/wiki/Pierre_Guffroy"
+      ]
+     ]
+    },
+    {
+     "claim": "\"Lokator\" był praktycznie pierwszym filmem Svena Nykvista poza Szwecją.",
+     "verdict": "półprawda",
+     "note": "Przed 1976 r. Nykvist nakręcił już kilka filmów za granicą, m.in. \"Siddharthę\" (1972) i \"Czarny księżyc\" (1975) we Francji.",
+     "p": 5,
+     "src": [
+      [
+       "Wikipedia (ang.): filmografia operatora - hasło \"Sven Nykvist\"",
+       "https://en.wikipedia.org/wiki/Sven_Nykvist"
+      ]
+     ]
+    },
+    {
+     "claim": "Muzykę na szklankach do \"Lokatora\" nagrał austriacki muzyk.",
+     "verdict": "fałsz",
+     "note": "Na harfie szklanej w ścieżce Philippe'a Sarde'a zagrał Bruno Hoffmann, który był Niemcem ze Stuttgartu, a nie Austriakiem.",
+     "p": 5,
+     "src": [
+      [
+       "Wikipedia (ang.): biografia wirtuoza harfy szklanej - hasło \"Bruno Hoffmann\"",
+       "https://en.wikipedia.org/wiki/Bruno_Hoffmann"
+      ]
+     ]
+    },
+    {
+     "claim": "\"Lokator\" zebrał fatalne recenzje w Cannes i na premierze.",
+     "verdict": "prawda",
+     "note": "W 1976 r. film ostro skrytykowano m.in. w Cannes oraz w USA (negatywne recenzje Rogera Eberta i Gene'a Siskela).",
+     "p": 6,
+     "src": [
+      [
+       "Wikipedia (ang.): premiera i odbiór krytyków - hasło \"The Tenant (1976 film)\"",
+       "https://en.wikipedia.org/wiki/The_Tenant_(1976_film)"
+      ]
+     ]
+    }
+   ],
+   "bias": "To subiektywne wspomnienia reżysera po ponad 40 latach - pojawiają się drobne pomyłki pamięciowe (np. narodowość muzyka czy czas leżenia praw w studiu).",
+   "requested_at": "2026-12-26T21:03:11+01:00"
   },
   {
    "id": "NsEbXsTwas8",
