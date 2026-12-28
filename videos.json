@@ -1,6 +1,203 @@
 {
  "videos": [
   {
+   "id": "1_Vd-bThzXk",
+   "title_pl": "Błędy logiczne, które brzmią mądrze, dopóki ich nie usłyszysz",
+   "title": "Logical Fallacies That Sound Smart Until You Hear Them",
+   "channel": "Chill Dude Explains",
+   "url": "https://www.youtube.com/watch?v=1_Vd-bThzXk",
+   "date": "2026-12-28",
+   "duration": 559,
+   "views": 5333,
+   "section": "Chill Dude Explains",
+   "transcript": "youtube",
+   "added": "2026-12-28",
+   "tags": [
+    "Psychologia",
+    "Nauka"
+   ],
+   "about": "Dziesięć błędów rozumowania, od kosztów utopionych i błędu przeżywalności po motte-and-bailey i błąd błędu logicznego.",
+   "intro": "Kanał Chill Dude Explains bierze na warsztat błędy logiczne, które w rozmowie uchodzą za objaw rozsądku: wytrwałość, wysokie standardy, ostrożność, umiar albo spryt. Według autora właśnie dlatego są groźne, że brzmią mądrze, a prowadzą do złych decyzji albo nieuczciwej dyskusji.\n\nFilm to odliczanie dziesięciu błędów od 10 do 1. Przy każdym autor podaje codzienny albo historyczny przykład, wyjaśnia, dlaczego błąd kusi, i daje jedno pytanie kontrolne, które pozwala go wyłapać. Na końcu ostrzega przed błędem, w który wpadają sami miłośnicy logiki.",
+   "points": [
+    {
+     "t": "10. Koszty utopione",
+     "d": "**Kontynuowanie złego planu tylko dlatego, że już się w niego zainwestowało, to błąd.** Przykład: płacisz 25 dolarów za bufet i mimo sytości wciskasz w siebie czwarty talerz przeciętnego makaronu, bo zapłaciłeś. Pieniądze i czas już przepadły, więc liczy się tylko to, czy dalsze działanie ma sens od tej chwili; po czterech godzinach jazdy w złą stronę też się zawraca.\n\nAutor zaznacza, że błąd udaje twardość charakteru (\"zwycięzcy nigdy się nie poddają\"), a widać go w związkach trzymanych z powodu wspólnych lat, w filmach oglądanych do końca i w pracy znienawidzonej, ale zgodnej z dyplomem. Test: gdybyś zaczynał dziś od zera, wybrałbyś to? Jeśli nie, masz odpowiedź."
+    },
+    {
+     "t": "9. Prawdziwy Szkot",
+     "d": "**Ktoś ustala regułę, a gdy ją spełnisz, zmienia ją, żeby jego teza pozostała nie do obalenia.** Przykład: deklarujesz, że lubisz zespół, a \"strażnik\" żąda, żebyś wymienił wszystkie strony B; nie umiesz, więc nie jesteś prawdziwym fanem. Nazwę błędowi nadał filozof Antony Flew: \"żaden Szkot nie słodzi owsianki\", a gdy pojawia się słodzący Szkot, pada \"żaden prawdziwy Szkot by tego nie zrobił\".\n\nWedług autora brzmi to jak wysokie standardy, ale zwykle służy wykluczaniu innych i potrzebie poczucia wyjątkowości. Taki ktoś stawia coraz wyższe płoty i w końcu zostaje sam w zamku z niszowych ciekawostek."
+    },
+    {
+     "t": "8. Błąd nirwany, czyli pułapka perfekcjonisty",
+     "d": "**Odrzucanie realnego, niedoskonałego rozwiązania, bo nie jest idealne, to wymówka do bezczynności.** Klasyczny przykład: na tonącym statku ktoś proponuje tratwę z małym przeciekiem, a ktoś inny uznaje, że skoro nie jest idealna, lepiej zostać na statku.\n\nRealne rozwiązanie zawsze przegrywa z wyobrażonym, bo musi zmierzyć się z rzeczywistością, a idealne nigdy nie musi zadziałać. Autor dodaje, że głos w głowie każący czekać na idealne warunki to ten sam błąd. Pytanie kontrolne: \"w porównaniu z czym?\" Z wymarzonym ideałem czy z sytuacją, w której naprawdę jesteśmy? Cieknąca tratwa wygrywa z tonącym statkiem."
+    },
+    {
+     "t": "7. Teksański strzelec",
+     "d": "**Wyznaczanie celu dopiero po oddaniu strzałów daje fałszywe wrażenie trafności.** Mężczyzna strzela na oślep w stodołę, potem znajduje najgęstsze skupisko dziur i maluje wokół niego tarczę. Ludzie robią tak z danymi: zauważono, że kraje jedzące więcej czekolady mają więcej laureatów Nagrody Nobla, i część osób uznała, że czekolada robi mądrzejszym.\n\nWedług autora za tę korelację najpewniej odpowiada trzeci czynnik: bogate kraje stać i na czekoladę, i na badania. Błąd jest groźny, bo przypomina inteligentne dostrzeganie wzorców, a mózg widzi je nawet tam, gdzie ich nie ma. Lekarstwo: najpierw tarcza, potem strzał, np. w badaniu leku określ, co znaczy \"działa\", przed rozpoczęciem próby."
+    },
+    {
+     "t": "6. Błąd genetyczny",
+     "d": "**Odrzucanie idei z powodu jej pochodzenia, a nie wartości, to błąd.** Przykład autora: Ignaz Semmelweis, XIX-wieczny lekarz, kazał innym lekarzom myć ręce; koledzy uznali go za szaleńca i zamknęli w zakładzie, a późniejsza teoria zarazków przyznała mu rację.\n\nAutor zastrzega, że źródło bywa istotne: badanie o nieszkodliwości papierosów sfinansowane przez koncern tytoniowy zasługuje na podejrzliwość. Chodzi o to, czy źródło jest powodem do dokładniejszej weryfikacji, czy tylko wymówką do zbycia tematu. Test: wyobraź sobie, że to samo powiedział obcy; jeśli argument się broni, źródło nie było problemem."
+    },
+    {
+     "t": "5. Błąd przeżywalności",
+     "d": "**Słyszymy tylko tych, którym się udało, a porażki są niewidoczne.** W czasie II wojny światowej wojsko zaznaczało przestrzeliny na powracających samolotach; skupiały się na skrzydłach i ogonie, więc chciano tam dodać pancerz. Statystyk Abraham Wald zauważył, że widać tylko maszyny, które przetrwały, a te niewracające dostawały zapewne w silniki albo kabinę, więc pancerz trzeba dać tam, gdzie dziur nie ma.\n\nTak samo z historią studenta, który rzucił studia i został miliarderem: nie słychać tysięcy, którym się nie udało. Dlatego według autora rada \"rób to, co ludzie sukcesu\" bywa fatalna, bo kopiujesz strategię bez znajomości odsetka porażek. Pytaj, co stało się z resztą, która próbowała tego samego."
+    },
+    {
+     "t": "4. Argument z umiaru",
+     "d": "**Środek między dwoma skrajnymi stanowiskami nie jest automatycznie prawdą.** Jeden mówi, że niebo jest niebieskie, drugi, że żółte, a kompromis daje zielone, czyli dyplomatyczny błąd. Jeśli ktoś twierdzi, że 2 + 2 = 4, a ktoś inny, że 10, środek to 7, a to nigdy nie była prawda.\n\nWedług autora ten błąd udaje otwartość umysłu, bo \"prawda leży pośrodku\" brzmi dojrzale. Tymczasem fakty nie idą na kompromis: trzeba patrzeć na dowody i iść tam, gdzie prowadzą, nawet jeśli jedna strona ma całkowitą rację, a środek jest tylko wygodnym miejscem, gdzie nikt nie musiał myśleć."
+    },
+    {
+     "t": "3. Reifikacja, czyli uprzedmiotowienie pojęć",
+     "d": "**Traktowanie abstrakcji jak bytu z intencjami (\"gospodarka jest zła\", \"historia przemówiła\") brzmi głęboko, ale jest bez sensu.** Gospodarka nie jest osobą, historia to zapis zdarzeń, a natura to zbiór procesów, nie ktoś z planem. Kierownik zamiast \"chcę obciąć wam budżet\" mówi \"rynek wysyła nam jasny sygnał\" i nagle decyzja wygląda na nieuniknioną siłę.\n\nAutor tłumaczy, że reifikacja działa, bo usuwa ludzką sprawczość: z człowiekiem można się kłócić, z \"historią\" trudno. To sposób, by prywatna opinia zabrzmiała jak prawo wszechświata. Gdy ktoś mówi, czego żąda historia, zapytaj, kto mu to powiedział."
+    },
+    {
+     "t": "2. Motte-and-bailey (w filmie \"moat and bailey\")",
+     "d": "**Ktoś głosi śmiałą tezę, a zaatakowany wycofuje się na łatwe do obrony, rozsądne stanowisko.** Autor odwołuje się do średniowiecznych zamków: rozległy, trudny do obrony dziedziniec i mała, ufortyfikowana wieża, do której obrońcy uciekali. Przykład: \"współczesna medycyna to w zasadzie oszustwo\", a po sprzeciwie \"mówię tylko, że ludzie powinni zadawać pytania i sami szukać informacji\".\n\nSztuczka działa, bo odwrót brzmi rozsądnie i krytyk wychodzi na agresora, a pierwotna teza wcale nie została wycofana, tylko schowana. Rada: zapytaj \"świetnie, czyli nie podtrzymujesz już pierwotnej tezy?\". Autor nazywa to intelektualnym tchórzostwem przebranym za niuans."
+    },
+    {
+     "t": "1. Błąd błędu logicznego",
+     "d": "**Wykazanie, że argument jest błędny, nie dowodzi, że wniosek jest fałszywy.** To według autora \"ostatni boss\", który dopada ludzi uważających się za bystrych. Przykład: znajomy mówi, że niebo jest niebieskie, bo to ulubiony kolor Boga; uzasadnienie jest chybione, ale wniosek nadal prawdziwy.\n\nWyłapanie błędu nie kończy rozmowy, tylko oznacza, że argument potrzebuje lepszych podstaw, a sam wniosek wciąż trzeba sprawdzić. Autor ostrzega, że można się pomylić przez nadmierny spryt: logika to narzędzie, a nie osobowość, i chodzi o ustalenie prawdy, a nie o punkty za przyłapanie kogoś."
+    }
+   ],
+   "conclusion": "Autor chce, żeby widz rozpoznawał błędy, które przebierają się za cnoty: wytrwałość, standardy, ostrożność, umiar czy przenikliwość. Najważniejsza puenta: wyłapanie błędu logicznego to początek pracy, a nie jej koniec, bo celem jest ustalenie, co jest prawdą, a nie wygranie sporu.",
+   "factchecks": [
+    {
+     "claim": "Wytrwanie w czymś z powodu poniesionych już kosztów to znany błąd decyzyjny",
+     "verdict": "prawda",
+     "note": "Efekt kosztów utopionych jest dobrze opisany w ekonomii behawioralnej.",
+     "p": 0,
+     "src": [
+      [
+       "Wikipedia (ang.): koszty utopione - hasło \"Sunk cost\"",
+       "https://en.wikipedia.org/wiki/Sunk_cost"
+      ]
+     ]
+    },
+    {
+     "claim": "Nazwę błędu \"prawdziwego Szkota\" wprowadził filozof Antony Flew",
+     "verdict": "prawda",
+     "note": "Flew opisał go w latach 70. XX w., m.in. w książce \"Thinking About Thinking\" (1975).",
+     "p": 1,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"No true Scotsman\"",
+       "https://en.wikipedia.org/wiki/No_true_Scotsman"
+      ]
+     ]
+    },
+    {
+     "claim": "Odrzucanie realnych rozwiązań w porównaniu z idealnymi to błąd nirwany",
+     "verdict": "prawda",
+     "note": "Termin wprowadził ekonomista Harold Demsetz w 1969 r.",
+     "p": 2,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Nirvana fallacy\"",
+       "https://en.wikipedia.org/wiki/Nirvana_fallacy"
+      ]
+     ]
+    },
+    {
+     "claim": "Kraje jedzące więcej czekolady mają więcej noblistów",
+     "verdict": "prawda",
+     "note": "Korelację opisał F. Messerli w NEJM (2012); sam autor badania i krytycy wskazują na czynniki zakłócające.",
+     "p": 3,
+     "src": [
+      [
+       "NEJM: Messerli, \"Chocolate Consumption, Cognitive Function, and Nobel Laureates\"",
+       "https://www.nejm.org/doi/full/10.1056/NEJMon1211064"
+      ],
+      [
+       "Wikipedia (ang.): hasło \"Texas sharpshooter fallacy\"",
+       "https://en.wikipedia.org/wiki/Texas_sharpshooter_fallacy"
+      ]
+     ]
+    },
+    {
+     "claim": "Semmelweis zalecał mycie rąk, został zamknięty w zakładzie, a teoria zarazków dała mu rację",
+     "verdict": "prawda",
+     "note": "Trafił do zakładu w 1865 r. i tam zmarł; jego tezy potwierdziły prace Pasteura i Listera.",
+     "p": 4,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Ignaz Semmelweis\"",
+       "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+      ]
+     ]
+    },
+    {
+     "claim": "Abraham Wald radził opancerzać samoloty tam, gdzie nie było przestrzelin",
+     "verdict": "prawda",
+     "note": "Klasyczny przykład błędu przeżywalności z prac Walda dla Statistical Research Group.",
+     "p": 5,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Survivorship bias\"",
+       "https://en.wikipedia.org/wiki/Survivorship_bias"
+      ],
+      [
+       "Wikipedia (ang.): hasło \"Abraham Wald\"",
+       "https://en.wikipedia.org/wiki/Abraham_Wald"
+      ]
+     ]
+    },
+    {
+     "claim": "Środek między dwoma stanowiskami nie musi być prawdą",
+     "verdict": "prawda",
+     "note": "To opisany błąd \"argument to moderation\" (złotego środka).",
+     "p": 6,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Argument to moderation\"",
+       "https://en.wikipedia.org/wiki/Argument_to_moderation"
+      ]
+     ]
+    },
+    {
+     "claim": "Traktowanie abstrakcji jak konkretnego bytu to błąd reifikacji",
+     "verdict": "prawda",
+     "note": "Hasło opisuje to jako błąd; zarazem metafory typu \"rynek reaguje\" bywają tylko skrótem myślowym.",
+     "p": 7,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Reification (fallacy)\"",
+       "https://en.wikipedia.org/wiki/Reification_(fallacy)"
+      ]
+     ]
+    },
+    {
+     "claim": "\"Moat\" to w tym błędzie mała, ufortyfikowana wieża",
+     "verdict": "półprawda",
+     "note": "Mechanizm opisany dobrze, ale termin to \"motte\" (kopiec z wieżą), a \"moat\" oznacza fosę.",
+     "p": 8,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Motte-and-bailey fallacy\"",
+       "https://en.wikipedia.org/wiki/Motte-and-bailey_fallacy"
+      ],
+      [
+       "Wikipedia (ang.): hasło \"Motte-and-bailey castle\"",
+       "https://en.wikipedia.org/wiki/Motte-and-bailey_castle"
+      ]
+     ]
+    },
+    {
+     "claim": "Zły argument nie dowodzi fałszywości wniosku",
+     "verdict": "prawda",
+     "note": "To \"argument from fallacy\", znany też jako błąd błędu logicznego.",
+     "p": 9,
+     "src": [
+      [
+       "Wikipedia (ang.): hasło \"Argument from fallacy\"",
+       "https://en.wikipedia.org/wiki/Argument_from_fallacy"
+      ]
+     ]
+    }
+   ],
+   "bias": "Przykłady trafne i bez reklam, ale uproszczone: historia Semmelweisa podana skrótowo, a motte-and-bailey zilustrowany wyłącznie krytyką medycyny, z błędną nazwą \"moat\"."
+  },
+  {
    "id": "kTTi2KnyBaY",
    "title_pl": "Proste sztuczki, dzięki którym wyrażasz myśli mądrzej i klarowniej",
    "title": "Simple Tricks to Articulate Your Thoughts Intelligently",
